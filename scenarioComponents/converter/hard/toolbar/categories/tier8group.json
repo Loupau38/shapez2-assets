@@ -1,0 +1,9 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-group.Tier8Group.title",
+  "Icon": "ConverterShape_tier8",
+  "Children":
+  [
+    "#include:Scenarios/Converter/Hard/Toolbar/Categories/Tier8/Tier8_A"
+  ]
+}

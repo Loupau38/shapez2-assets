@@ -1,0 +1,59 @@
+{
+  "Levels": [
+    {
+      "Definition": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTierInitial",
+      "Lines": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTierInitial",
+      "Rewards": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTierInitial"
+    },
+    {
+      "Definition": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier1",
+      "Lines": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier1",
+      "Rewards": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier1"
+    },
+    {
+      "Definition": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier2",
+      "Lines": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier2",
+      "Rewards": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier2"
+    },
+    {
+      "Definition": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier3",
+      "Lines": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier3",
+      "Rewards": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier3"
+    },
+    {
+      "Definition": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier4",
+      "Lines": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier4",
+      "Rewards": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier4"
+    },
+    {
+      "Definition": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier5",
+      "Lines": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier5",
+      "Rewards": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier5"
+    },
+    {
+      "Definition": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier6",
+      "Lines": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier6",
+      "Rewards": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier6"
+    },
+    {
+      "Definition": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier7",
+      "Lines": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier7",
+      "Rewards": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier7"
+    },
+    {
+      "Definition": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier8",
+      "Lines": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier8",
+      "Rewards": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier8"
+    },
+    {
+      "Definition": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier9",
+      "Lines": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier9",
+      "Rewards": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTier9"
+    },
+    {
+      "Definition": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTierFinal",
+      "Lines": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTierFinal",
+      "Rewards": "#include:Scenarios/Converter/Hard/Milestones/MilestoneTierFinal"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "Id": "ConverterMilestoneTier6",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "LoopConverterTier6VD",
+  "Title": "@research.ConverterHardMilestoneTier6.title",
+  "Description": "@research.ConverterHardMilestoneTier6.description",
+  "IconId": "ConverterShape_tier6",
+  "SignatureShape": "XcXcXcXc",
+  "WikiEntryId": "WKIslands_Floors",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 1200
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 10000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 10
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTier6Amethyst"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Hard_Tier6_A_Group"
+    },
+
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_Crystals"
+    }
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "XyXy--Xy:--CuRyCu",
+          "Amount": 20000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "XbSwXgSw:SwXbSwXg:WgCgWbCb",
+          "Amount": 10000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "RcCcRcCc:P-P-XkP-:----P---:RwCwWwCw",
+          "Amount": 5000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "Id": "ConverterMilestoneTier7",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "LoopConverterTier7VD",
+  "Title": "@research.ConverterHardMilestoneTier7.title",
+  "Description": "@research.ConverterHardMilestoneTier7.description",
+  "IconId": "ConverterShape_tier7",
+  "SignatureShape": "XmXmXmXm",
+  "WikiEntryId": "WKProcessing_PinPusher",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 1600
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 15000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 10
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTier7Diamonds"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Hard_Tier7_A_Group"
+    },
+
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_SpaceFloor3"
+    }
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "XcXc--Xc:P-CuRcCu:Rw--Cw--",
+          "Amount": 20000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "cbcbcrcr:XrSwXbSw:SwXrSwXb:WbCbWrCr",
+          "Amount": 50000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "RmCmRmCm:cgcgXkcg:P-P-P-P-:RwCwWwCw",
+          "Amount": 35000
+        }
+      ]
+    }
+  ]
+}

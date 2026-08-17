@@ -1,0 +1,77 @@
+{
+  "Id": "ConverterMilestoneTier9",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "LoopConverterTierFinalVD",
+  "Title": "@research.ConverterHardMilestoneTier9.title",
+  "Description": "@research.ConverterHardMilestoneTier9.description",
+  "IconId": "ConverterShape_tier9",
+  "SignatureShape": "YkYkYkYk",
+  "WikiEntryId": "WKTradeStations_VortexGrandAssembler",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 2000
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 20000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 10
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTier9VortexTrader"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Hard_TierFinal_A_Group"
+    }
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "XrSwXrSw:XuWuXuWu:XkP-XkP-:P---P---:RwCwWwCw",
+          "Amount": 35000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "XgSwXgSw:XuWuXuWu:XkP-XkP-:P---P---:RwCwWwCw",
+          "Amount": 20000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "XbSwXbSw:XuWuXuWu:XkP-XkP-:P---P---:RwCwWwCw",
+          "Amount": 20000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "--cccycm:--XcXyXm:--SkSkSk:--WcWyWm:WwWwWwWw",
+          "Amount": 100000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "RwCwRwCw:ckckckck:XwXwXkXw:ckCuRwCu:RwckCwck",
+          "Amount": 50000
+        }
+      ]
+    }
+  ]
+}

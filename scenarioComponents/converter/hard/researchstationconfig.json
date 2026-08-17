@@ -1,0 +1,64 @@
+{
+  "Recipes": {
+    "XuCuXuCu": "RuCuRuCu",
+    "CuXuCuXu": "RuCuRuCu",
+
+    "XbXkXbXk:--Wb--Wb": "RgCgRgCg:Xb--Xb--",
+    "XkXbXkXb:Wb--Wb--": "RgCgRgCg:Xb--Xb--",
+
+    "XyXyXkXy:RuCuRuCu": "XyXy--Xy:--CuRyCu",
+    "XyXyXyXk:CuRuCuRu": "XyXy--Xy:--CuRyCu",
+    "XkXyXyXy:RuCuRuCu": "XyXy--Xy:--CuRyCu",
+    "XyXkXyXy:CuRuCuRu": "XyXy--Xy:--CuRyCu",
+
+    "XmCmXmCm:P-------:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:--P-----:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:----P---:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:------P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:P-P-----:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:P---P---:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:P-----P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:--P-P---:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:--P---P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:----P-P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:P-P-P---:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:P-P---P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:P---P-P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:--P-P-P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "XmCmXmCm:P-P-P-P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:P-------:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:--P-----:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:----P---:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:------P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:P-P-----:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:P---P---:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:P-----P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:--P-P---:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:--P---P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:----P-P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:P-P-P---:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:P-P---P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:P---P-P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:--P-P-P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+    "CmXmCmXm:P-P-P-P-:SwSwSwSw": "--XbXgXr:--XuXuXu:--XkXkXk",
+
+    "XwXuXwXu:P-SkP-Sk:Ck--Ck--": "XmXmXkXm",
+    "XuXwXuXw:SkP-SkP-:--Ck--Ck": "XmXmXkXm",
+
+    "XkYkXkYk": "XuWuXuWu:XkYkXkYk",
+    "YkXkYkXk": "XuWuXuWu:XkYkXkYk",
+
+
+    "----Yy--:----P---:----Cw--:----P---:----cc--": "cgcb--cr:XgXb--Xr",
+    "--Yy----:--P-----:--Cw----:--P-----:--cc----": "cgcb--cr:XgXb--Xr",
+    "Yy------:P-------:Cw------:P-------:cc------": "cgcb--cr:XgXb--Xr",
+    "------Yy:------P-:------Cw:------P-:------cc": "cgcb--cr:XgXb--Xr",
+
+    "----YyYy:----P-P-:----CwCw:----P-P-:----cccc": "--cccycm:--XcXyXm",
+    "--YyYy--:--P-P---:--CwCw--:--P-P---:--cccc--": "--cccycm:--XcXyXm",
+    "YyYy----:P-P-----:CwCw----:P-P-----:cccc----": "--cccycm:--XcXyXm",
+    "Yy----Yy:P-----P-:Cw----Cw:P-----P-:cc----cc": "--cccycm:--XcXyXm",
+
+    "YyYyYyYy:P-P-P-P-:CwCwCwCw:P-P-P-P-:cccccccc": "--WuWuWu:--YkYkYk"
+  }
+}

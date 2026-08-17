@@ -1,0 +1,451 @@
+{
+  "Title": "island-layout.Layout_Converter_Tier5_B.title",
+  "Description": "island-layout.Layout_Converter_Tier5_B.description",
+  "Icon": "Rocket_tier5B",
+  "ChunkCost":  22,
+  "IsSelectable": true,
+  "IsBuildable": true,
+  "IsRemovable": true,
+  "AccentColorPaletteIndex": 7,
+  "Modules": [
+    {
+      "Name": "ConverterRoofPanel_1x1",
+      "Transform":
+      {
+        "X": -1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 1
+      }
+    },
+    {
+      "Name": "ConverterBlock_1x3x1",
+      "Transform":
+      {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "ConverterConnector_1x1roofedSmall",
+      "Transform":
+      {
+        "X": -1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 1
+      }
+    },
+    {
+      "Name": "ConverterConnector_1x1roofedSmall",
+      "Transform":
+      {
+        "X": -1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 3
+      }
+    },
+    {
+      "Name": "ConverterConnector_1x1roofedSmall",
+      "Transform":
+      {
+        "X": 1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 1
+      }
+    },
+    {
+      "Name": "ConverterConnector_1x1roofedSmall",
+      "Transform":
+      {
+        "X": 1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 3
+      }
+    },
+    {
+      "Name": "ConverterSilo_1x1x1",
+      "Transform":
+      {
+        "X": -1,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 3
+      }
+    },
+    {
+      "Name": "ConverterSilo_1x1x1",
+      "Transform":
+      {
+        "X": -1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 1
+      }
+    },
+    {
+      "Name": "ConverterSilo_1x1x1",
+      "Transform":
+      {
+        "X": 1,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 3
+      }
+    },
+    {
+      "Name": "ConverterSilo_1x1x1",
+      "Transform":
+      {
+        "X": 1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 1
+      }
+    },
+    {
+      "Name": "ConverterInput_Shape",
+      "Transform":
+      {
+        "X": -1,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Input",
+      "Transform":
+      {
+        "X": -1,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterInput_Shape",
+      "Transform":
+      {
+        "X": -1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Input",
+      "Transform":
+      {
+        "X": -1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterInput_Shape",
+      "Transform":
+      {
+        "X": -1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Input",
+      "Transform":
+      {
+        "X": -1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterOutput_Shape",
+      "Transform":
+      {
+        "X": 1,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Output",
+      "Transform":
+      {
+        "X": 1,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "ConverterOutput_Shape",
+      "Transform":
+      {
+        "X": 1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Output",
+      "Transform":
+      {
+        "X": 1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "ConverterOutput_Shape",
+      "Transform":
+      {
+        "X": 1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Output",
+      "Transform":
+      {
+        "X": 1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "Greeble_Composite_ToSilo",
+      "Transform": {
+        "X": -1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 3
+      }
+    },
+    {
+      "Name": "Greeble_Composite_ToSilo",
+      "Transform": {
+        "X": -1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 1
+      }
+    },
+    {
+      "Name": "Greeble_Connection_Active",
+      "Transform": {
+        "X": -1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "Greeble_Wall_Clamp",
+      "Transform": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 3
+      }
+    },
+    {
+      "Name": "Greeble_Wall_Plated1x1",
+      "Transform": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 1
+      }
+    },
+    {
+      "Name": "Greeble_Center_Extension",
+      "Transform": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "Greeble_Composite_ToOutput",
+      "Transform": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "Greeble_Composite_ToSilo",
+      "Transform": {
+        "X": 1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 3
+      }
+    },
+    {
+      "Name": "Greeble_Wall_Plated1x1",
+      "Transform": {
+        "X": 1,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "Greeble_Composite_ToSilo",
+      "Transform": {
+        "X": 1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 1
+      }
+    },
+    {
+      "Name": "Greeble_Wall_Plated1x1",
+      "Transform": {
+        "X": 1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    }
+  ],
+  "IOs":
+  {
+    "Inputs": [
+      {
+        "X": -1,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 2
+      },
+      {
+        "X": -1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 2
+      },
+      {
+        "X": -1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    ],
+    "Outputs": [
+      {
+        "X": 1,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 0
+      },
+      {
+        "X": 1,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 0
+      },
+      {
+        "X": 1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 0
+      }
+    ],
+    "TopUI":
+    {
+      "X": -1,
+      "Y": 0,
+      "Z": 0,
+      "Rotation": 1
+    },
+    "Rockets": [
+      {
+        "Name": "converterRocket_1x1x1",
+        "Transform":
+        {
+          "X": -1,
+          "Y": -1,
+          "Z": 0,
+          "Rotation": 3
+        }
+      },
+      {
+        "Name": "converterRocket_1x1x1",
+        "Transform":
+        {
+          "X": -1,
+          "Y": 1,
+          "Z": 0,
+          "Rotation": 1
+        }
+      },
+      {
+        "Name": "converterRocket_1x1x1",
+        "Transform":
+        {
+          "X": 1,
+          "Y": -1,
+          "Z": 0,
+          "Rotation": 3
+        }
+      },
+      {
+        "Name": "converterRocket_1x1x1",
+        "Transform":
+        {
+          "X": 1,
+          "Y": 1,
+          "Z": 0,
+          "Rotation": 1
+        }
+      }
+    ]
+  },
+  "Recipe":
+  {
+    "Inputs": [
+      {
+        "Shape": "XcSwXcSw:XuWuXuWu:Xk--Xk--"
+      },
+      {
+        "Shape": "XmSwXmSw:XuWuXuWu:Xk--Xk--"
+      },
+      {
+        "Shape": "XySwXySw:XuWuXuWu:Xk--Xk--"
+      }
+    ],
+    "Outputs": [
+      {
+        "Shape": "XcXcXcXc"
+      },
+      {
+        "Shape": "XcXcXcXc"
+      },
+      {
+        "Shape": "XcXcXcXc"
+      }
+    ],
+    "RocketId": "Rocket_Tier_5",
+    "ConversionsPerRocket": 360,
+    "ConvertersPerFullBelt": 2
+  }
+}

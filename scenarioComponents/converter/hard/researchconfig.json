@@ -1,0 +1,47 @@
+{
+  "BaseChunkLimitMultiplier": 250,
+  "BaseBlueprintRewardMultiplier": 1000,
+  "InitialResearchPoints": 0,
+  "MaxShapeLayers": 5,
+  "ResearchLevelsAreProgressive": false,
+  "ResearchPointsGenerationMode": "ResearchStations",
+  "BlueprintCurrencyShapes": [
+    {
+      "Shape": "XuCuXuCu",
+      "RequiredUpgradeIds": ["ConverterMilestoneTier1"],
+      "Amount": 8
+    },
+    {
+      "Shape": "XbXkXbXk:--Wb--Wb",
+      "RequiredUpgradeIds": ["ConverterMilestoneTier3"],
+      "Amount": 32
+    },
+    {
+      "Shape": "XyXyXkXy:RuCuRuCu",
+      "RequiredUpgradeIds": ["ConverterMilestoneTier5"],
+      "Amount": 64
+    },
+    {
+      "Shape": "XmCmXmCm:P-P-P-P-:SwSwSwSw",
+      "RequiredUpgradeIds": ["ConverterMilestoneTier7"],
+      "Amount": 128
+    },
+    {
+      "Shape": "XwXuXwXu:P-SkP-Sk:Ck--Ck--",
+      "RequiredUpgradeIds": ["ConverterMilestoneTier8"],
+      "Amount": 256
+    },
+    {
+      "Shape": "----Yy--:----P---:----Cw--:----P---:----cc--",
+      "RequiredUpgradeIds": ["ConverterMilestoneTier_Final"],
+      "Amount": 512
+    }
+  ],
+  "ShapesConfigurationId": "DefaultShapesQuadConfiguration",
+  "ColorSchemeConfigurationId": "DefaultColorSchemeRGBFlex",
+  "IntroductionWikiEntryId": "WKConverterWelcome",
+  "InitiallyUnlockedUpgrades": [
+    "ConverterMilestoneTier_Initial"
+  ],
+  "TutorialConfig": "TCNoTutorial"
+}

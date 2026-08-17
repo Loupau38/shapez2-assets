@@ -2483,7 +2483,7 @@
         "Contents": [
             {
                 "$type": "Island",
-                "IslandId": "Layout_RailNode",
+                "IslandId": "Rail_Forward",
                 "Text": "wiki.WKTrains_Rails.text-intro-1"
             },
             {

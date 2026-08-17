@@ -1,0 +1,115 @@
+{
+  "IconicLevelShapes": "#include:Scenarios/SharedData/BasePlayerLevelShapes",
+  "Rewards": "#include:Scenarios/Converter/DefaultData/PlayerLevelRewards",
+  "RankDifficultyMultiplier": 4.0,
+  "GoalLines": [
+    {
+      "Id": "Operator_Tier1",
+      "Shape": "XuCuXuCu",
+      "ConvertedShape": "RuCuRuCu",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 28,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier1"]
+    },
+
+    {
+      "Id": "Operator_Tier3",
+      "Shape": "XbXkXbXk:--Wb--Wb",
+      "ConvertedShape": "RgCgRgCg:Xb--Xb--",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 23,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier3"]
+    },
+
+    {
+      "Id": "Operator_Tier5",
+      "Shape": "XyXyXkXy:RuCuRuCu",
+      "ConvertedShape": "XyXy--Xy:--CuRyCu",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 19,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier5"]
+    },
+
+
+
+    {
+      "Id": "Operator_Tier7",
+      "Shape": "XmCmXmCm:P-P-P-P-:SwSwSwSw",
+      "ConvertedShape": "--XbXgXr:--XuXuXu:--XkXkXk",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 19,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier7"]
+    },
+
+    {
+      "Id": "Operator_Tier8",
+      "Shape": "XwXuXwXu:P-SkP-Sk:Ck--Ck--",
+      "ConvertedShape": "XmXmXkXm",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 19,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier8"]
+    },
+
+    {
+      "Id": "Operator_Tier9",
+      "Shape": "XkYkXkYk",
+      "ConvertedShape": "XuWuXuWu:XkYkXkYk",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 19,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier9"]
+    },
+
+
+
+    {
+      "Id": "Operator_CoinTradeA",
+      "Shape": "----Yy--:----P---:----Cw--:----P---:----cc--",
+      "ConvertedShape": "cgcb--cr:XgXb--Xr",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 10,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier_Final"]
+    },
+    {
+      "Id": "Operator_CoinTradeB",
+      "Shape": "----YyYy:----P-P-:----CwCw:----P-P-:----cccc",
+      "ConvertedShape": "--cccycm:--XcXyXm",
+      "StartingAmount": 2000,
+      "ExponentialGrowthPercentPerLevel": 10,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier_Final"]
+    },
+    {
+      "Id": "Operator_CoinTradeC",
+      "Shape": "YyYyYyYy:P-P-P-P-:CwCwCwCw:P-P-P-P-:cccccccc",
+      "ConvertedShape": "--WuWuWu:--YkYkYk",
+      "StartingAmount": 1000,
+      "ExponentialGrowthPercentPerLevel": 10,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier_Final"]
+    },
+
+
+
+    {
+      "Id": "Random1",
+      "Randomized": true,
+      "StartingAmount": 200,
+      "ExponentialGrowthPercentPerLevel": 16,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier_Final"]
+    },
+    {
+      "Id": "Random2_Crystals",
+      "Randomized": true,
+      "RandomizedUseCrystals": true,
+      "StartingAmount": 200,
+      "ExponentialGrowthPercentPerLevel": 9,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier_Final"]
+    },
+    {
+      "Id": "Random3_Converter",
+      "Randomized": true,
+      "RandomizedExtraShapesPer10Level": ["Xr", "Xb", "Xg", "Xy", "Xc", "Xm", "Xw", "Yk" ],
+      "StartingAmount": 100,
+      "ExponentialGrowthPercentPerLevel": 3,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier_Final"]
+    }
+  ]
+}

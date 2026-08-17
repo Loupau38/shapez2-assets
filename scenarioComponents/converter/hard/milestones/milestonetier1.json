@@ -1,0 +1,66 @@
+{
+  "Id": "ConverterMilestoneTier1",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "LoopConverterTier1VD",
+  "WikiEntryId": "WKTrains_Intro",
+  "Title": "@research.ConverterHardMilestoneTier1.title",
+  "Description": "@research.ConverterHardMilestoneTier1.description",
+  "IconId": "ConverterShape_tier1",
+  "SignatureShape": "XuXuXuXu",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 300
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 2000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 6
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTier1Ruby"
+    },
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUPlayerLevel"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Hard_Tier1_A_Group"
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBFluids_Extraction"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBFluids_PainterTop"
+    }
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "Xk------",
+          "Amount": 2500
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "--Wu----",
+          "Amount": 2500
+        }
+      ]
+    }
+  ]
+}

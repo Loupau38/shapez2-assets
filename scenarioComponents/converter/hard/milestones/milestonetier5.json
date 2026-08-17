@@ -1,0 +1,66 @@
+{
+  "Id": "ConverterMilestoneTier5",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "LoopConverterTier5VD",
+  "Title": "@research.ConverterHardMilestoneTier5.title",
+  "Description": "@research.ConverterHardMilestoneTier5.description",
+  "IconId": "ConverterShape_tier5",
+  "WikiEntryId": "WKFluids_Mixing",
+  "SignatureShape": "XyXyXyXy",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 1000
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 8000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 10
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTier5Aquamarine"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Hard_Tier5_A_Group"
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_PinPusher"
+    }
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "XgSu----:SuXg----:WrCr----",
+          "Amount": 15000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "----XrSu:----SuXr:----WgCg",
+          "Amount": 7500
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "RyCyRyCy:----Xk--:RuCuWuCu",
+          "Amount": 4000
+        }
+      ]
+    }
+  ]
+}

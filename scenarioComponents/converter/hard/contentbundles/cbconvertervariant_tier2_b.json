@@ -1,0 +1,29 @@
+{
+  "Id": "CBConverterVariant_Tier2_B",
+  "IconId": "Empty",
+  "PreviewImageId": "CBConverterVariant_Tier2_B",
+
+  "Title": "@island-layout.Layout_Converter_Tier2_B.title",
+  "Description": "@island-layout.Layout_Converter_Tier2_B.description",
+
+  "Category": "TradeStations",
+  "RequiredMechanicIds": ["RUTier4Gold"],
+  "RequiredUpgradeIds": ["ConverterMilestoneTier2", "CBFluids_Mixer"],
+
+  "ShopDisplayMode": "Converter",
+  "LinkedConverter": "Layout_Converter_Hard_Tier2_B",
+
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 18
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Hard_Tier2_B_Group"
+    }
+  ]
+}

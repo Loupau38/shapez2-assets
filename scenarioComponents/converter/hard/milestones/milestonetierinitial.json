@@ -1,0 +1,108 @@
+{
+  "Id": "ConverterMilestoneTier_Initial",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "LoopConverterTier0VD",
+  "Title": "@research.ConverterHardMilestoneTierInitial.title",
+  "Description": "@research.ConverterHardMilestoneTierInitial.description",
+  "IconId": "ConverterShape_tier0",
+  "WikiEntryId": "WKTradeStations_ManufactureMode",
+
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 500
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 1000
+    },
+
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Hard_Tier0_A_Group"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBInnovation_DonationStation"
+    },
+
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBBelts_Core"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_FactoryFloor2"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_FactoryFloor3"
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_Blueprinting"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_SideUpgrades"
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBShapes_Extraction"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBCutting_HalfDestroyer"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBCutting_FullCutter"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBCutting_Swapper"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBRotating_Rotator"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBRotating_Rotator180"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBRotating_ReverseRotator"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBStacking_Stacker"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBStacking_BentStacker"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBBelts_Trash"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_SpaceBuilding"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBPlatformPack_Small"
+    },
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTradeStations"
+    }
+  ],
+
+  "Lines": []
+}

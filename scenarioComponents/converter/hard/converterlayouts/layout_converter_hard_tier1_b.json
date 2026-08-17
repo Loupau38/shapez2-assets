@@ -1,0 +1,270 @@
+{
+  "Title": "island-layout.Layout_Converter_Tier1_B.title",
+  "Description": "island-layout.Layout_Converter_Tier1_B.description",
+  "Icon": "Rocket_tier1B",
+  "ChunkCost": 10,
+  "IsSelectable": true,
+  "IsBuildable": true,
+  "IsRemovable": true,
+  "AccentColorPaletteIndex": 4,
+  "Modules": [
+    {
+      "Name": "ConverterRoofPanel_1x1",
+      "Transform": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 3
+      }
+    },
+    {
+      "Name": "ConverterBlock_1x3x1",
+      "Transform": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 1
+      }
+    },
+    {
+      "Name": "ConverterConnector_1x1roofed",
+      "Transform": {
+        "X": 0,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "ConverterSilo_1x1x1",
+      "Transform": {
+        "X": 1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 1
+      }
+    },
+    {
+      "Name": "ConverterInput_Shape",
+      "Transform": {
+        "X": 0,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Input",
+      "Transform": {
+        "X": 0,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterInput_Shape",
+      "Transform": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Input",
+      "Transform": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterInput_Shape",
+      "Transform": {
+        "X": 0,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Input",
+      "Transform": {
+        "X": 0,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    },
+    {
+      "Name": "ConverterOutput_Shape",
+      "Transform": {
+        "X": 0,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Output",
+      "Transform": {
+        "X": 0,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "ConverterOutput_Shape",
+      "Transform": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Output",
+      "Transform": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 0
+      }
+    },
+    {
+      "Name": "ConverterOutput_Shape",
+      "Transform": {
+        "X": 1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 3
+      }
+    },
+    {
+      "Name": "ConverterRoofArrow_Output",
+      "Transform": {
+        "X": 1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 3
+      }
+    },
+    {
+      "Name": "Greeble_Composite_FromInput",
+      "Transform": {
+        "X": 0,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 1
+      }
+    },
+    {
+      "Name": "Greeble_Composite_FromInput",
+      "Transform": {
+        "X": 0,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 3
+      }
+    },
+    {
+      "Name": "Greeble_Composite_ToSilo",
+      "Transform": {
+        "X": 0,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 0
+      }
+    }
+  ],
+  "IOs": {
+    "Inputs": [
+      {
+        "X": 0,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 2
+      },
+      {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 2
+      },
+      {
+        "X": 0,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 2
+      }
+    ],
+    "Outputs": [
+      {
+        "X": 0,
+        "Y": -1,
+        "Z": 0,
+        "Rotation": 0
+      },
+      {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "Rotation": 0
+      },
+      {
+        "X": 1,
+        "Y": 1,
+        "Z": 0,
+        "Rotation": 3
+      }
+    ],
+    "TopUI": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0,
+      "Rotation": 1
+    },
+    "Rockets": [
+      {
+        "Name": "converterRocket_1x1x1",
+        "Transform": {
+          "X": 1,
+          "Y": 1,
+          "Z": 0,
+          "Rotation": 1
+        }
+      }
+    ]
+  },
+  "Recipe": {
+    "Inputs": [
+      {
+        "Shape": "XrXr----"
+      },
+      {
+        "Shape": "RrCrRrCr:RuCuRuCu"
+      },
+      {
+        "Shape": "XrXr----"
+      }
+
+    ],
+    "Outputs": [
+      {
+        "Shape": "Su--Su--:Xr--Xr--"
+      },
+      {
+        "Shape": "Su--Su--:Xr--Xr--"
+      },
+      {
+        "Shape": "Su--Su--:Xr--Xr--"
+      }
+    ],
+    "RocketId": "Rocket_Tier_1",
+    "ConversionsPerRocket": 360,
+    "ConvertersPerFullBelt": 2
+  }
+}

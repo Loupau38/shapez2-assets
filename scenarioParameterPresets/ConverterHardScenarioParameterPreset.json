@@ -1,0 +1,99 @@
+{
+    "Version": "1",
+    "UniqueId": "converter-hard-scenario-parameter-preset",
+    "Title": "@scenario-preset.converter-hard.title",
+    "Description": "@scenario-preset.converter-hard.description",
+    "Parameters": {
+        "ScenarioId": "converter-hard-scenario",
+        "MapGenerationParameters": {
+            "FluidsSpawnPrimaryColors": true,
+            "FluidsSpawnSecondaryColors": false,
+            "FluidsSpawnTertiaryColors": false,
+            "FluidPatchLikelinessPercent": 30,
+            "FluidPatchBaseSize": 2,
+            "FluidPatchSizeGrowPercentPerChunk": 16,
+            "FluidPatchMaxSize": 7,
+            "ShapePatchLikelinessPercent": 100,
+            "ShapePatchBaseSize": 2,
+            "ShapePatchSizeGrowPercentPerChunk": 12,
+            "ShapePatchMaxSize": 9,
+            "ShapePatchShapeColorfulnessPercent": 100,
+            "ShapePatchRareShapeLikelinessPercent": 30,
+            "ShapePatchVeryRareShapeLikelinessPercent": 40,
+            "ShapePatchGenerationLikeliness": [
+                {
+                    "GenerationType": "PrimaryColorFullShapePure",
+                    "MinimumDistanceToOrigin": 36,
+                    "Weight": 140
+                },
+                {
+                    "GenerationType": "SecondaryColorFullShapePure",
+                    "MinimumDistanceToOrigin": 42,
+                    "Weight": 40
+                },
+                {
+                    "GenerationType": "TertiaryColorFullShapePure",
+                    "MinimumDistanceToOrigin": 50,
+                    "Weight": 20
+                },
+                {
+                    "GenerationType": "UncoloredFullShapePure",
+                    "MinimumDistanceToOrigin": 22,
+                    "MaximumDistanceToOrigin": 32,
+                    "Weight": 80
+                },
+                {
+                    "GenerationType": "PrimaryColorFullShapePure",
+                    "MinimumDistanceToOrigin": 22,
+                    "MaximumDistanceToOrigin": 32,
+                    "Weight": 80
+                },
+                {
+                    "GenerationType": "SecondaryColorFullShapePure",
+                    "MinimumDistanceToOrigin": 24,
+                    "MaximumDistanceToOrigin": 30,
+                    "Weight": 30
+                },
+                {
+                    "GenerationType": "TertiaryColorFullShapePure",
+                    "MinimumDistanceToOrigin": 26,
+                    "MaximumDistanceToOrigin": 28,
+                    "Weight": 10
+                },
+                {
+                    "GenerationType": "UncoloredFullShapePure",
+                    "MinimumDistanceToOrigin": 7,
+                    "MaximumDistanceToOrigin": 15,
+                    "Weight": 120
+                },
+                {
+                    "GenerationType": "PrimaryColorFullShapePure",
+                    "MinimumDistanceToOrigin": 7,
+                    "MaximumDistanceToOrigin": 15,
+                    "Weight": 60
+                },
+                {
+                    "GenerationType": "SecondaryColorFullShapePure",
+                    "MinimumDistanceToOrigin": 10,
+                    "MaximumDistanceToOrigin": 12,
+                    "Weight": 20
+                },
+                {
+                    "GenerationType": "UncoloredFullShapePure",
+                    "MinimumDistanceToOrigin": 0,
+                    "MaximumDistanceToOrigin": 3,
+                    "Weight": 160
+                },
+                {
+                    "GenerationType": "PrimaryColorFullShapePure",
+                    "MinimumDistanceToOrigin": 1,
+                    "MaximumDistanceToOrigin": 3,
+                    "Weight": 40
+                }
+            ]
+        },
+        "GameRuleParameters": {
+            "RuleIds": []
+        }
+    }
+}

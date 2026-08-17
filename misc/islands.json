@@ -40335,22 +40335,6 @@
             ]
         },
         {
-            "Id": "Layout_RailNode",
-            "Title": "island-layout.Layout_RailNode.title",
-            "Cost": 0,
-            "GroupId": "RedRailGroup",
-            "Chunks": [
-                {
-                    "Pos": {
-                        "x": 0,
-                        "y": 0,
-                        "z": 0
-                    },
-                    "BuildableTiles": []
-                }
-            ]
-        },
-        {
             "Id": "Layout_ResearchStation",
             "Title": "island-layout.Layout_ResearchStation.title",
             "Cost": 10,

@@ -1,0 +1,24 @@
+{
+  "$type": "CategoryToolbarElementData",
+  "Title": "island-toolbar.category-converters.title",
+  "Icon": "ConverterCategory",
+  "RememberPreferredChild": true,
+  "MechanicRequiredToUnlock": "RUTradeStations",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/SpaceBelt",
+    "#split",
+    "#include:Scenarios/Converter/Hard/Toolbar/Categories/Tier0Group",
+    "#include:Scenarios/Converter/Hard/Toolbar/Categories/Tier1Group",
+    "#include:Scenarios/Converter/Hard/Toolbar/Categories/Tier2Group",
+    "#include:Scenarios/Converter/Hard/Toolbar/Categories/Tier3Group",
+    "#include:Scenarios/Converter/Hard/Toolbar/Categories/Tier4Group",
+    "#include:Scenarios/Converter/Hard/Toolbar/Categories/Tier5Group",
+    "#include:Scenarios/Converter/Hard/Toolbar/Categories/Tier6Group",
+    "#include:Scenarios/Converter/Hard/Toolbar/Categories/Tier7Group",
+    "#include:Scenarios/Converter/Hard/Toolbar/Categories/Tier8Group",
+    "#split",
+    "#include:Scenarios/Converter/Hard/Toolbar/Categories/VortexGrandAssembler",
+    "#include:Scenarios/Converter/DefaultData/Toolbar/Categories/InnovationGroup"
+  ]
+}

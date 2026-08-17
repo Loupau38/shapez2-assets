@@ -18,7 +18,7 @@
     "#include:Scenarios/Converter/Regular/Toolbar/Categories/Tier7Group",
     "#include:Scenarios/Converter/Regular/Toolbar/Categories/Tier8Group",
     "#split",
-    "#include:Scenarios/Converter/DefaultData/Toolbar/Categories/VortexGrandAssembler",
+    "#include:Scenarios/Converter/Regular/Toolbar/Categories/VortexGrandAssembler",
     "#include:Scenarios/Converter/DefaultData/Toolbar/Categories/InnovationGroup"
   ]
 }

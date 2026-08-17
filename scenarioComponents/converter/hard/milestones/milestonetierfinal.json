@@ -1,0 +1,74 @@
+{
+  "Id": "ConverterMilestoneTier_Final",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "MilestoneClassicFinalVD",
+  "Title": "@research.ConverterHardMilestoneTierFinal.title",
+  "Description": "@research.ConverterHardMilestoneTierFinal.description",
+  "IconId": "ConverterVortex",
+  "SignatureShape": "YyYyYyYy:P-P-P-P-:CwCwCwCw:P-P-P-P-:cccccccc",
+  "WikiEntryId": "WKWires_MaM",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 3000
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 30000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 30
+    },
+
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_RandomizedGoals"
+    }
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "XcSwXcSw:XuWuXuWu:XkYkXkYk:cccccccc:RwCwWwCw",
+          "Amount": 75000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "XmSwXmSw:XuWuXuWu:XkYkXkYk:cmcmcmcm:RwCwWwCw",
+          "Amount": 60000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "XySwXySw:XuWuXuWu:XkYkXkYk:cycycycy:RwCwWwCw",
+          "Amount": 45000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "cwcwcwcu:XwXwXwXu:SkSkSkSw:WwWwWwWu:WkWkWkRw",
+          "Amount": 100000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "ckckcuck:XkXkXuXk:SwSwSkSw:WkWkWuWk:WwWwRkWw",
+          "Amount": 30000
+        }
+      ]
+    }
+  ]
+}

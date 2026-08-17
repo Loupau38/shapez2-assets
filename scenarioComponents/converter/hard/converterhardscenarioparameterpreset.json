@@ -1,0 +1,13 @@
+{
+  "Version": "1",
+  "UniqueId": "converter-hard-scenario-parameter-preset",
+  "Title": "@scenario-preset.converter-hard.title",
+  "Description": "@scenario-preset.converter-hard.description",
+  "Parameters": {
+    "ScenarioId": "converter-hard-scenario",
+    "MapGenerationParameters": "#include:Scenarios/Converter/Hard/ConverterHardMapGenerationParameters",
+    "GameRuleParameters": {
+      "RuleIds": []
+    }
+  }
+}
