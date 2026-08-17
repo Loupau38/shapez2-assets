@@ -1,0 +1,65 @@
+{
+  "Title": "@side-goal.hex-bulk-space",
+  "RequiredUpgradeIds": [
+    "CBSpecial_SpaceBuilding"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Islands_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 5
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HuHuHuHuHuHu:HuHuHuHuHuHu",
+          "Amount": 3000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 5
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GuGuGuGuGuGu:GuGuGuGuGuGu",
+          "Amount": 3000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 5
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "FuFuFuFuFuFu:FuFuFuFuFuFu",
+          "Amount": 3000
+        }
+      ]
+    }
+  ]
+}

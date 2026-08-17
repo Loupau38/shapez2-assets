@@ -1,0 +1,84 @@
+{
+  "Title": "@side-goal.blue-robot",
+  "RequiredUpgradeIds": [
+    "CBTrains_Core"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Trains_7_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Sb----Sb:Wb----Wb",
+          "Amount": 3000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_7_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Sb----Sb:Wb----Wb:Cu----Cu:Cb----Cb",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_7_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 5
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Sb----Sb:WbWuWuWb:Cu----Cu:Cb----Cb",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_7_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 14
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Sb----Sb:WbWuWuWb:CuSuSuCu:CbWrWrCb",
+          "Amount": 10000
+        }
+      ]
+    }
+  ]
+}

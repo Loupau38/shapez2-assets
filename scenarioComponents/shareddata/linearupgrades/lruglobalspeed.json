@@ -1,0 +1,28 @@
+{
+  "Id": "LRUGlobalSpeed",
+  "Title": "@research.LRUGlobalSpeed.title",
+  "Attribute": "@research.LRUGlobalSpeed.attribute",
+  "Description": "@research.LRUGlobalSpeed.description",
+  "Category": "Upgrades",
+  "DisplayType": "Percentage",
+  "Levels": [
+    {
+      "Value": 100
+    },
+    {
+      "Value": 125,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 50
+      }
+    },
+    {
+      "Value": 150,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 100
+      }
+    }
+  ],
+  "RequiredUpgradeIds": []
+}

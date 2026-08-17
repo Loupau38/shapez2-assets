@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hex-all-colors",
+  "RequiredUpgradeIds": [
+    "CBSpecial_PinPusher"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_PinPusher_6_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Hr--Hg--Hb--",
+          "Amount": 2000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_6_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrP-Hg--Hb--:--Hy--------",
+          "Amount": 3000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_6_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrP-HgP-Hb--:--Hy--Hc----",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_6_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrP-HgP-HbP-:--Hy--Hc--Hm",
+          "Amount": 5000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_6_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 16
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrP-HgP-HbP-:P-HyP-HcP-Hm:--P---P---P-:GwGwGwGwGwGw",
+          "Amount": 6000
+        }
+      ]
+    }
+  ]
+}

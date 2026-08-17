@@ -1,0 +1,582 @@
+[
+
+
+  {
+    "EntryId": "WKTutorialWelcome",
+    "CategoryId": "Misc"
+  },
+
+
+
+  {
+    "EntryId": "WKCameraNavigation_Movement",
+    "CategoryId": "CameraNavigation"
+  },
+  {
+    "EntryId": "WKCameraNavigation_Zoom",
+    "CategoryId": "CameraNavigation"
+  },
+  {
+    "EntryId": "WKCameraNavigation_Rotation",
+    "CategoryId": "CameraNavigation"
+  },
+  {
+    "EntryId": "WKCameraNavigation_CameraSnapping",
+    "CategoryId": "CameraNavigation"
+  },
+  {
+    "EntryId": "WKCameraNavigation_SwitchingFloors",
+    "CategoryId": "CameraNavigation",
+    "RequiredMechanicIds": ["RULayer2"]
+  },
+  {
+    "EntryId": "WKCameraNavigation_JumpToHub",
+    "CategoryId": "CameraNavigation"
+  },
+  {
+    "EntryId": "WKCameraNavigation_Visualizations",
+    "CategoryId": "CameraNavigation"
+  },
+  {
+    "EntryId": "WKCameraNavigation_MapMarkers",
+    "CategoryId": "CameraNavigation",
+    "RequiredMechanicIds": ["RUIslandPlacement"]
+  },
+
+
+
+  {
+    "EntryId": "WKPlacement_Placement",
+    "CategoryId": "Placement"
+  },
+  {
+    "EntryId": "WKPlacement_Rotation",
+    "CategoryId": "Placement"
+  },
+  {
+    "EntryId": "WKPlacement_Deletion",
+    "CategoryId": "Placement"
+  },
+  {
+    "EntryId": "WKPlacement_UndoRedo",
+    "CategoryId": "Placement"
+  },
+
+  {
+    "EntryId": "WKPlacement_AreaSelection",
+    "CategoryId": "Placement"
+  },
+  {
+    "EntryId": "WKPlacement_AreaDeletion",
+    "CategoryId": "Placement"
+  },
+  {
+    "EntryId": "WKPlacement_Toolbar",
+    "CategoryId": "Placement"
+  },
+  {
+    "EntryId": "WKPlacement_Mirroring",
+    "CategoryId": "Placement"
+  },
+  {
+    "EntryId": "WKPlacement_SwitchingVariants",
+    "CategoryId": "Placement"
+  },
+  {
+    "EntryId": "WKPlacement_ClearContents",
+    "CategoryId": "Placement"
+  },
+  {
+    "EntryId": "WKPlacement_FloorVisibility",
+    "CategoryId": "Placement",
+    "RequiredMechanicIds": ["RULayer2"]
+  },
+  {
+    "EntryId": "WKPlacement_Pipette",
+    "CategoryId": "Placement"
+  },
+  {
+    "EntryId": "WKPlacement_SelectConnected",
+    "CategoryId": "Placement"
+  },
+  {
+    "EntryId": "WKPlacement_FilterSelection",
+    "CategoryId": "Placement"
+  },
+
+
+
+  {
+    "EntryId": "WKBelts_Intro",
+    "CategoryId": "Belts"
+  },
+  {
+    "EntryId": "WKBelts_Placement",
+    "CategoryId": "Belts"
+  },
+  {
+    "EntryId": "WKBelts_Checkpoints",
+    "CategoryId": "Belts"
+  },
+  {
+    "EntryId": "WKBelts_Splitting",
+    "CategoryId": "Belts"
+  },
+  {
+    "EntryId": "WKBelts_Merging",
+    "CategoryId": "Belts"
+  },
+  {
+    "EntryId": "WKBelts_Lifts",
+    "CategoryId": "Belts",
+    "RequiredMechanicIds": ["RULayer2"]
+  },
+  {
+    "EntryId": "WKBelts_IdealRatios",
+    "CategoryId": "Belts"
+  },
+  {
+    "EntryId": "WKBelts_OverflowSplitter",
+    "CategoryId": "Belts",
+    "RequiredUpgradeIds": ["CBBelts_OverflowSplitter"]
+  },
+
+
+  
+  {
+    "EntryId": "WKBlueprints_Intro",
+    "CategoryId": "Blueprints"
+  },
+  {
+    "EntryId": "WKBlueprints_Library",
+    "CategoryId": "Blueprints"
+  },
+  {
+    "EntryId": "WKBlueprints_Sharing",
+    "CategoryId": "Blueprints"
+  },
+  {
+    "EntryId": "WKBlueprints_Icons",
+    "CategoryId": "Blueprints"
+  },
+  {
+    "EntryId": "WKBlueprints_Flipping",
+    "CategoryId": "Blueprints"
+  },
+  {
+    "EntryId": "WKBlueprints_Folders",
+    "CategoryId": "Blueprints"
+  },
+  {
+    "EntryId": "WKBlueprints_Toolbar",
+    "CategoryId": "Blueprints"
+  },
+  {
+    "EntryId": "WKBlueprints_PasteLast",
+    "CategoryId": "Blueprints"
+  },
+  {
+    "EntryId": "WKBlueprints_Cost",
+    "CategoryId": "Blueprints"
+  },
+
+
+
+  {
+    "EntryId": "WKShapes_Shapes",
+    "CategoryId": "Shapes"
+  },
+  {
+    "EntryId": "WKShapes_ShapeViewer",
+    "CategoryId": "Shapes"
+  },
+  {
+    "EntryId": "WKShapes_Code",
+    "CategoryId": "Shapes"
+  },
+  {
+    "EntryId": "WKShapes_Pins",
+    "CategoryId": "Shapes",
+    "RequiredUpgradeIds": ["CBSpecial_PinPusher"]
+  },
+  {
+    "EntryId": "WKShapes_Crystals",
+    "CategoryId": "Shapes",
+    "RequiredUpgradeIds": ["CBSpecial_Crystals"]
+  },
+  {
+    "EntryId": "WKShapes_Predictions",
+    "CategoryId": "Shapes"
+  },
+  {
+    "EntryId": "WKShapes_ShapeLayerLimit",
+    "CategoryId": "Shapes"
+  },
+  {
+    "EntryId": "WKShapes_CreatingQuarters",
+    "CategoryId": "Shapes"
+  },
+  {
+    "EntryId": "WKShapes_CreatingDiagonals",
+    "CategoryId": "Shapes"
+  },
+  {
+    "EntryId": "WKShapes_Overhangs",
+    "CategoryId": "Shapes"
+  },
+
+
+
+  {
+    "EntryId": "WKProcessing_Intro",
+    "CategoryId": "Processing"
+  },
+  {
+    "EntryId": "WKProcessing_BuildingMode",
+    "CategoryId": "Processing"
+  },
+  {
+    "EntryId": "WKProcessing_Floors",
+    "CategoryId": "Processing",
+    "RequiredMechanicIds": ["RULayer2"]
+  },
+  {
+    "EntryId": "WKProcessing_Extractor",
+    "CategoryId": "Processing"
+  },
+  {
+    "EntryId": "WKProcessing_HalfDestroyer",
+    "CategoryId": "Processing"
+  },
+  {
+    "EntryId": "WKProcessing_Rotator",
+    "CategoryId": "Processing"
+  },
+  {
+    "EntryId": "WKProcessing_Cutter",
+    "CategoryId": "Processing",
+    "RequiredUpgradeIds": ["CBCutting_FullCutter"]
+  },
+  {
+    "EntryId": "WKProcessing_PinPusher",
+    "CategoryId": "Processing",
+    "RequiredUpgradeIds": ["CBSpecial_PinPusher"]
+  },
+  {
+    "EntryId": "WKProcessing_Swapper",
+    "CategoryId": "Processing",
+    "RequiredUpgradeIds": ["CBCutting_Swapper"]
+  },
+  {
+    "EntryId": "WKProcessing_Stacker",
+    "CategoryId": "Processing",
+    "RequiredUpgradeIds": ["CBStacking_Stacker"]
+  },
+
+
+
+
+
+  
+  {
+    "EntryId": "WKFluids_Intro",
+    "CategoryId": "Fluids"
+  },
+  {
+    "EntryId": "WKFluids_FluidMiners",
+    "CategoryId": "Fluids"
+  },
+  {
+    "EntryId": "WKFluids_Pump",
+    "CategoryId": "Fluids"
+  },
+  {
+    "EntryId": "WKFluids_Pipes",
+    "CategoryId": "Fluids"
+  },
+  {
+    "EntryId": "WKFluids_FluidLaunchers",
+    "CategoryId": "Fluids"
+  },
+
+  {
+    "EntryId": "WKFluids_SpacePipes",
+    "CategoryId": "Fluids"
+  },
+  {
+    "EntryId": "WKFluids_Painting",
+    "CategoryId": "Fluids"
+  },
+  {
+    "EntryId": "WKFluids_Mixing",
+    "CategoryId": "Fluids"
+  },
+  {
+    "EntryId": "WKFluids_FluidTank",
+    "CategoryId": "Fluids"
+  },
+  {
+    "EntryId": "WKFluids_CrystalGenerator",
+    "CategoryId": "Fluids"
+  },
+  {
+    "EntryId": "WKFluids_ColorMode",
+    "CategoryId": "Fluids"
+  },
+  {
+    "EntryId": "WKFluids_ColorBlindness",
+    "CategoryId": "Fluids"
+  },
+
+
+
+
+
+  {
+    "EntryId": "WKIslands_SpacePlatforms",
+    "CategoryId": "Islands"
+  },
+  {
+    "EntryId": "WKIslands_SpaceMode",
+    "CategoryId": "Islands"
+  },
+  {
+    "EntryId": "WKIslands_PlatformLimit",
+    "CategoryId": "Islands"
+  },
+  {
+    "EntryId": "WKIslands_Floors",
+    "CategoryId": "Islands"
+  },
+  {
+    "EntryId": "WKIslands_ShapeMiners",
+    "CategoryId": "Islands"
+  },
+  {
+    "EntryId": "WKIslands_SpaceBelts",
+    "CategoryId": "Islands"
+  },
+  {
+    "EntryId": "WKIslands_SpaceBeltLifts",
+    "CategoryId": "Islands"
+  },
+  {
+    "EntryId": "WKIslands_Foundations",
+    "CategoryId": "Islands"
+  },
+  {
+    "EntryId": "WKIslands_ModularBuilds",
+    "CategoryId": "Islands"
+  },
+
+
+
+  {
+    "EntryId": "WKTrains_Intro",
+    "CategoryId": "Trains"
+  },
+  {
+    "EntryId": "WKTrains_Locomotives",
+    "CategoryId": "Trains"
+  },
+  {
+    "EntryId": "WKTrains_Wagons",
+    "CategoryId": "Trains"
+  },
+  {
+    "EntryId": "WKTrains_ShapeTransport",
+    "CategoryId": "Trains"
+  },
+  {
+    "EntryId": "WKTrains_FluidTransport",
+    "CategoryId": "Trains"
+  },
+  {
+    "EntryId": "WKTrains_Rails",
+    "CategoryId": "Trains"
+  },
+  {
+    "EntryId": "WKTrains_TrainStops",
+    "CategoryId": "Trains"
+  },
+  {
+    "EntryId": "WKTrains_TrainStations",
+    "CategoryId": "Trains"
+  },
+  {
+    "EntryId": "WKTrains_TrainRoutes",
+    "CategoryId": "Trains"
+  },
+  {
+    "EntryId": "WKTrains_SpacerWagons",
+    "CategoryId": "Trains"
+  },
+  {
+    "EntryId": "WKTrains_SupporterEdition",
+    "CategoryId": "Trains"
+  },
+
+
+
+  {
+    "EntryId": "WKWires_WiresSignals",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_Truthiness",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_ConstantSignal",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_BeltFilter",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_BeltReader",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_PipeGate",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_Button",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_LogicGates",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_Display",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_VirtualProcessing",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_ShapeAnalyzer",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_WireCrossings",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_WireTransmission",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_GlobalTransmission",
+    "CategoryId": "Wires"
+  },
+  {
+    "EntryId": "WKWires_MaM",
+    "CategoryId": "Wires"
+  },
+
+
+
+
+  {
+    "EntryId": "WKVortexLTD_Handbook",
+    "CategoryId": "VortexLTD"
+  },
+  {
+    "EntryId": "WKVortexLTD_VerticalClearance",
+    "CategoryId": "VortexLTD",
+    "RequiredMechanicIds": ["RULayer3"],
+    "UnavailableIfLocked": true
+  },
+  {
+    "EntryId": "WKVortexLTD_Stilts",
+    "CategoryId": "VortexLTD",
+    "RequiredMechanicIds": ["RUPinPushing"],
+    "UnavailableIfLocked": true
+  },
+  {
+    "EntryId": "WKVortexLTD_Pigment",
+    "CategoryId": "VortexLTD",
+    "RequiredMechanicIds": ["RUFluids"],
+    "UnavailableIfLocked": true
+  },
+  {
+    "EntryId": "WKVortexLTD_RailIncident",
+    "CategoryId": "VortexLTD",
+    "RequiredMechanicIds": ["RUTrains"],
+    "UnavailableIfLocked": true
+  },
+  {
+    "EntryId": "WKVortexLTD_NinthColor",
+    "CategoryId": "VortexLTD",
+    "RequiredMechanicIds": ["RUColorMixing"],
+    "UnavailableIfLocked": true
+  },
+  {
+    "EntryId": "WKVortexLTD_CrystalBrief",
+    "CategoryId": "VortexLTD",
+    "RequiredMechanicIds": ["RUCrystals"],
+    "UnavailableIfLocked": true
+  },
+  {
+    "EntryId": "WKVortexLTD_CompletionNotice",
+    "CategoryId": "VortexLTD",
+    "RequiredMechanicIds": ["RUWires"],
+    "UnavailableIfLocked": true
+  },
+  {
+    "EntryId": "WKVortexLTD_Anomaly221",
+    "CategoryId": "VortexLTD",
+    "RequiredMechanicIds": ["RUWires"],
+    "UnavailableIfLocked": true
+  },
+  {
+    "EntryId": "WKVortexLTD_BoardMinutes",
+    "CategoryId": "VortexLTD",
+    "RequiredMechanicIds": ["RUWires"],
+    "UnavailableIfLocked": true
+  },
+  {
+    "EntryId": "WKVortexLTD_VasquezLog",
+    "CategoryId": "VortexLTD",
+    "RequiredMechanicIds": ["RUInfiniteGoals"],
+    "UnavailableIfLocked": true
+  },
+  {
+    "EntryId": "WKVortexLTD_Singularity",
+    "CategoryId": "VortexLTD",
+    "RequiredMechanicIds": ["RUInfiniteGoals"],
+    "UnavailableIfLocked": true
+  },
+
+
+
+  {
+    "EntryId": "WKMisc_MapGeneration",
+    "CategoryId": "Misc"
+  },
+  {
+    "EntryId": "WKMisc_Challenges",
+    "CategoryId": "Misc"
+  },
+  {
+    "EntryId": "WKMisc_Difficulty",
+    "CategoryId": "Misc"
+  },
+  {
+    "EntryId": "WKMisc_ConsoleCommands",
+    "CategoryId": "Misc"
+  },
+  {
+    "EntryId": "WKMisc_Feedback",
+    "CategoryId": "Misc"
+  },
+  {
+    "EntryId": "WKMisc_GameModes",
+    "CategoryId": "Misc"
+  }
+]

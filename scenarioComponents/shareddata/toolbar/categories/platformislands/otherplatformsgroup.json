@@ -1,0 +1,14 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-group.OtherPlatformIslandsGroup.title",
+  "Icon": "OtherPlatformIslandsGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/OtherPlatformsGroup/PlatformT4",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/OtherPlatformsGroup/PlatformL3",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/OtherPlatformsGroup/PlatformL4",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/OtherPlatformsGroup/PlatformS4",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/OtherPlatformsGroup/PlatformC5"
+  ]
+}

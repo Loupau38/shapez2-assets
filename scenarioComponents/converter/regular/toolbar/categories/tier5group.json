@@ -1,0 +1,18 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-group.Tier5Group.title",
+  "Icon": "ConverterShape_tier5",
+  "Children":
+  [
+    {
+      "$type": "IslandBasedPlacementToolbarElementData",
+      "IslandGroup": "Layout_Converter_Regular_Tier5_A_Group",
+      "PlacementInitiatorId": "Layout_Converter_Regular_Tier5_A_Initiator"
+    },
+    {
+      "$type": "IslandBasedPlacementToolbarElementData",
+      "IslandGroup": "Layout_Converter_Regular_Tier5_B_Group",
+      "PlacementInitiatorId": "Layout_Converter_Regular_Tier5_B_Initiator"
+    }
+  ]
+}

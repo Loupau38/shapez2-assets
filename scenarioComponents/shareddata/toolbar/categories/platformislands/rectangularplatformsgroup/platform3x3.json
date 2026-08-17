@@ -1,0 +1,5 @@
+{
+  "$type": "IslandBasedPlacementToolbarElementData",
+  "IslandGroup": "FoundationGroup_3x3",
+  "PlacementInitiatorId": "Platform3X3PlacementInitiator"
+}

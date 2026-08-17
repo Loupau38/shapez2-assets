@@ -1,0 +1,5 @@
+{
+  "$type": "IslandBasedPlacementToolbarElementData",
+  "IslandGroup": "YellowTrainProducerGroup",
+  "PlacementInitiatorId": "TrainProducerPlacementInitiator_Yellow"
+}

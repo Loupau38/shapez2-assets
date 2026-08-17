@@ -1,0 +1,24 @@
+{
+  "$type": "CustomRequirementBasedUnlockableCategoryToolbarElementData",
+  "Title": "island-toolbar.category-Rail.title",
+  "Icon": "TrainsCategory",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/SpaceBelt",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/SpacePipe",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/NavigationGroup",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainProducerCargoGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainProducerGroup",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainStationGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainDockLoadingGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainDockUnloadingGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainDockTransferGroup",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/RailRoutersGroup",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/DecorationsGroup"
+  ],
+  "MechanicRequiredToUnlock": "RUTrains"
+}

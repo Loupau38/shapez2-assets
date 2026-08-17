@@ -1,0 +1,27 @@
+{
+  "Id": "Milestone_ColorMixing",
+  "PreviewImageId": "Placeholder",
+  "IconId": "building.MixerDefaultVariant",
+
+  "VideoId": "MilestoneClassicMixerVD",
+  "WikiEntryId": "WKFluids_Mixing",
+  
+  "Title": "@research.Milestone_ColorMixing.title",
+  "Description": "@research.Milestone_ColorMixing.description",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 500
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 15000
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBFluids_Mixer"
+    }
+  ]
+}

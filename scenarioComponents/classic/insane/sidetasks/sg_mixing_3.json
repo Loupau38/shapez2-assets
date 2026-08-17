@@ -1,0 +1,84 @@
+{
+  "Title": "@side-goal.insane-doomed-creature",
+  "RequiredUpgradeIds": [
+    "CBFluids_Mixer"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Mixing_3_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "SuSuSuSu:WrWrWrWr",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_3_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "SwSwSwSw:WrWrWrWr:CuCuCuCu",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_3_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "SwSwSwSw:WrWrWrWr:CmCmCmCm:WuWuWuWu",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_3_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 15
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "SwSwSwSw:WrWrWrWr:CmCmCmCm:WbWbWbWb:CgCgCgCg",
+          "Amount": 14000
+        }
+      ]
+    }
+  ]
+}

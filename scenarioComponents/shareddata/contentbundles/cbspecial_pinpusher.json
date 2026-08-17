@@ -1,0 +1,30 @@
+{
+  "Id": "CBSpecial_PinPusher",
+  "IconId": "building.PinPusherDefaultVariant",
+  "PreviewImageId": "CBSpecial_PinPusher",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBSpecial_PinPusher.title",
+  "Description": "@research.CBSpecial_PinPusher.description",
+
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 12
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "PinPusherDefaultVariant"
+    },
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUPinPushing"
+    }
+  ]
+}

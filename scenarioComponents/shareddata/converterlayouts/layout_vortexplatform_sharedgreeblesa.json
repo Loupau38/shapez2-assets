@@ -1,0 +1,420 @@
+{
+  "Name": "Greeble_Center_Extension",
+  "Transform":
+  {
+    "X": -2,
+    "Y": 0,
+    "Z": 0,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Connection_Inactive",
+  "Transform":
+  {
+    "X": -2,
+    "Y": 0,
+    "Z": 0,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Composite_ToOutput",
+  "Transform":
+  {
+    "X": -1,
+    "Y": 0,
+    "Z": 1,
+    "Rotation": 3
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x2",
+  "Transform":
+  {
+    "X": 0,
+    "Y": 0,
+    "Z": 0,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x1partial",
+  "Transform":
+  {
+    "X": 0,
+    "Y": 0,
+    "Z": 2,
+    "Rotation": 0
+  }
+},
+
+
+
+
+
+
+
+
+
+
+{
+  "Name": "Greeble_Composite_FromInput",
+  "Transform":
+  {
+    "X": -2,
+    "Y": -1,
+    "Z": 0,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Wall_Plated1x1",
+  "Transform":
+  {
+    "X": -2,
+    "Y": -1,
+    "Z": 0,
+    "Rotation": 3
+  }
+},
+{
+  "Name": "Greeble_Wall_Plated1x2partial",
+  "Transform":
+  {
+    "X": -1,
+    "Y": -1,
+    "Z": 0,
+    "Rotation": 2
+  }
+},
+{
+  "Name": "Greeble_Wall_Clamp",
+  "Transform":
+  {
+    "X": -1,
+    "Y": -1,
+    "Z": 1,
+    "Rotation": 3
+  }
+},
+{
+  "Name": "Greeble_Composite_ToPlated",
+  "Transform":
+  {
+    "X": -1,
+    "Y": -1,
+    "Z": 1,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x1",
+  "Transform":
+  {
+    "X": 0,
+    "Y": -1,
+    "Z": 0,
+    "Rotation": 3
+  }
+},
+{
+  "Name": "Greeble_Wall_Plated1x2partial",
+  "Transform":
+  {
+    "X": 0,
+    "Y": -1,
+    "Z": 1,
+    "Rotation": 2
+  }
+},
+{
+  "Name": "Greeble_Wall_Plated1x1",
+  "Transform":
+  {
+    "X": 0,
+    "Y": -1,
+    "Z": 2,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x2",
+  "Transform":
+  {
+    "X": 0,
+    "Y": -1,
+    "Z": 0,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Wall_Plated1x1",
+  "Transform":
+  {
+    "X": 0,
+    "Y": -1,
+    "Z": 2,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Center_Pipe",
+  "Transform":
+  {
+    "X": -1,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Connection_Pipe",
+  "Transform":
+  {
+    "X": -1,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Connection_Pipe",
+  "Transform":
+  {
+    "X": -1,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Composite_ToOutput",
+  "Transform":
+  {
+    "X": 0,
+    "Y": -2,
+    "Z": 2,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Wall_Plated1x3partial",
+  "Transform":
+  {
+    "X": 0,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 2
+  }
+},
+{
+  "Name": "Greeble_Wall_Plated1x3",
+  "Transform":
+  {
+    "X": 0,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 3
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x1",
+  "Transform":
+  {
+    "X": 0,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x1",
+  "Transform":
+  {
+    "X": 0,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Center_Pipe",
+  "Transform":
+  {
+    "X": 1,
+    "Y": -2,
+    "Z": 2,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Connection_Inactive",
+  "Transform":
+  {
+    "X": 1,
+    "Y": -2,
+    "Z": 2,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x1",
+  "Transform":
+  {
+    "X": 1,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 2
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x1",
+  "Transform":
+  {
+    "X": 1,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x2",
+  "Transform":
+  {
+    "X": 1,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Wall_Plated1x1",
+  "Transform":
+  {
+    "X": 1,
+    "Y": -2,
+    "Z": 2,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Center_Output",
+  "Transform":
+  {
+    "X": 2,
+    "Y": -2,
+    "Z": 2,
+    "Rotation": 3
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x1",
+  "Transform":
+  {
+    "X": 2,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 2
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x1",
+  "Transform":
+  {
+    "X": 2,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 3
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x1",
+  "Transform":
+  {
+    "X": 2,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x2",
+  "Transform":
+  {
+    "X": 2,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x1partial",
+  "Transform":
+  {
+    "X": 2,
+    "Y": -2,
+    "Z": 2,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Center_Pipe",
+  "Transform":
+  {
+    "X": 3,
+    "Y": -2,
+    "Z": 2,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Connection_Inactive",
+  "Transform":
+  {
+    "X": 3,
+    "Y": -2,
+    "Z": 2,
+    "Rotation": 2
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x1",
+  "Transform":
+  {
+    "X": 3,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 2
+  }
+},
+{
+  "Name": "Greeble_Wall_Plated1x3",
+  "Transform":
+  {
+    "X": 3,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 0
+  }
+},
+{
+  "Name": "Greeble_Wall_Hangar1x2",
+  "Transform":
+  {
+    "X": 3,
+    "Y": -2,
+    "Z": 0,
+    "Rotation": 1
+  }
+},
+{
+  "Name": "Greeble_Wall_Plated1x1",
+  "Transform":
+  {
+    "X": 3,
+    "Y": -2,
+    "Z": 2,
+    "Rotation": 1
+  }
+}

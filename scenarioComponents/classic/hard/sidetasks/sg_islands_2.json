@@ -1,0 +1,102 @@
+{
+  "Title": "@side-goal.red-stone-glider",
+  "RequiredUpgradeIds": [
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Islands_2_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 20
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "----CrRu",
+          "Amount": 750
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_2_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CrCuCrRu",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_2_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CrCuCrRu:--Cr--Cr",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_2_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CrCuCrRu:CuCrCuCr",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_2_5",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CrCuCrRu:CuCrCuCr:--Cu--Cu",
+          "Amount": 1800
+        }
+      ]
+    }
+  ]
+}

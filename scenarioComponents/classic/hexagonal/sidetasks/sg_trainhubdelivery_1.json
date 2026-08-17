@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hex-flower-fossil",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_TrainHubDelivery_1_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "------HrHrHr:------FyFyFy",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "------HrHrHr:------FyFyFy:------GwGwGw",
+          "Amount": 10000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "crcrcrHrHrHr:------FyFyFy:------GwGwGw",
+          "Amount": 10000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 7
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "crcrcrHrHrHr:cycycyFyFyFy:------GwGwGw",
+          "Amount": 10000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 18
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "crcrcrHrHrHr:cycycyFyFyFy:cwcwcwGwGwGw",
+          "Amount": 18000
+        }
+      ]
+    }
+  ]
+}

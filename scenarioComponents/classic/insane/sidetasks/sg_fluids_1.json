@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.insane-scrambled-specimen",
+  "RequiredUpgradeIds": [
+    "CBFluids_Extraction"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Fluids_1_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CgWg----:Cu------",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_1_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--Su----:CgWg----:CrWr----:Cu------",
+          "Amount": 2000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_1_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--SuSu--:CgWgWgCg:CrWrWrCr:Cu----Cu",
+          "Amount": 2000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_1_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 60
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Su--Su--:WgWgWgWg:--Su--Su:WrWrWrWr",
+          "Amount": 2500
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_1_5",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 60
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Cg--Cg--:CrCgCrCg:CuCrCuCr:--Cu--Cu",
+          "Amount": 2500
+        }
+      ]
+    }
+  ]
+}

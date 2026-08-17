@@ -1,0 +1,78 @@
+[
+  {
+    "Id": "CameraNavigation",
+    "IconId": "CameraIcon",
+    "TitleId": "wiki.category.CameraNavigation"
+  },
+  {
+    "Id": "Placement",
+    "IconId": "PlacementAndSelectionIcon",
+    "TitleId": "wiki.category.Placement"
+  },
+  {
+    "Id": "Belts",
+    "IconId": "ShapeTransportGroup",
+    "TitleId": "wiki.category.Belts"
+  },
+  {
+    "Id": "Blueprints",
+    "IconId": "Blueprints",
+    "TitleId": "wiki.category.Blueprints",
+    "RequiredMechanicIds": ["RUBlueprints"]
+  },
+  {
+    "Id": "Shapes",
+    "IconId": "ShapeCategory",
+    "TitleId": "wiki.category.Shapes"
+  },
+  {
+    "Id": "Processing",
+    "IconId": "BuildingsGeneralIcon",
+    "TitleId": "wiki.category.Processing"
+  },
+  {
+    "Id": "Research",
+    "IconId": "InnovationCategory",
+    "TitleId": "wiki.category.Research"
+  },
+  {
+    "Id": "Islands",
+    "IconId": "PlatformsCategory",
+    "TitleId": "wiki.category.Islands",
+    "RequiredMechanicIds": ["RUIslandPlacement"]
+  },
+  {
+    "Id": "Fluids",
+    "IconId": "FluidsCategory",
+    "TitleId": "wiki.category.Fluids",
+    "RequiredMechanicIds": ["RUFluids"]
+  },
+  {
+    "Id": "Trains",
+    "IconId": "TrainsCategory",
+    "TitleId": "wiki.category.Trains",
+    "RequiredMechanicIds": ["RUTrains"]
+  },
+  {
+    "Id": "TradeStations",
+    "IconId": "ConverterCategory",
+    "TitleId": "wiki.category.TradeStations",
+    "RequiredMechanicIds": ["RUTradeStations"]
+  },
+  {
+    "Id": "Wires",
+    "IconId": "SignalsCategory",
+    "TitleId": "wiki.category.Wires",
+    "RequiredMechanicIds": ["RUWires"]
+  },
+  {
+    "Id": "VortexLTD",
+    "IconId": "ConverterVortex",
+    "TitleId": "wiki.category.VortexLTD"
+  },
+  {
+    "Id": "Misc",
+    "IconId": "Folder",
+    "TitleId": "wiki.category.Misc"
+  }
+]

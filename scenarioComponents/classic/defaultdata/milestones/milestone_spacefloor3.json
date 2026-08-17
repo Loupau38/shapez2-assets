@@ -1,0 +1,27 @@
+{
+  "Id": "Milestone_SpaceFloor3",
+  "PreviewImageId": "Placeholder",
+  "IconId": "GenericLayerUnlock",
+  
+  "VideoId": "MilestoneClassicSpaceLayer3VD",
+  "WikiEntryId": "WKIslands_Floors",
+  
+  "Title": "@research.Milestone_PlatformLayer3.title",
+  "Description": "@research.Milestone_PlatformLayer3.description",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 1000
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 15000
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_SpaceFloor3"
+    }
+  ]
+}

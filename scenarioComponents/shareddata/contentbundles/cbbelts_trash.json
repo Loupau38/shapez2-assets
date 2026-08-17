@@ -1,0 +1,26 @@
+{
+  "Id": "CBBelts_Trash",
+  "IconId": "building.TrashDefaultVariant",
+  "PreviewImageId": "CBBelts_Trash",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBBelts_Trash.title",
+  "Description": "@research.CBBelts_Trash.description",
+
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 4
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "TrashDefaultVariant"
+    }
+  ]
+}

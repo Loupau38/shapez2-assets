@@ -1,0 +1,48 @@
+{
+  "Id": "CBTrains_LinePackSecondary",
+  "IconId": "RailRoutingGroup",
+  "PreviewImageId": "CBTrains_LinePackSecondary",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBTrains_LinePackSecondary.title",
+  "Description": "@research.CBTrains_LinePackSecondary.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": ["RUTrains"],
+  "RequiredUpgradeIds": ["CBTrains_LinePackPrimary"],
+  "ShopDisplayMode": "Bundle",
+  
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 32
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "CyanRailGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "CyanTrainProducerGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "MagentaRailGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "MagentaTrainProducerGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "YellowRailGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "YellowTrainProducerGroup"
+    }
+  ]
+}

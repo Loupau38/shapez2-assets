@@ -1,0 +1,65 @@
+{
+  "Title": "@side-goal.hex-bulk-train",
+  "RequiredUpgradeIds": [
+    "CBTrains_Core"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Trains_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 10
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GbGbGbGbGbGb:GbGbGbGbGbGb:GbGbGbGbGbGb",
+          "Amount": 16000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 10
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "FgFgFgFgFgFg:FgFgFgFgFgFg:FgFgFgFgFgFg",
+          "Amount": 16000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 10
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrHrHrHr:HrHrHrHrHrHr:HrHrHrHrHrHr",
+          "Amount": 16000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "FixedPatches": [
+    {
+      "Shape": "FgFgFgFgFgFg",
+      "Position_LC": {
+        "x": 31,
+        "y": 30
+      },
+      "LocalTiles": [
+        {},
+        {
+          "x": -1,
+          "y": -2
+        },
+        {
+          "y": -1
+        },
+        {
+          "x": -1,
+          "y": -1
+        }
+      ]
+    },
+    {
+      "Shape": "GuGuGuGuGuGu",
+      "Position_LC": {
+        "x": 31,
+        "y": 34
+      },
+      "LocalTiles": [
+        {},
+        {
+          "y": 1
+        },
+        {
+          "x": -1,
+          "y": 1
+        },
+        {
+          "x": -1,
+          "y": 2
+        }
+      ]
+    },
+    {
+      "Shape": "HrHrHrHrHrHr",
+      "Position_LC": {
+        "x": 29,
+        "y": 32
+      },
+      "LocalTiles": [
+        {},
+        {
+          "x": -1
+        },
+        {
+          "x": -1,
+          "y": -1
+        },
+        {
+          "x": -2
+        }
+      ]
+    },
+    {
+      "Shape": "GbGbGbGbGbGb",
+      "Position_LC": {
+        "x": 33,
+        "y": 32
+      },
+      "LocalTiles": [
+        {},
+        {
+          "x": 1
+        },
+        {
+          "y": 1
+        },
+        {
+          "y": -1
+        }
+      ]
+    }
+  ]
+}

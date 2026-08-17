@@ -1,0 +1,13 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-group.RectangularPlatformIslandsGroup.title",
+  "Icon": "RectangularPlatformIslandsGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/RectangularPlatformsGroup/Platform2X2",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/RectangularPlatformsGroup/Platform2X3",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/RectangularPlatformsGroup/Platform2X4",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/RectangularPlatformsGroup/Platform3X3"
+  ]
+}

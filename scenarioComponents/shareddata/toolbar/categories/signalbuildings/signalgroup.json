@@ -1,0 +1,11 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "building.SignalSource.title",
+  "Icon": "SignalWirelessTransmissionGroup",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/SignalGroup/ControlledSignalTransmitter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/SignalGroup/ControlledSignalReceiver",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/SignalGroup/GlobalSignalReceiver"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.rose-dew",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_TrainHubDelivery_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--Sg----:--Wg----",
+          "Amount": 9000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cbSgcbcb:cbWgcbcb",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cbSgcbcb:cbWgcbcb:RrCr----",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 7
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cbSgcbcb:cbWgcbcb:RrCrRuRu:ccccRuRu",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 18
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--Sg--Sg:--Wg--Wg:RrCrRrCr:cccccccc",
+          "Amount": 20000
+        }
+      ]
+    }
+  ]
+}

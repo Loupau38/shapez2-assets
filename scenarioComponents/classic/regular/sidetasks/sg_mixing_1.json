@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.yellow-bug",
+  "RequiredUpgradeIds": [
+    "CBFluids_Mixer"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Mixing_1_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--Wy--Wy",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_1_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RyWyRyWy",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_1_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-WyP-Wy:Ry--Ry--",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_1_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-WyP-Wy:Ry--Ry--:CuCuCuCu",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_1_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 16
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-WyP-Wy:Ry--Ry--:CbCbCbCb",
+          "Amount": 14000
+        }
+      ]
+    }
+  ]
+}

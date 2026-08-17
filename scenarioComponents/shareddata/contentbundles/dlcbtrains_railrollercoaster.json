@@ -1,0 +1,31 @@
+{
+  "Id": "DLCBTrains_RailRollerCoaster",
+  "IconId": "layout.Layout_TrainRollerCoasterLoop",
+  "PreviewImageId": "DLCBTrains_RailRollerCoaster",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.DLCBTrains_RailRollerCoaster.title",
+  "Description": "@research.DLCBTrains_RailRollerCoaster.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": ["RUTrains"],
+  "RequiredResearchIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 0
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainTwistersGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainLoopsGroup"
+    }
+  ]
+}

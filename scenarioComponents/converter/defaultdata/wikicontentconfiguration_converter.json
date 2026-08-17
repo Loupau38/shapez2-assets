@@ -1,0 +1,9 @@
+{
+  "Categories": [
+    "#include:Scenarios/SharedData/BaseWikiCategories"
+  ],
+  "WikiEntries": [
+    "#include:Scenarios/SharedData/BaseWikiEntries",
+    "#include:Scenarios/Converter/DefaultData/WikiEntries_Converter"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "Id": "Milestone_Initial",
+  "PreviewImageId": "Placeholder",
+  "IconId": "Empty",
+
+  "VideoId": "MilestoneClassicInitialVD",
+  
+  "Title": "@research.Milestone_InitialOnboarding.title",
+  "Description": "@research.Milestone_InitialOnboarding.description",
+  
+  "WikiEntryId": "WKVortexLTD_Handbook",
+
+  
+  "Rewards": [
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBBelts_Core"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBShapes_Extraction"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBCutting_HalfDestroyer"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBRotating_Rotator"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_Blueprinting"
+    }
+  ],
+
+  "Lines": []
+}

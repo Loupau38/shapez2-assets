@@ -1,0 +1,106 @@
+{
+  "IconicLevelShapes": "#include:Scenarios/SharedData/BasePlayerLevelShapes",
+  "Rewards": "#include:Scenarios/SharedData/BasePlayerLevelRewards",
+  "RankDifficultyMultiplier": 1.0,
+  "GoalLines": [
+    {
+      "Id": "Reuse_Fluids",
+      "Shape": "RbRbRbRb:CrCrCrCr",
+      "StartingAmount": 15000,
+      "ExponentialGrowthPercentPerLevel": 18,
+      "RequiredUpgradeIds": ["CBFluids_Extraction"]
+    },
+    {
+      "Id": "Reuse_Trains",
+      "Shape": "RuRgRuRg:SbSbSbSb",
+      "StartingAmount": 12000,
+      "ExponentialGrowthPercentPerLevel": 17,
+      "RequiredUpgradeIds": ["CBTrains_Core"]
+    },
+    {
+      "Id": "Reuse_PinPusher",
+      "Shape": "RbCbCbCb:RuCuCuCu:WgWrWgWr",
+      "StartingAmount": 10000,
+      "ExponentialGrowthPercentPerLevel": 16,
+      "RequiredUpgradeIds": ["CBSpecial_PinPusher"]
+    },
+    {
+      "Id": "Reuse_Mixing",
+      "Shape": "SuP-P-Su:P-P-P-P-:RbCgCgRb",
+      "StartingAmount": 8000,
+      "ExponentialGrowthPercentPerLevel": 16,
+      "RequiredUpgradeIds": ["CBFluids_Mixer"]
+    },
+    {
+      "Id": "Reuse_IslandLayer3",
+      "Shape": "CcCcP-P-:WwWwCcCc:----WwWw",
+      "StartingAmount": 8000,
+      "ExponentialGrowthPercentPerLevel": 16,
+      "RequiredUpgradeIds": ["CBSpecial_SpaceFloor3"]
+    },
+    {
+      "Id": "Reuse_Crystals",
+      "Shape": "RyP-RyP-:SwRuSwRu",
+      "StartingAmount": 8000,
+      "ExponentialGrowthPercentPerLevel": 15,
+      "RequiredUpgradeIds": ["CBSpecial_Crystals"]
+    },
+    {
+      "Id": "Reuse_Vortex",
+      "Shape": "RrcrWrcr:CwcwCwcw",
+      "StartingAmount": 8000,
+      "ExponentialGrowthPercentPerLevel": 15,
+      "RequiredUpgradeIds": ["CBTrains_VortexDelivery"]
+    },
+    {
+      "Id": "Reuse_Final",
+      "Shape": "cwRwcwCw:cwcwcwcw:CcCcCcCc:CcCcCcCc",
+      "StartingAmount": 8000,
+      "ExponentialGrowthPercentPerLevel": 15,
+      "RequiredUpgradeIds": ["CBSpecial_RandomizedGoals"]
+    },
+    {
+      "Id": "Reuse_PostFinal0",
+      "Shape": "XrXbXrXb:WbWbWbWb:--Xg--Xg",
+      "StartingAmount": 3000,
+      "ExponentialGrowthPercentPerLevel": 15,
+      "RequiredUpgradeIds": ["Milestone_PostFinal_Tier0"]
+    },
+    {
+      "Id": "Reuse_PostFinal1",
+      "Shape": "XyXyXcXc:XmP-XmP-:--Wm--Wm",
+      "StartingAmount": 3000,
+      "ExponentialGrowthPercentPerLevel": 15,
+      "RequiredUpgradeIds": ["Milestone_PostFinal_Tier1"]
+    },
+    {
+      "Id": "Reuse_PostFinal2",
+      "Shape": "XwXkXwXk:SySwSySw:P-P-P-P-:SwSySwSy",
+      "StartingAmount": 3000,
+      "ExponentialGrowthPercentPerLevel": 15,
+      "RequiredUpgradeIds": ["Milestone_PostFinal_Tier2"]
+    },
+    {
+      "Id": "Reuse_PostFinal3",
+      "Shape": "YkYwYkYw:P-P-P-P-:YwYkYwYk:WuWbWgWr",
+      "StartingAmount": 3000,
+      "ExponentialGrowthPercentPerLevel": 15,
+      "RequiredUpgradeIds": ["Milestone_PostFinal_Tier3"]
+    },
+    {
+      "Id": "Random1",
+      "Randomized": true,
+      "StartingAmount": 1000,
+      "ExponentialGrowthPercentPerLevel": 5,
+      "RequiredUpgradeIds": ["CBSpecial_RandomizedGoals"]
+    },
+    {
+      "Id": "Random2_Crystals",
+      "Randomized": true,
+      "RandomizedUseCrystals": true,
+      "StartingAmount": 1000,
+      "ExponentialGrowthPercentPerLevel": 4,
+      "RequiredUpgradeIds": ["CBSpecial_RandomizedGoals"]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hex-rectangle",
+  "RequiredUpgradeIds": [
+    "CBFluids_Extraction"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Fluids_3_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--FrFr------",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_3_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--FrFr--FrFr",
+          "Amount": 2000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_3_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--FrFr--FrFr:HrHr--HrHr--",
+          "Amount": 2000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_3_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 4
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--FrFr--FrFr:HrHr--HrHr--:--FbFb--FbFb",
+          "Amount": 2000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_3_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 12
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--FrFr--FrFr:HrHr--HrHr--:--FbFb--FbFb:HbHb--HbHb--",
+          "Amount": 2500
+        }
+      ]
+    }
+  ]
+}

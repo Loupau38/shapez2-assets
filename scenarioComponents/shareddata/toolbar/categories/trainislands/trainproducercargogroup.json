@@ -1,0 +1,13 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-toolbar.TrainProducerCargoGroup.title",
+  "Icon": "TrainCargoGroup",
+  "RememberPreferredChild": false,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainCargoGroup/ShapeWagonFactory",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainCargoGroup/FluidWagonFactory",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainCargoGroup/FillerWagonFactory"
+  ]
+}

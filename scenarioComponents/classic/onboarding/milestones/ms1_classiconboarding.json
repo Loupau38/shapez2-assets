@@ -1,0 +1,51 @@
+{
+  "Id": "MS1_ClassicOnboarding",
+  "PreviewImageId": "Placeholder",
+  "IconId": "Empty",
+
+  "Title": "@research.Milestone_OnboardingStacker.title",
+  "Description": "@research.Milestone_OnboardingStacker.description",
+  
+  "VideoId": "LoopStackerStraightVD",
+  "WikiEntryId": "WKProcessing_Stacker",
+
+  "Rewards": [
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBStacking_Stacker"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_SideUpgrades"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_FactoryFloor2"
+    }
+  ],
+  
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "CuCuCuCu",
+          "Amount": 10
+        },
+        {
+          "Shape": "Cu------",
+          "Amount": 60
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "RrRrRrRr",
+          "Amount": 10
+        }
+      ],
+      "StartingOffset": 1,
+      "ReusedAtNextMilestone": true
+    }
+  ]
+}

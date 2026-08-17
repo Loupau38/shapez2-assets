@@ -1,0 +1,29 @@
+{
+  "Levels": [
+    {
+      "Definition": "#include:Scenarios/Classic/Onboarding/Milestones/MilestoneInitial_ClassicOnboarding",
+      "Rewards": "#include:Scenarios/Classic/Onboarding/Milestones/MilestoneInitial_ClassicOnboarding",
+      "Lines": "#include:Scenarios/Classic/Onboarding/Milestones/MilestoneInitial_ClassicOnboarding"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/Onboarding/Milestones/MS1_ClassicOnboarding",
+      "Rewards": "#include:Scenarios/Classic/Onboarding/Milestones/MS1_ClassicOnboarding",
+      "Lines": "#include:Scenarios/Classic/Onboarding/Milestones/MS1_ClassicOnboarding"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/Onboarding/Milestones/MS2_ClassicOnboarding",
+      "Rewards": "#include:Scenarios/Classic/Onboarding/Milestones/MS2_ClassicOnboarding",
+      "Lines": "#include:Scenarios/Classic/Onboarding/Milestones/MS2_ClassicOnboarding"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/Onboarding/Milestones/MS3_ClassicOnboarding",
+      "Rewards": "#include:Scenarios/Classic/Onboarding/Milestones/MS3_ClassicOnboarding",
+      "Lines": "#include:Scenarios/Classic/Onboarding/Milestones/MS3_ClassicOnboarding"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/Onboarding/Milestones/MS4_ClassicOnboarding",
+      "Rewards": "#include:Scenarios/Classic/Onboarding/Milestones/MS4_ClassicOnboarding",
+      "Lines": "#include:Scenarios/Classic/Onboarding/Milestones/MS4_ClassicOnboarding"
+    }
+  ]
+}

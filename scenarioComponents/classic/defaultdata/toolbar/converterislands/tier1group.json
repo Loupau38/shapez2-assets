@@ -1,0 +1,23 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-group.TierCMYGroup.title",
+  "Icon": "ConverterShape_CMY",
+  "Children":
+  [
+    {
+      "$type": "IslandBasedPlacementToolbarElementData",
+      "IslandGroup": "Layout_Classic_Regular_Tier1_CyanA_Group",
+      "PlacementInitiatorId": "Layout_Classic_Regular_Tier1_CyanA_Initiator"
+    },
+    {
+      "$type": "IslandBasedPlacementToolbarElementData",
+      "IslandGroup": "Layout_Classic_Regular_Tier1_MagentaA_Group",
+      "PlacementInitiatorId": "Layout_Classic_Regular_Tier1_MagentaA_Initiator"
+    },
+    {
+      "$type": "IslandBasedPlacementToolbarElementData",
+      "IslandGroup": "Layout_Classic_Regular_Tier1_YellowA_Group",
+      "PlacementInitiatorId": "Layout_Classic_Regular_Tier1_YellowA_Initiator"
+    }
+  ]
+}

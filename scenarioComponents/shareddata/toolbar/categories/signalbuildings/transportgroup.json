@@ -1,0 +1,12 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "building.WireBuilding.title",
+  "Icon": "SignalTransportGroup",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/TransportGroup/Wires",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/TransportGroup/WireBridge",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/TransportGroup/SignalTransmitterSender",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/TransportGroup/SignalTransmitterReceiver"
+  ]
+}

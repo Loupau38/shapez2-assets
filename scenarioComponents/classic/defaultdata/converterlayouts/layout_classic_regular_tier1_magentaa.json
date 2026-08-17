@@ -1,0 +1,26 @@
+{
+  "Title": "island-layout.Layout_Classic_Regular_Tier1_MagentaA.title",
+  "Description": "island-layout.Layout_Classic_Regular_Tier1_MagentaA.description",
+  "Icon": "ConverterShape_tier6",
+  "AccentColorPaletteIndex": 9,
+  "#include:Scenarios/Classic/DefaultData/ConverterLayouts/Layout_Classic_Regular_Tier1_BaseA",
+  "Recipe": {
+    "Inputs": [
+      {
+        "Shape": "XrXr----"
+      },
+      {
+        "Shape": "XbXb----"
+      }
+    ],
+    "Outputs": [
+      {
+        "Shape": "XmXmXmXm"
+      }
+    ],
+    "RocketId": "Rocket_Tier_0",
+    "ConversionsPerRocket": 540,
+    "ConvertersPerFullBelt": 2,
+    "RequiredUpgradeIds": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "Id": "CBDecorations_Labels",
+  "IconId": "building.LabelDefaultVariant",
+  "PreviewImageId": "CBDecorations_Labels",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBDecorations_Labels.title",
+  "Description": "@research.CBDecorations_Labels.description",
+  
+  "Category": "Decorations",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+
+  "ShopDisplayMode": "Bundle",
+  
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 4
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "LabelDefaultVariant"
+    }
+  ]
+}

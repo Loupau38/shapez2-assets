@@ -1,0 +1,84 @@
+{
+  "Title": "@side-goal.hard-postFinalT2-2",
+  "RequiredUpgradeIds": [
+    "Milestone_PostFinal_Tier1"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_PostFinalT2_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Xk--XkRu",
+          "Amount": 9000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PostFinalT2_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "XkcwXk--",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PostFinalT2_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cycycycy:XkcwXk--",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PostFinalT2_2_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 20
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 150
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cycycycy:XkcwXk--:--Cy----",
+          "Amount": 20000
+        }
+      ]
+    }
+  ]
+}

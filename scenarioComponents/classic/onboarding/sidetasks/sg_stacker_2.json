@@ -1,0 +1,66 @@
+{
+  "Title": "@side-goal.stack-and-cut",
+  "RequiredUpgradeIds": ["MS1_ClassicOnboarding"],
+  "SideQuests": [
+    {
+      "Id": "SG_Stacker_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "XyXyXyXy:CuCuCuCu",
+          "Amount": 60
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "XyXy----:CuCu----",
+          "Amount": 120
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Xy------:Cu------",
+          "Amount": 120
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_2_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 4
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Xy--Xy--:Cu--Cu--",
+          "Amount": 120
+        }
+      ]
+    }
+  ]
+}

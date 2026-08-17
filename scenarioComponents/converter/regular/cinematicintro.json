@@ -1,0 +1,40 @@
+{
+  "Steps": [
+    {
+      "PositionX": 0,
+      "PositionY": 0,
+      "Zoom": 20000,
+      "RotationDegrees": 90,
+      "Angle": 70,
+      "Text": "@tutorial.TSConverterCinematricIntro.step-intro",
+      "TransitionDuration": 15
+    },
+    {
+      "PositionX": -10.5,
+      "PositionY": -9,
+      "Zoom": 300,
+      "RotationDegrees": 30,
+      "Angle": 70,
+      "Text": "@tutorial.TSConverterCinematricIntro.step-converter-hub",
+      "TransitionDuration": 10
+    },
+    {
+      "PositionX": 100.5,
+      "PositionY": -9,
+      "Zoom": 300,
+      "RotationDegrees": 20,
+      "Angle": 65,
+      "Text": "@tutorial.TSConverterCinematricIntro.step-polishers",
+      "TransitionDuration": 3
+    },
+    {
+      "PositionX": 100.5,
+      "PositionY": -9,
+      "Zoom": 250,
+      "RotationDegrees": 0,
+      "Angle": 60,
+      "Text": "@tutorial.TSConverterCinematricIntro.step-final",
+      "TransitionDuration": 3
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "Id": "CBWires_Core",
+  "IconId": "SignalTransportGroup",
+  "PreviewImageId": "CBWires_Core",
+  "VideoId": "PlaceholderVideoVD",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBWires_Core.title",
+  "Description": "@research.CBWires_Core.description",
+
+  "Category": "Wires",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 20
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUWires"
+    },
+
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "WireDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "WireBridgeVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "WireTransmitterSenderVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "WireTransmitterReceiverVariant"
+    },
+    
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "BeltFilterDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "BeltReaderDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "PipeGateDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "ConstantSignalDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "DisplayDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "Display2x2Variant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "Display3x3Variant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "ButtonDefaultVariant"
+    }
+    
+  ]
+}

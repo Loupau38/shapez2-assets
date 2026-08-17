@@ -1,0 +1,66 @@
+{
+  "Title": "@side-goal.stacking-step-by-step",
+  "RequiredUpgradeIds": ["MS1_ClassicOnboarding"],
+  "SideQuests": [
+    {
+      "Id": "SG_Stacker_3_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RrRrRrRr:WbWbWbWb",
+          "Amount": 60
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_3_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RrRrRrRr:WbWbWbWb:RrRrRrRr",
+          "Amount": 120
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_3_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RrRrRrRr:WbWbWbWb:RrRrRrRr:WbWbWbWb",
+          "Amount": 120
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_3_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 4
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Rr------:Wb------:Rr------:Wb------",
+          "Amount": 120
+        }
+      ]
+    }
+  ]
+}

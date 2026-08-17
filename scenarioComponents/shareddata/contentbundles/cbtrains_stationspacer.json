@@ -1,0 +1,27 @@
+{
+  "Id": "CBTrains_StationSpacer",
+  "IconId": "layout.Layout_TrainSpacerStraightShape",
+  "PreviewImageId": "CBTrains_StationSpacer",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBTrains_StationSpacer.title",
+  "Description": "@research.CBTrains_StationSpacer.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": ["RUTrains"],
+  "RequiredResearchIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 4
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainStationStraightSpacerShapeGroup"
+    }
+  ]
+}

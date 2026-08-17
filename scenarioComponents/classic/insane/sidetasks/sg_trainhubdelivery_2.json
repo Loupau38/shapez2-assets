@@ -1,0 +1,27 @@
+{
+  "Title": "@side-goal.insane-flower-challenge",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_TrainHubDelivery_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 40
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 500
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cwcwcwP-:CgcmCgcg:Cg--CgP-:cm----P-:----cmCy",
+          "Amount": 50000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-toolbar.TrainStationGroup.title",
+  "Icon": "TrainStopsGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainStationsGroup/TrainQuickStation",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainStationsGroup/TrainWaitStation",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainDockGroups/ShapeSpacerStraight"
+  ]
+}

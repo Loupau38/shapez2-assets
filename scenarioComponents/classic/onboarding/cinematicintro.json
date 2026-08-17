@@ -1,0 +1,49 @@
+{
+  "Steps": [
+    {
+      "PositionX": 0,
+      "PositionY": 0,
+      "Zoom": 20000,
+      "RotationDegrees": 90,
+      "Angle": 70,
+      "Text": "@tutorial.TSCinematricIntro.step-intro",
+      "TransitionDuration": 15
+    },
+    {
+      "PositionX": -10.5,
+      "PositionY": -9,
+      "Zoom": 200,
+      "RotationDegrees": 20,
+      "Angle": 70,
+      "Text": "@tutorial.TSCinematricIntro.step-vortex-platform",
+      "TransitionDuration": 15
+    },
+    {
+      "PositionX": -10.5,
+      "PositionY": -9,
+      "Zoom": 40,
+      "RotationDegrees": 0,
+      "Angle": 77,
+      "Text": "@tutorial.TSCinematricIntro.step-vortex",
+      "TransitionDuration": 5
+    },
+    {
+      "PositionX": -60,
+      "PositionY": -7.75,
+      "Zoom": 100,
+      "RotationDegrees": 0,
+      "Angle": 77,
+      "Text": "@tutorial.TSCinematricIntro.step-asteroids",
+      "TransitionDuration": 5
+    },
+    {
+      "PositionX": -45.15,
+      "PositionY": -7.75,
+      "Zoom": 14.22,
+      "RotationDegrees": 0,
+      "Angle": 77,
+      "Text": "@tutorial.TSCinematricIntro.step-final",
+      "TransitionDuration": 5
+    }
+  ]
+}

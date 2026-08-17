@@ -1,0 +1,27 @@
+[
+  {
+    "EntryId": "WKTradeStations_Overview",
+    "CategoryId": "TradeStations"
+  },
+
+  {
+    "EntryId": "WKClassicTradeStations_RGB",
+    "CategoryId": "TradeStations",
+    "RequiredMechanicIds": ["RUTradeStations"]
+  },
+  {
+    "EntryId": "WKClassicTradeStations_CMY",
+    "CategoryId": "TradeStations",
+    "RequiredMechanicIds": ["RUClassicTier1CMY"]
+  },
+  {
+    "EntryId": "WKClassicTradeStations_WK",
+    "CategoryId": "TradeStations",
+    "RequiredMechanicIds": ["RUClassicTier2WK"]
+  },
+  {
+    "EntryId": "WKClassicTradeStations_VGA",
+    "CategoryId": "TradeStations",
+    "RequiredMechanicIds": ["RUClassicTier3VGA"]
+  }
+]

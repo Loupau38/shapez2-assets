@@ -1,0 +1,84 @@
+{
+  "Title": "@side-goal.hex-baka-fellow",
+  "RequiredUpgradeIds": [
+    "CBSpecial_SpaceBuilding"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Islands_4_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 20
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrHrHrHr:--FuFu------",
+          "Amount": 800
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_4_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrHrHrHr:--FuFuFuFu--",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_4_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrHrHrHr:--FuFuFuFu--:--Gb----Gb--",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_4_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrHrHrHr:FgFuFuFuFuFg:--Gb----Gb--",
+          "Amount": 1800
+        }
+      ]
+    }
+  ]
+}

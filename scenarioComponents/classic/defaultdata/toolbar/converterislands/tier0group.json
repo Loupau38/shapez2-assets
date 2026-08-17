@@ -1,0 +1,23 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-group.TierRGBGroup.title",
+  "Icon": "ConverterShape_RGB",
+  "Children":
+  [
+    {
+      "$type": "IslandBasedPlacementToolbarElementData",
+      "IslandGroup": "Layout_Classic_Regular_Tier0_RedA_Group",
+      "PlacementInitiatorId": "Layout_Classic_Regular_Tier0_RedA_Initiator"
+    },
+    {
+      "$type": "IslandBasedPlacementToolbarElementData",
+      "IslandGroup": "Layout_Classic_Regular_Tier0_GreenA_Group",
+      "PlacementInitiatorId": "Layout_Classic_Regular_Tier0_GreenA_Initiator"
+    },
+    {
+      "$type": "IslandBasedPlacementToolbarElementData",
+      "IslandGroup": "Layout_Classic_Regular_Tier0_BlueA_Group",
+      "PlacementInitiatorId": "Layout_Classic_Regular_Tier0_BlueA_Initiator"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "FormatVersion": 3,
+  "GameVersion": 1058,
+  "UniqueId": "insane-scenario",
+  "SupportedGameModes": ["RegularGameMode"],
+  "Title": "@scenario.insane.title",
+  "Description": "@scenario.insane.description",
+  "PreviewImageId": "ScenarioBackground_Classic_Insane",
+  "IsTutorial": false,
+  "ExampleShapes": [
+    "RyckRyck:SwcySwcy:WyCyWyCy",
+    "RuCbCuRb:SgWrWrSg:WrCgCgWr:WrCrCrWr",
+    "SwSwSwSw:WrWrWrWr:CmCmCmCm:WbWbWbWb:CgCgCgCg",
+    "P-CwRwCw:CrP-P-P-:--CrRrCr:WwCwRwCw:--P-P-P-",
+    "CmCmCmCm:CyCwCwCy:CwP-P-Cw:CyCyCyCy:P-CwCwP-",
+    "crcrcrcr:CwCwCwCw:cccccc--:CbCbCb--:--cw----",
+    "RmCcWcCm:--cm--cc:RcccCmcm:cmcccccm:cw--cw--"
+  ],
+  "Progression": {
+    "Levels": "#include:Scenarios/Classic/Insane/MilestoneReferences",
+    "SideQuestGroups": "#include:Scenarios/Classic/Insane/SideTaskReferences",
+    "ScenarioContent": "#include:Scenarios/Classic/DefaultData/ResearchContentBundles",
+    "LinearUpgrades": "#include:Scenarios/Classic/DefaultData/ResearchLinearUpgrades",
+    "WikiConfiguration": "#include:Scenarios/Classic/DefaultData/WikiContentConfiguration_Classic"
+  },
+  "PlayerBadge": {
+    "Title": "@player-badge.classic-insane.title",
+    "ImageId": "OperatorBadgeClassicInsane"
+  },
+  "Mechanics": "#include:Scenarios/SharedData/ResearchMechanics",
+  "StartingLocation": "#include:Scenarios/Classic/Insane/StartingLocation",
+  "ResearchConfig": "#include:Scenarios/Classic/Insane/ResearchConfig",
+  "PlayerLevelConfig": "#include:Scenarios/Classic/Insane/PlayerLevelConfig",
+  "ConvertersConfig": "#include:Scenarios/Classic/DefaultData/ConvertersConfig",
+  "ResearchStationConfig": "#include:Scenarios/SharedData/EmptyResearchStationConfig",
+  "RailColorsConfig": "#include:Scenarios/SharedData/RailColorsConfig",
+  "ToolbarConfig": "#include_raw:Scenarios/Classic/DefaultData/Toolbar/ToolbarConfigWithConverters"
+}

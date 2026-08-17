@@ -1,0 +1,31 @@
+{
+  "Id": "CBWires_UniversalTransmission",
+  "IconId": "building.WireGlobalTransmitterReceiverVariant",
+  "PreviewImageId": "CBWires_UniversalTransmission",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBWires_UniversalTransmission.title",
+  "Description": "@research.CBWires_UniversalTransmission.description",
+
+  "Category": "Wires",
+  "RequiredUpgradeIds": ["CBWires_Core"],
+  "RequiredMechanicIds": ["RULayer3"],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 10
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "ControlledSignalReceiverVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "ControlledSignalTransmitterVariant"
+    }
+  ]
+}

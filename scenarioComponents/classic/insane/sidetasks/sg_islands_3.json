@@ -1,0 +1,83 @@
+{
+  "Title": "@side-goal.insane-lifted-stacking",
+  "RequiredUpgradeIds": [
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Islands_3_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 20
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CrCrCuCu:CuCu----",
+          "Amount": 750
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_3_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RbRbCuCu:CuCuCrCr",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_3_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RbRb----:CuCuCrCr:CrCrCuCu",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_3_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Rb--Rb--:CrCrCrCr:CuCuCuCu:CrCrCrCr",
+          "Amount": 1800
+        }
+      ]
+    }
+  ]
+}

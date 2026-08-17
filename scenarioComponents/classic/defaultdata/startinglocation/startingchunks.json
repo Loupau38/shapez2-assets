@@ -1,0 +1,39 @@
+{
+  "StartingChunks": [
+    {
+      "GuaranteedShapePatches": [
+        "RbRuRbRu",
+        "CrCrCrCu",
+        "CrCuCuCu",
+        "RuSuRu--",
+        "RuRuRuRu",
+        "--CuCuCu",
+        "SuSuCu--",
+        "--RbSuCr",
+        "CuCuCuCu"
+      ],
+      "GuaranteedColorPatches": ["r", "b"]
+    },
+    {
+      "SuperChunk": {
+        "x": -1
+      },
+      "GuaranteedColorPatches": ["g"]
+    },
+    {
+      "SuperChunk": {
+        "x": 1,
+        "y": 1
+      },
+      "GuaranteedShapePatches": ["--WuWuCu"],
+      "GuaranteedColorPatches": ["g"]
+    },
+    {
+      "SuperChunk": {
+        "x": -1,
+        "y": -1
+      },
+      "GuaranteedShapePatches": ["--WuCu--"]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "Id": "Milestone_PostFinal_Tier3",
+  "IconId": "ConverterVortex",
+  "PreviewImageId": "Placeholder",
+
+  "VideoId": "MilestoneClassicFinalVD",
+  "WikiEntryId": "WKWires_MaM",
+
+  "Title": "@research.MSPostFinal_Classic_Tier3.title",
+  "Description": "@research.MSPostFinal_Classic_Tier3.description",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 5000
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 100000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 100
+    }
+  ]
+}

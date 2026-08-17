@@ -1,0 +1,84 @@
+{
+  "Title": "@side-goal.insane-nova-sightseer",
+  "RequiredUpgradeIds": [
+    "CBFluids_Mixer"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Mixing_4_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CuRuRuCu:--CwCw--",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_4_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CyRyRyCy:CbCwCwCb",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_4_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CyRyRyCy:CmCwCwCm:CbCbCbCb:Cm----Cm",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_4_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 150
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 20
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CyRyRyCy:CmCwCwCm:CbCcCcCb:Cb----Cb:CmCbCbCm",
+          "Amount": 16000
+        }
+      ]
+    }
+  ]
+}

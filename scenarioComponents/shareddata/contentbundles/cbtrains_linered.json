@@ -1,0 +1,31 @@
+{
+  "Id": "CBTrains_LineRed",
+  "IconId": "layout.Layout_TrainProducer_Red",
+  "PreviewImageId": "CBTrains_LineRed",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBTrains_LineRed.title",
+  "Description": "@research.CBTrains_LineRed.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 6
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "RedTrainProducerGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "RedRailGroup"
+    }
+  ]
+}

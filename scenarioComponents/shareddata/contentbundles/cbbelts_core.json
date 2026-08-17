@@ -1,0 +1,55 @@
+{
+  "Id": "CBBelts_Core",
+  "IconId": "building.BeltDefaultVariant",
+  "PreviewImageId": "CBBelts_Core",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBBelts_Core.title",
+  "Description": "@research.CBBelts_Core.description",
+
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [ ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "BeltDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "Merger2To1Variant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "Merger3To1Variant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "MergerTShapeVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "Splitter1To2Variant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "Splitter1To3Variant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "SplitterTShapeVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "BeltPortSenderVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "BeltPortReceiverVariant"
+    },
+
+
+  ]
+}

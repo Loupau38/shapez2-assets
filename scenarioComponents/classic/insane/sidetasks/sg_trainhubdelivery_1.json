@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.insane-crystal-crack-patterns",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_TrainHubDelivery_1_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CuCucmcm:CuCuCuCu:CucrcrCu:CuCuCuCu:cycyCuCu",
+          "Amount": 9000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--Cu--Cu:CuCuCuCu:CuCuCuCu:CuCuCuCu:Cu--Cu--",
+          "Amount": 14000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Cu--Cu--:CuCuCuCu:crcrcrcr:CuCuCuCu:--Cu--Cu",
+          "Amount": 14000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cmcmcmcm:CuCuCuCu:--Cu--Cu:CuCuCuCu:CuCuCuCu",
+          "Amount": 14000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CuCuCuCu:CuCuCuCu:Cu--Cu--:CuCuCuCu:cycycycy",
+          "Amount": 14000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-group.FluidMinerExtractorsGroup.title",
+  "Icon": "FluidExtractionGroup",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/FluidExtractionGroup/FluidExtractor",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/FluidExtractionGroup/FluidExtractorExtension"
+  ]
+}

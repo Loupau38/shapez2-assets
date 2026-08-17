@@ -1,0 +1,18 @@
+{
+  "$type": "CategoryToolbarElementData",
+  "Title": "island-toolbar.category-RegularPlatform.title",
+  "Icon": "PlatformsCategory",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/SpaceBelt",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/SpacePipe",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/ShapeExtractionGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/FluidExtractionGroup",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/LinePlatformsGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/RectangularPlatformsGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/OtherPlatformsGroup"
+  ],
+  "MechanicRequiredToUnlock": "RUIslandPlacement"
+}

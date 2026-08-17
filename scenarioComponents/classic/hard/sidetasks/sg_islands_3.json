@@ -1,0 +1,83 @@
+{
+  "Title": "@side-goal.falling-apart",
+  "RequiredUpgradeIds": [
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Islands_3_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 20
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RbRb----:RuRu----",
+          "Amount": 750
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_3_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RbRb----:RuRuRbRb",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_3_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RbRb----:RuRuRbRb:RbRbRuRu",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_3_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Rb--Rb--:Ru--Ru--:Rb------",
+          "Amount": 1800
+        }
+      ]
+    }
+  ]
+}

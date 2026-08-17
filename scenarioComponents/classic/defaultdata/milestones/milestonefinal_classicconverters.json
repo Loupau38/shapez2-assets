@@ -1,0 +1,50 @@
+{
+  "Id": "Milestone_FinalConverters",
+  "IconId": "ConverterShape_RGB",
+  "PreviewImageId": "Placeholder",
+  
+  "VideoId": "MilestoneClassicConvertersRGBVD",
+  "WikiEntryId": "WKClassicTradeStations_RGB",
+  
+  "Title": "@research.MSFinal_ClassicConverters.title",
+  "Description": "@research.MSFinal_ClassicConverters.description",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 2000
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 50000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 50
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_RandomizedGoals"
+    },
+
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTradeStations"
+    },
+
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Classic_Regular_Tier0_RedA_Group"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Classic_Regular_Tier0_GreenA_Group"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Classic_Regular_Tier0_BlueA_Group"
+    }
+  ]
+}

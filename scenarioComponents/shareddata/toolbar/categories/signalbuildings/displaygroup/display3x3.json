@@ -1,0 +1,5 @@
+{
+  "$type": "BuildingBasedPlacementToolbarElementData",
+  "BuildingDefinition": "Display3x3Variant",
+  "PlacementInitiatorId": "Display3x3PlacementInitiator"
+}

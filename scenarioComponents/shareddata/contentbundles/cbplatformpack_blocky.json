@@ -1,0 +1,37 @@
+{
+  "Id": "CBPlatformPack_Blocky",
+  "IconId": "RectangularPlatformIslandsGroup",
+  "PreviewImageId": "CBPlatformPack_Blocky",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBPlatformPack_Blocky.title",
+  "Description": "@research.CBPlatformPack_Blocky.description",
+
+  "Category": "Platforms",
+  "RequiredMechanicIds": ["RUIslandPlacement"],
+  "RequiredResearchIds": [],
+
+  "ShopDisplayMode": "Bundle",
+
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 32
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FoundationGroup_2x2"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FoundationGroup_2x3"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FoundationGroup_2x4"
+    }
+  ]
+}

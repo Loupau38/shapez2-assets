@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hex-clown",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Crystals_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cmcmHwHwcmcm",
+          "Amount": 9000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cmcmHwHwcmcm:--HrHrHrHr--",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cmcmHwHwcmcm:--HrHrHrHr--:----HwHw----:----HrHr----",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_2_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 7
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cmcmHwHwcmcm:--HrHrHrHr--:--FbHwHwFb--:----HrHr----",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_2_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 18
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cmcmHwHwcmcm:P-HrHrHrHrP-:P-FbHwHwFbP-:Fb--HrHr--Fb",
+          "Amount": 20000
+        }
+      ]
+    }
+  ]
+}

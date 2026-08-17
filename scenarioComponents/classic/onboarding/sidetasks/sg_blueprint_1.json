@@ -1,0 +1,51 @@
+{
+  "Title": "@side-goal.overhangs",
+  "RequiredUpgradeIds": ["MS2_ClassicOnboarding"],
+  "SideQuests": [
+    {
+      "Id": "SG_Blueprint_1_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RrRr----",
+          "Amount": 60
+        }
+      ]
+    },
+    {
+      "Id": "SG_Blueprint_1_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RrRrCuCu",
+          "Amount": 120
+        }
+      ]
+    },
+    {
+      "Id": "SG_Blueprint_1_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 4
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RrRr----:Cu----Cu",
+          "Amount": 120
+        }
+      ]
+    }
+  ]
+}

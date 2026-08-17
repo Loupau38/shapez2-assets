@@ -1,0 +1,27 @@
+{
+  "Id": "CBTrains_TrainStopHalting",
+  "IconId": "layout.Layout_TrainWaitStation",
+  "PreviewImageId": "CBTrains_TrainStopHalting",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBTrains_TrainStopHalting.title",
+  "Description": "@research.CBTrains_TrainStopHalting.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": ["RUTrains"],
+  "RequiredResearchIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 30
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainWaitStationsGroup"
+    }
+  ]
+}

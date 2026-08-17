@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.breaking-crystal",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Crystals_3_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RyCyCyRy:Crcgcgcg",
+          "Amount": 9000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_3_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RyCyCyRy:Crcgcgcg:CwCwCwCw:----CuCu",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_3_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RyCy----:Cr------:CwCw----:cbcb----",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_3_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 7
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RyCyCyRy:Cr----Cr:CwCwCwCw:cbcbcbcb",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_3_5",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 18
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RyCyRyCy:Cr--Cr--:CwCwCwCw:cmcmcmcm",
+          "Amount": 20000
+        }
+      ]
+    }
+  ]
+}

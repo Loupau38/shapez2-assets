@@ -1,0 +1,31 @@
+{
+  "Id": "CBTrains_LineWhite",
+  "IconId": "layout.Layout_TrainProducer_White",
+  "PreviewImageId": "CBTrains_LineWhite",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBTrains_LineWhite.title",
+  "Description": "@research.CBTrains_LineWhite.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": ["RUTrains"],
+  "RequiredUpgradeIds": ["CBTrains_LinePackSecondary"],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 48
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "WhiteRailGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "WhiteTrainProducerGroup"
+    }
+  ]
+}

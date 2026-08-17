@@ -1,0 +1,83 @@
+{
+  "Title": "@side-goal.insane-replace-half",
+  "RequiredUpgradeIds": [
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Islands_1_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 20
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "SuSuCrCr",
+          "Amount": 750
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_1_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "SuSuCrCr:CrCrCuCu",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_1_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "SuSuCrCr:CrCrCuCu:SuSuCrCr",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_1_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "SuCuCuCr:CrCrCrCu:SuCuCuCr",
+          "Amount": 2400
+        }
+      ]
+    }
+  ]
+}

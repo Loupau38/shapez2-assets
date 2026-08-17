@@ -1,0 +1,29 @@
+{
+  "Id": "CBConverterVariant_Tier6_B",
+  "IconId": "Empty",
+  "PreviewImageId": "CBConverterVariant_Tier6_B",
+
+  "Title": "@island-layout.Layout_Converter_Tier6_B.title",
+  "Description": "@island-layout.Layout_Converter_Tier6_B.description",
+
+  "Category": "TradeStations",
+  "RequiredMechanicIds": ["RUTier8Painite"],
+  "RequiredUpgradeIds": ["ConverterMilestoneTier6", "CBSpecial_Crystals"],
+
+  "ShopDisplayMode": "Converter",
+  "LinkedConverter": "Layout_Converter_Regular_Tier6_B",
+
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 120
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Regular_Tier6_B_Group"
+    }
+  ]
+}

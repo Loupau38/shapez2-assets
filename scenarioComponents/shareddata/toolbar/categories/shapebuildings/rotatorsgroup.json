@@ -1,0 +1,12 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "building.RotatorBuilding.title",
+  "Icon": "RotatorsGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/RotatorGroup/RotatorCw",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/RotatorGroup/RotatorCcw",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/RotatorGroup/RotatorHalf"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "Id": "Milestone_VortexDelivery",
+  "PreviewImageId": "Placeholder",
+  "IconId": "Trains",
+  
+  "VideoId": "MilestoneClassicVortexDeliveryVD",
+  "WikiEntryId": "WKTrains_VortexDelivery",
+  
+  "Title": "@research.CBTrains_VortexDelivery.title",
+  "Description": "@research.CBTrains_VortexDelivery.description",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 2000
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 25000
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBTrains_VortexDelivery"
+    }
+  ]
+}

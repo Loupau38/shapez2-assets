@@ -1,0 +1,36 @@
+{
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "Ry--Ry--",
+          "Amount": 9000
+        },
+        {
+          "Shape": "RyP-RyP-:--Ru--Ru",
+          "Amount": 12000
+        },
+        {
+          "Shape": "RyP-RyP-:SwRuSwRu",
+          "Amount": 40000
+        }
+      ],
+      "ReusedForPlayerLevel": true
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "Sb--Sb--",
+          "Amount": 9000
+        },
+        {
+          "Shape": "Sm--Sm--",
+          "Amount": 12000
+        }
+      ],
+      "ReusedAtSameMilestone": true,
+      "ReusedAtSameMilestoneOffset": -1
+    }
+  ]
+}

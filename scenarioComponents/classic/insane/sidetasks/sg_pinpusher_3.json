@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.insane-moon-landing",
+  "RequiredUpgradeIds": [
+    "CBSpecial_PinPusher"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_PinPusher_3_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CcCcRgCy:----Wu--:----P---:----P---:----Sm--",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_3_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CyCcRgCc:SwP-WuP-:--P-P-P-:--CrP-Cr:----Sm--",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Pinpusher_3_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CbCyRgCb:SwP-WuP-:P-P---P-:--Cr--Cr:--CwWrCw",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_3_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CbCbRrCb:SwP-RyP-:P-P-ScP-:--Cr--Cr:--CwWrCw",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_3_5",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 500
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 16
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CuCbRbCb:P-P-SwP-:P-P-P-P-:WrCr--Cr:SmCw--Cw",
+          "Amount": 12000
+        }
+      ]
+    }
+  ]
+}

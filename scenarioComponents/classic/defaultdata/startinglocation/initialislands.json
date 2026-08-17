@@ -1,0 +1,10 @@
+{
+  "InitialIslands": [
+    {
+      "Position_GC": {
+        "x": -1
+      },
+      "LayoutId": "Layout_HUB"
+    }
+  ]
+}

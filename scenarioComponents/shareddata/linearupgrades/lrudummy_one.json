@@ -1,0 +1,14 @@
+{
+  "Id": "LRUDummy_One",
+  "Title": "@research.LRUDummy.title",
+  "Attribute": "@research.LRUDummy.attribute",
+  "Description": "@research.LRUDummy.description",
+  "Category": "Hidden",
+  "DisplayType": "FixedNumber",
+  "Levels": [
+    {
+      "Value": 1
+    }
+  ],
+  "RequiredUpgradeIds": []
+}

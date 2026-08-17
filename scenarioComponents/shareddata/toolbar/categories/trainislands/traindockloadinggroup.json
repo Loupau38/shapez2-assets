@@ -1,0 +1,11 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-toolbar.TrainDockLoadingGroup.title",
+  "Icon": "TrainLoadingGroup",
+  "RememberPreferredChild": false,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainDockGroups/ShapeCargoLoader",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainDockGroups/FluidCargoLoader"
+  ]
+}

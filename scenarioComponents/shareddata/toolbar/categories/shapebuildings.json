@@ -1,0 +1,18 @@
+{
+  "$type": "CategoryToolbarElementData",
+  "Title": "building-toolbar.category-Shapes.title",
+  "Icon": "ShapeCategory",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/TransportGroup",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/RotatorsGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/CutterGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/StackerGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/Extractor",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/PinPusher",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/DecorationBuildings/Label",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/Trash"
+  ]
+}

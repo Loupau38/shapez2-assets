@@ -1,0 +1,72 @@
+{
+  "Id": "ConverterMilestoneTier1",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "LoopConverterTier1VD",
+  "WikiEntryId": "WKTrains_Intro",
+  "Title": "@research.ConverterMilestoneTier1.title",
+  "Description": "@research.ConverterMilestoneTier1.description",
+  "IconId": "ConverterShape_tier1",
+  "SignatureShape": "XuXu----",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 300
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 2000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 6
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTier1Ruby"
+    },
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUPlayerLevel"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBInnovation_DonationStation"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Regular_Tier1_A_Group"
+    },
+
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBTrains_Core"
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBTrains_ShapeTransport"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBTrains_LineRed"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBTrains_TrainStopQuick"
+    }
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "XkXk----",
+          "Amount": 2500
+        }
+      ]
+    }
+  ]
+}

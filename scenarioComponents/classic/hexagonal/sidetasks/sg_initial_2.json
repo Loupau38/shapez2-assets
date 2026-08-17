@@ -1,0 +1,67 @@
+{
+  "Title": "@side-goal.hex-cut-down",
+  "RequiredUpgradeIds": [
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Initial_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GuGuGuGuGuGu",
+          "Amount": 100
+        }
+      ]
+    },
+    {
+      "Id": "SG_Initial_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GuGuGu------",
+          "Amount": 150
+        }
+      ]
+    },
+    {
+      "Id": "SG_Initial_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--GuGu------",
+          "Amount": 300
+        }
+      ]
+    },
+    {
+      "Id": "SG_Initial_2_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Gu----------",
+          "Amount": 300
+        }
+      ]
+    }
+  ]
+}

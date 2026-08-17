@@ -1,0 +1,11 @@
+{
+  "ContentBundle": [
+    "#include:Scenarios/Converter/Regular/ContentBundles/CBConverterVariant_Tier0_B",
+    "#include:Scenarios/Converter/Regular/ContentBundles/CBConverterVariant_Tier1_B",
+    "#include:Scenarios/Converter/Regular/ContentBundles/CBConverterVariant_Tier2_B",
+    "#include:Scenarios/Converter/Regular/ContentBundles/CBConverterVariant_Tier3_B",
+    "#include:Scenarios/Converter/Regular/ContentBundles/CBConverterVariant_Tier4_B",
+    "#include:Scenarios/Converter/Regular/ContentBundles/CBConverterVariant_Tier5_B",
+    "#include:Scenarios/Converter/Regular/ContentBundles/CBConverterVariant_Tier6_B"
+  ]
+}

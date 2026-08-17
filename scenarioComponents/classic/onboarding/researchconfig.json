@@ -1,0 +1,27 @@
+{
+  "BaseChunkLimitMultiplier": 200,
+  "BaseBlueprintRewardMultiplier": 500,
+  "InitialResearchPoints": 0,
+  "MaxShapeLayers": 4,
+  "ResearchLevelsAreProgressive": true,
+  "ResearchPointsGenerationMode": "SideTasks",
+  "BlueprintCurrencyShapes": [
+    {
+      "Shape": "CuRuCuCu",
+      "RequiredUpgradeIds": ["CBSpecial_Blueprinting"],
+      "Amount": 1
+    },
+    {
+      "Shape": "CuRuCuCu:CuCuCuCu",
+      "RequiredUpgradeIds": ["CBSpecial_Blueprinting"],
+      "Amount": 2
+    }
+  ],
+  "ShapesConfigurationId": "OnboardingShapesQuadConfiguration",
+  "ColorSchemeConfigurationId": "DefaultColorSchemeRGBFlex",
+  "IntroductionWikiEntryId": "WKTutorialWelcome",
+  "InitiallyUnlockedUpgrades": [
+    "Milestone_Initial"
+  ],
+  "TutorialConfig": "TCOnboarding"
+}

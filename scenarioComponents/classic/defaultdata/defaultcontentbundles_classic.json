@@ -1,0 +1,5 @@
+{
+  "ContentBundle": [
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_VortexDelivery"
+  ]
+}

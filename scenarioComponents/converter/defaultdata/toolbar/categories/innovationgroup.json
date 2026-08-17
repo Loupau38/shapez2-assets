@@ -1,0 +1,9 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-group.InnovationGroup.title",
+  "Icon": "InnovationCategory",
+  "Children": [
+    "#include:Scenarios/Converter/DefaultData/Toolbar/Categories/Innovation/DonationStation",
+    "#include:Scenarios/SharedData/Toolbar/Categories/Innovation/ResearchStation"
+  ]
+}

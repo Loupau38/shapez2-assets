@@ -1,0 +1,12 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "building.WireDisplayBuilding.title",
+  "Icon": "DisplayGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/DisplayGroup/DisplayDefault",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/DisplayGroup/Display2x2",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/DisplayGroup/Display3x3"
+  ]
+}

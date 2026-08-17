@@ -1,0 +1,26 @@
+{
+  "Id": "CBCutting_HalfDestroyer",
+  "IconId": "building.CutterHalfVariant",
+  "PreviewImageId": "CBCutting_HalfDestroyer",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBCutting_HalfDestroyer.title",
+  "Description": "@research.CBCutting_HalfDestroyer.description",
+  
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 6
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "CutterHalfVariant"
+    }
+  ]
+}

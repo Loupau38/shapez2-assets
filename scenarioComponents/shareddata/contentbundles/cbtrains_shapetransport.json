@@ -1,0 +1,35 @@
+{
+  "Id": "CBTrains_ShapeTransport",
+  "IconId": "layout.Layout_TrainShapeWagonExtension",
+  "PreviewImageId": "CBTrains_ShapeTransport",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBTrains_ShapeTransport.title",
+  "Description": "@research.CBTrains_ShapeTransport.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 20
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainShapeLoadersGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainShapeUnloadersGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "ShapeCargoFactoriesGroup"
+    }
+  ]
+}

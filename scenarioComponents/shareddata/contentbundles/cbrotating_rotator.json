@@ -1,0 +1,26 @@
+{
+  "Id": "CBRotating_Rotator",
+  "IconId": "building.RotatorOneQuadVariant",
+  "PreviewImageId": "CBRotating_Rotator",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBRotating_Rotator.title",
+  "Description": "@research.CBRotating_Rotator.description",
+  
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 4
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "RotatorOneQuadVariant"
+    }
+  ]
+}

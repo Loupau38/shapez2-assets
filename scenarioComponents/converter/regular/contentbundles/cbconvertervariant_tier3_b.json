@@ -1,0 +1,29 @@
+{
+  "Id": "CBConverterVariant_Tier3_B",
+  "IconId": "Empty",
+  "PreviewImageId": "CBConverterVariant_Tier3_B",
+
+  "Title": "@island-layout.Layout_Converter_Tier3_B.title",
+  "Description": "@island-layout.Layout_Converter_Tier3_B.description",
+
+  "Category": "TradeStations",
+  "RequiredMechanicIds": ["RUTier5Aquamarine"],
+  "RequiredUpgradeIds": ["ConverterMilestoneTier3", "CBFluids_Mixer"],
+
+  "ShopDisplayMode": "Converter",
+  "LinkedConverter": "Layout_Converter_Regular_Tier3_B",
+
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 30
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Regular_Tier3_B_Group"
+    }
+  ]
+}

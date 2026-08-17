@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hex-graduation",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Crystals_4_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HyHyHyHyHyHy",
+          "Amount": 10000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 5
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HyHyHyHyHyHy:crHwHwHwHwcr",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 5
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HyHyHyHyHyHy:crHwHwHwHwcr:crcrcrcrcrcr:--HyHyHyHy--",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 150
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HyHyHyHyHyHy:crHwHwHwHwcr:crcrcrcrcrcr:P-HyHyHyHyP-",
+          "Amount": 14000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 24
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 300
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HyHyHyHyHyHy:P-HwHwHwHwP-:--HyHyHyHy--",
+          "Amount": 20000
+        }
+      ]
+    }
+  ]
+}

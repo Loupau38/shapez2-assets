@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hungry-plant",
+  "RequiredUpgradeIds": [
+    "CBSpecial_SpaceFloor3"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_IslandLayer3_3_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Wc--Sg--",
+          "Amount": 5000
+        }
+      ]
+    },
+    {
+      "Id": "SG_IslandLayer3_3_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Ww--Sg--",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_IslandLayer3_3_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Ww--Sg--:--CrCrCr",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_IslandLayer3_3_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Ww--Sg--:--CrCrCr:--WwWwWw",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_IslandLayer3_3_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 14
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Ww--Sg--:P-CrCrCr:WrWwWwWw:--RrRrRr",
+          "Amount": 14000
+        }
+      ]
+    }
+  ]
+}

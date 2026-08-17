@@ -1,0 +1,6 @@
+{
+  "ContentBundle": [
+    "#include:Scenarios/Converter/DefaultData/ContentBundles/CBInnovation_DonationStation",
+    "#include:Scenarios/Converter/DefaultData/ContentBundles/CBInnovation_ResearchStation"
+  ]
+}

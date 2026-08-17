@@ -1,0 +1,13 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-group.LinePlatformIslandsGroup.title",
+  "Icon": "LinePlatformIslandsGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/LinePlatformsGroup/Platform1X1",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/LinePlatformsGroup/Platform1X2",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/LinePlatformsGroup/Platform1X3",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/LinePlatformsGroup/Platform1X4"
+  ]
+}

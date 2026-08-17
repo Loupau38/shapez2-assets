@@ -1,0 +1,18 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-group.TierWKGroup.title",
+  "Icon": "ConverterShape_WK",
+  "Children":
+  [
+    {
+      "$type": "IslandBasedPlacementToolbarElementData",
+      "IslandGroup": "Layout_Classic_Regular_Tier2_WhiteA_Group",
+      "PlacementInitiatorId": "Layout_Classic_Regular_Tier2_WhiteA_Initiator"
+    },
+    {
+      "$type": "IslandBasedPlacementToolbarElementData",
+      "IslandGroup": "Layout_Classic_Regular_Tier2_BlackA_Group",
+      "PlacementInitiatorId": "Layout_Classic_Regular_Tier2_BlackA_Initiator"
+    }
+  ]
+}

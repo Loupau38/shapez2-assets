@@ -1,0 +1,38 @@
+{
+  "Id": "Milestone_ShapeTrains",
+  "PreviewImageId": "Placeholder",
+  "IconId": "Trains",
+  
+  "VideoId": "MilestoneClassicTrainsVD",
+  "WikiEntryId": "WKTrains_Intro",
+  
+  "Title": "@research.Milestone_ShapeTrains.title",
+  "Description": "@research.Milestone_ShapeTrains.description",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 500
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 3000
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBTrains_Core"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBTrains_ShapeTransport"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBTrains_TrainStopQuick"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBTrains_LineRed"
+    }
+  ]
+}

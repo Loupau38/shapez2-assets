@@ -1,0 +1,63 @@
+{
+  "Id": "CBWires_VirtualProcessing",
+  "IconId": "building.VirtualAnalyzerDefaultVariant",
+  "PreviewImageId": "CBWires_VirtualProcessing",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBWires_VirtualProcessing.title",
+  "Description": "@research.CBWires_VirtualProcessing.description",
+
+  "Category": "Wires",
+  "RequiredUpgradeIds": ["CBWires_Core"],
+  "RequiredMechanicIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 10
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "VirtualRotatorDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "VirtualRotatorCCWVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "VirtualAnalyzerDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "VirtualUnstackerDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "VirtualStackerDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "VirtualHalfCutterDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "VirtualPainterDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "VirtualPinPusherDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "VirtualCrystalGeneratorDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "VirtualHalvesSwapperDefaultVariant"
+    }
+  ]
+}

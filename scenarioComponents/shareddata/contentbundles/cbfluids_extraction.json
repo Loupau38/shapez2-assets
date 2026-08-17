@@ -1,0 +1,63 @@
+{
+  "Id": "CBFluids_Extraction",
+  "IconId": "FluidsCategory",
+  "PreviewImageId": "CBFluids_Extraction",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBFluids_Extraction.title",
+  "Description": "@research.CBFluids_Extraction.description",
+
+  "Category": "Platforms",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 8
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUFluids"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FluidMinerExtractorsGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FluidMinerChainsGroup"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "PumpDefaultVariant"
+    },
+
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "SpacePipesGroup"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "PipeDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "Pipe1LayerVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "Pipe2LayerVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "FluidPortSenderVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "FluidPortReceiverVariant"
+    }
+  ]
+}

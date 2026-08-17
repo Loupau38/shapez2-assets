@@ -1,0 +1,30 @@
+{
+  "Id": "CBSpecial_Crystals",
+  "IconId": "building.CrystalGeneratorDefaultVariant",
+  "PreviewImageId": "CBSpecial_Crystals",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBSpecial_Crystals.title",
+  "Description": "@research.CBSpecial_Crystals.description",
+
+  "Category": "Buildings",
+  "RequiredMechanicIds": ["RUFluids"],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 18
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "CrystalGeneratorDefaultVariant"
+    },
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUCrystals"
+    }
+  ]
+}

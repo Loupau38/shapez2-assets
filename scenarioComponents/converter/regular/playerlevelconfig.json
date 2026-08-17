@@ -1,0 +1,78 @@
+{
+  "IconicLevelShapes": "#include:Scenarios/SharedData/BasePlayerLevelShapes",
+  "Rewards": "#include:Scenarios/Converter/DefaultData/PlayerLevelRewards",
+  "RankDifficultyMultiplier": 4.0,
+  "GoalLines": [
+    {
+      "Id": "Operator_Tier1",
+      "Shape": "WuWuXuXu",
+      "ConvertedShape": "--Xk--Xk",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 28,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier1"]
+    },
+    
+    {
+      "Id": "Operator_Painting",
+      "Shape": "RrRrRrRr:CuCuCuCu",
+      "ConvertedShape": "--Xu--Xu",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 23,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier2"]
+    },
+
+
+    {
+      "Id": "Operator_Mixing",
+      "Shape": "WwWwWwWw:CrCyCrCy:Sy--Sy--",
+      "ConvertedShape": "--Xu--Xu",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 19,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier5"]
+    },
+
+    {
+      "Id": "Operator_Pins",
+      "Shape": "WrWwWrWw:P-P-P-P-:CwCwCwCw",
+      "ConvertedShape": "--Xr--Xr",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 18,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier7"]
+    },
+
+
+    {
+      "Id": "Operator_Crystals",
+      "Shape": "crcrcrcr:WucgSucg:CwCwCwCw",
+      "ConvertedShape": "--Xg--Xg",
+      "StartingAmount": 4000,
+      "ExponentialGrowthPercentPerLevel": 17,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier8"]
+    },
+
+
+    {
+      "Id": "Random1",
+      "Randomized": true,
+      "StartingAmount": 200,
+      "ExponentialGrowthPercentPerLevel": 16,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier_Final"]
+    },
+    {
+      "Id": "Random2_Crystals",
+      "Randomized": true,
+      "RandomizedUseCrystals": true,
+      "StartingAmount": 200,
+      "ExponentialGrowthPercentPerLevel": 9,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier_Final"]
+    },
+    {
+      "Id": "Random3_Converter",
+      "Randomized": true,
+      "RandomizedExtraShapesPer10Level": ["Xr", "Xb", "Xg", "Xy", "Xc", "Xm", "Xw", "Yk" ],
+      "StartingAmount": 100,
+      "ExponentialGrowthPercentPerLevel": 3,
+      "RequiredUpgradeIds": ["ConverterMilestoneTier_Final"]
+    }
+  ]
+}

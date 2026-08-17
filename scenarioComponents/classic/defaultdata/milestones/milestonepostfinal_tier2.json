@@ -1,0 +1,36 @@
+{
+  "Id": "Milestone_PostFinal_Tier2",
+  "IconId": "ConverterVortex",
+  "PreviewImageId": "Placeholder",
+
+  "VideoId": "LoopConverterTierFinalVD",
+  "WikiEntryId": "WKClassicTradeStations_VGA",
+
+  "Title": "@research.MSPostFinal_Classic_Tier2.title",
+  "Description": "@research.MSPostFinal_Classic_Tier2.description",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 3500
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 80000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 80
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUClassicTier3VGA"
+    },
+
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Classic_Regular_Tier3_Vortex_Group"
+    }
+  ]
+}

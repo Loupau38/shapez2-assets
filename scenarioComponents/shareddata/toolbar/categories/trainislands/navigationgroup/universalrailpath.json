@@ -1,0 +1,8 @@
+{
+  "$type": "PlacementToolbarElementData",
+  "Icon": "UniversalRailGroup",
+  "Title": "island-layout.Layout_RailNode.title",
+  "Description": "island-layout.Layout_RailNode.description",
+  "EntityType": 1,
+  "PlacementInitiatorId": "UniversalRailPathPlacementInitiator"
+}

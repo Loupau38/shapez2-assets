@@ -1,0 +1,60 @@
+
+{
+  "RailColors": [
+    {
+      "Id":
+      {
+        "RailColorId": "Blue"
+      },
+      "Tint": "197FE5"
+    },
+
+    {
+      "Id":
+      {
+        "RailColorId": "Green"
+      },
+      "Tint": "19E566"
+    },
+
+    {
+      "Id":
+      {
+        "RailColorId": "Red"
+      },
+      "Tint": "F43F3F"
+    },
+
+    {
+      "Id":
+      {
+        "RailColorId": "White"
+      },
+      "Tint": "EAEAEA"
+    },
+
+    {
+      "Id":
+      {
+        "RailColorId": "Cyan"
+      },
+      "Tint": "19E5EA"
+    },
+
+    {
+      "Id":
+      {
+        "RailColorId": "Magenta"
+      },
+      "Tint": "EA19EA"
+    },
+
+    {
+      "Id":
+      {
+        "RailColorId": "Yellow"
+      },
+      "Tint": "EAEA19"
+    }
+  ]
+}

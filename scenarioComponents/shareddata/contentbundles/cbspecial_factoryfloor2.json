@@ -1,0 +1,25 @@
+{
+  "Id": "CBSpecial_FactoryFloor2",
+  "IconId": "GenericLayerUnlock",
+  "PreviewImageId": "CBSpecial_FactoryFloor2",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBSpecial_FactoryFloor2.title",
+  "Description": "@research.CBSpecial_FactoryFloor2.description",
+
+  "Category": "Other",
+  "Hidden": true,
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [],
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RULayer2"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "Lift1LayerVariant"
+    }
+  ]
+}

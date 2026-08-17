@@ -1,0 +1,49 @@
+{
+  "Levels": [
+    {
+      "Definition": "#include:Scenarios/Classic/DefaultData/Milestones/MilestoneInitial_Classic",
+      "Rewards": "#include:Scenarios/Classic/DefaultData/Milestones/MilestoneInitial_Classic",
+      "Lines": "#include:Scenarios/Classic/DefaultData/Milestones/MilestoneInitial_Classic"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_FluidPainting",
+      "Rewards": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_FluidPainting",
+      "Lines": "#include:Scenarios/Classic/Hexagonal/Milestones/Milestone_FluidPainting"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_ShapeTrains",
+      "Rewards": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_ShapeTrains",
+      "Lines": "#include:Scenarios/Classic/Hexagonal/Milestones/Milestone_ShapeTrains"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_ColorMixing",
+      "Rewards": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_ColorMixing",
+      "Lines": "#include:Scenarios/Classic/Hexagonal/Milestones/Milestone_ColorMixing"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_PinPusher",
+      "Rewards": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_PinPusher",
+      "Lines": "#include:Scenarios/Classic/Hexagonal/Milestones/Milestone_PinPusher"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_SpaceFloor3",
+      "Rewards": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_SpaceFloor3",
+      "Lines": "#include:Scenarios/Classic/Hexagonal/Milestones/Milestone_SpaceFloor3"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_Crystals",
+      "Rewards": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_Crystals",
+      "Lines": "#include:Scenarios/Classic/Hexagonal/Milestones/Milestone_Crystals"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_VortexDelivery",
+      "Rewards": "#include:Scenarios/Classic/DefaultData/Milestones/Milestone_VortexDelivery",
+      "Lines": "#include:Scenarios/Classic/Hexagonal/Milestones/Milestone_VortexDelivery"
+    },
+    {
+      "Definition": "#include:Scenarios/Classic/DefaultData/Milestones/MilestoneFinal_Classic",
+      "Rewards": "#include:Scenarios/Classic/DefaultData/Milestones/MilestoneFinal_Classic",
+      "Lines": "#include:Scenarios/Classic/Hexagonal/Milestones/MilestoneFinal_Classic"
+    }
+  ]
+}

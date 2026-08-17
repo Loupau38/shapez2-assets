@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.regular-postFinalT0-2",
+  "RequiredUpgradeIds": [
+    "Milestone_FinalConverters"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_PostFinalT0_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "XgXg----",
+          "Amount": 9000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PostFinalT0_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "XgXgXbXb",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PostFinalT0_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-P-P-:XgXgXbXb",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PostFinalT0_2_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cbcbcbcb:XgXgXbXb",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PostFinalT0_2_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 20
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 150
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cgcgcgcg:cbcbcbcb:XgXgXbXb",
+          "Amount": 20000
+        }
+      ]
+    }
+  ]
+}

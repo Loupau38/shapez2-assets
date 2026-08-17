@@ -1,0 +1,5 @@
+{
+  "$type": "BuildingBasedPlacementToolbarElementData",
+  "BuildingDefinition": "VirtualCrystalGeneratorDefaultVariant",
+  "PlacementInitiatorId": "VirtualCrystalGeneratorPlacementInitiator"
+}

@@ -1,0 +1,51 @@
+{
+  "Title": "@side-goal.missing-a-quarter",
+  "RequiredUpgradeIds": ["MS2_ClassicOnboarding"],
+  "SideQuests": [
+    {
+      "Id": "SG_Blueprint_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "WbWb----",
+          "Amount": 60
+        }
+      ]
+    },
+    {
+      "Id": "SG_Blueprint_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "WbWbWb--",
+          "Amount": 60
+        }
+      ]
+    },
+    {
+      "Id": "SG_Blueprint_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 4
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "WbWbWb--:Wb--WbWb",
+          "Amount": 60
+        }
+      ]
+    }
+  ]
+}

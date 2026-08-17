@@ -1,0 +1,50 @@
+{
+  "Id": "MS2_ClassicOnboarding",
+  "PreviewImageId": "Placeholder",
+  "IconId": "Empty",
+
+  "Title": "@research.Milestone_OnboardingBlueprints.title",
+  "Description": "@research.Milestone_OnboardingBlueprints.description",
+  
+  "VideoId": "MilestoneOnboardingBlueprintsVD",
+  "WikiEntryId": "WKBlueprints_Intro",
+
+  "Rewards": [
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_BlueprintingFake"
+    }
+  ],
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "XyXyXyXy",
+          "Amount": 60
+        },
+        {
+          "Shape": "Xy------",
+          "Amount": 120
+        }
+      ],
+      "StartingOffset": 1,
+      "ReusedAtNextMilestone": true
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "RrRrRrRr:CuCuCuCu",
+          "Amount": 60
+        },
+        {
+          "Shape": "RrRr----:CuCu----",
+          "Amount": 120
+        },
+        {
+          "Shape": "Rr------:Cu------",
+          "Amount": 150
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "Title": "@side-goal.hex-red-umbrella",
+  "RequiredUpgradeIds": [
+    "CBStacking_Stacker"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Stacker_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GuGuGuGbGbGb:HrHrHrHuHuHu",
+          "Amount": 200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Gu--------Gb:Hr--------Hu",
+          "Amount": 400
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GuGbGuGbGuGb:HrHuHrHuHrHu",
+          "Amount": 500
+        }
+      ]
+    }
+  ]
+}

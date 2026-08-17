@@ -1,0 +1,19 @@
+{
+  "$type": "CustomRequirementBasedUnlockableCategoryToolbarElementData",
+  "Title": "building-toolbar.category-Fluids.title",
+  "Icon": "FluidsCategory",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/TransportGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings/TransportGroup",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings/Painter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings/Mixer",
+    "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings/Pump",
+    "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings/CrystalGenerator",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings/Storage",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/Trash"
+  ],
+  "MechanicRequiredToUnlock": "RUFluids"
+}

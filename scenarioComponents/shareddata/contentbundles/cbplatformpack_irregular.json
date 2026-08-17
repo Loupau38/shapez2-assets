@@ -1,0 +1,43 @@
+{
+  "Id": "CBPlatformPack_Irregular",
+  "IconId": "OtherPlatformIslandsGroup",
+  "PreviewImageId": "CBPlatformPack_Irregular",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBPlatformPack_Irregular.title",
+  "Description": "@research.CBPlatformPack_Irregular.description",
+
+  "Category": "Platforms",
+  "RequiredMechanicIds": ["RUIslandPlacement"],
+  "RequiredResearchIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 22
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FoundationGroup_L3"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FoundationGroup_L4"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FoundationGroup_T4"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FoundationGroup_S4"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FoundationGroup_C5"
+    }
+  ]
+}

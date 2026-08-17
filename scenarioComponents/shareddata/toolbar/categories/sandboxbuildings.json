@@ -1,0 +1,19 @@
+{
+  "$type": "HiddenCustomRequirementBasedUnlockableCategoryToolbarElementData",
+  "Title": "building-toolbar.category-Sandbox.title",
+  "Icon": "SandboxCategory",
+  "Children":
+  [
+
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/TransportGroup",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings/TransportGroup",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SandboxBuildings/ShapeProducer",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SandboxBuildings/FluidProducer",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/Trash"
+
+  ],
+  "MechanicRequiredToUnlock": "RUSandbox"
+}

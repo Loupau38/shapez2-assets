@@ -1,0 +1,37 @@
+{
+  "Id": "CBSpecial_SpaceBuilding",
+  "IconId": "Platforms",
+  "PreviewImageId": "CBSpecial_SpaceBuilding",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBSpecial_SpaceBuilding.title",
+  "Description": "@research.CBSpecial_SpaceBuilding.description",
+
+  "Category": "Platforms",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [],
+  
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUIslandPlacement"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "SpaceBeltsGroup"
+    },
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUIslandLayer2"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "ShapeMinerExtractorsGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "ShapeMinerChainsGroup"
+    }
+  ]
+}

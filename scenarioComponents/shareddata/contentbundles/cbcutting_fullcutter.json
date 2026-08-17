@@ -1,0 +1,26 @@
+{
+  "Id": "CBCutting_FullCutter",
+  "IconId": "building.CutterDefaultVariant",
+  "PreviewImageId": "CBCutting_FullCutter",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBCutting_FullCutter.title",
+  "Description": "@research.CBCutting_FullCutter.description",
+  
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 3
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "CutterDefaultVariant"
+    }
+  ]
+}

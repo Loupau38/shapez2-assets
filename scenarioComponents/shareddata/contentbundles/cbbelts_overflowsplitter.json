@@ -1,0 +1,26 @@
+{
+  "Id": "CBBelts_OverflowSplitter",
+  "IconId": "building.SplitterOverflowVariant",
+  "PreviewImageId": "CBBelts_OverflowSplitter",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBBelts_OverflowSplitter.title",
+  "Description": "@research.CBBelts_OverflowSplitter.description",
+  
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 20
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "SplitterOverflowVariant"
+    }
+  ]
+}

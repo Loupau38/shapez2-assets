@@ -1,0 +1,16 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-toolbar.GenericTrainProducerCategory.title",
+  "Icon": "TrainProducersGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainProducersGroup/RedTrainProducer",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainProducersGroup/BlueTrainProducer",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainProducersGroup/GreenTrainProducer",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainProducersGroup/WhiteTrainProducer",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainProducersGroup/CyanTrainProducer",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainProducersGroup/MagentaTrainProducer",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/TrainProducersGroup/YellowTrainProducer"
+  ]
+}

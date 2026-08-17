@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.crystal-pin-swapping",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Crystals_4_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-P-P-:cmcmCuCu",
+          "Amount": 3000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-cycy:cmcm----",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-cycy:cmcmcrcr",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 7
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-cycy:cmcmcrcr:P-P-P-P-:WmWmWrWr",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_5",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 18
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-cycy:cmcmcrcr:cwcwcwcw:WmWmWrWr",
+          "Amount": 10000
+        }
+      ]
+    }
+  ]
+}

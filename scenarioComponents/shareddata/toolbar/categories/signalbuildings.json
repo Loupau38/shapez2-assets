@@ -1,0 +1,23 @@
+{
+  "$type": "CustomRequirementBasedUnlockableCategoryToolbarElementData",
+  "Title": "building-toolbar.category-Logic.title",
+  "Icon": "SignalsCategory",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/TransportGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings/TransportGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/TransportGroup",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/SignalProducer",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/FlowControlGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/SignalGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/LogicGatesGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/VirtualProcessorsGroup",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/DisplayGroup",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/Button",
+    "#split",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/Trash"
+  ],
+  "MechanicRequiredToUnlock": "RUWires"
+}

@@ -1,0 +1,35 @@
+{
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "P-CcRcCc",
+          "Amount": 7000
+        },
+        {
+          "Shape": "P-CcRcCc:P-CwRwCw:Rw------",
+          "Amount": 10000
+        },
+        {
+          "Shape": "P-CcRcCc:P-CwRwCw:RwWrP-Wr:P---Wr--",
+          "Amount": 45000
+        }
+      ],
+      "ReusedForPlayerLevel": true
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "P-WuP-Wu:Wu--Wu--",
+          "Amount": 7000
+        },
+        {
+          "Shape": "P-WrP-Wr:Wr--Wr--",
+          "Amount": 10000
+        }
+      ],
+      "ReusedAtSameMilestone": true,
+      "ReusedAtSameMilestoneOffset": -1
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "$type": "IslandBasedPlacementToolbarElementData",
+  "IslandGroup": "WhiteRailGroup",
+  "PlacementInitiatorId": "RailRouterPlacementInitiator_White"
+}

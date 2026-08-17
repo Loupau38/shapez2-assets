@@ -1,0 +1,35 @@
+{
+  "Id": "LRUTrainSpeed",
+  "Title": "@research.LRUTrainSpeed.title",
+  "Attribute": "@research.LRUTrainSpeed.attribute",
+  "Description": "@research.LRUTrainSpeed.description",
+  "Category": "Upgrades",
+  "DisplayType": "Percentage",
+  "Levels": [
+    {
+      "Value": 100
+    },
+    {
+      "Value": 140,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 8
+      }
+    },
+    {
+      "Value": 180,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 12
+      }
+    },
+    {
+      "Value": 200,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 30
+      }
+    }
+  ],
+  "RequiredMechanicIds": ["RUTrains"]
+}

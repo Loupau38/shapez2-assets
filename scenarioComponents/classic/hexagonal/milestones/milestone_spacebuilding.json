@@ -1,0 +1,35 @@
+{
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "Hr------HuHu",
+          "Amount": 600
+        },
+        {
+          "Shape": "Hr----HrHuHu",
+          "Amount": 600
+        },
+        {
+          "Shape": "Hr----HrHuHu:--------GbGb",
+          "Amount": 1200
+        }
+      ],
+      "ReusedAtNextMilestone": true
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "------GbGbGb",
+          "Amount": 200
+        },
+        {
+          "Shape": "--------GbGb",
+          "Amount": 400
+        }
+      ],
+      "ReusedAtSameMilestone": true,
+      "ReusedAtSameMilestoneOffset": -1
+    }
+  ]
+}

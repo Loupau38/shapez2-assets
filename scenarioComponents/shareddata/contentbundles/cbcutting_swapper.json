@@ -1,0 +1,26 @@
+{
+  "Id": "CBCutting_Swapper",
+  "IconId": "building.HalvesSwapperDefaultVariant",
+  "PreviewImageId": "CBCutting_Swapper",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBCutting_Swapper.title",
+  "Description": "@research.CBCutting_Swapper.description",
+  
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 12
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "HalvesSwapperDefaultVariant"
+    }
+  ]
+}

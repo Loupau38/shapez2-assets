@@ -1,0 +1,19 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "building.VirtualProcessorBuilding.title",
+  "Icon": "VirtualProcessorsGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/VirtualProcessorsGroup/VirtualRotatorCw",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/VirtualProcessorsGroup/VirtualRotatorCcw",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/VirtualProcessorsGroup/VirtualHalfCutter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/VirtualProcessorsGroup/VirtualStacker",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/VirtualProcessorsGroup/VirtualUnstacker",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/VirtualProcessorsGroup/VirtualPainter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/VirtualProcessorsGroup/VirtualCrystalGenerator",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/VirtualProcessorsGroup/VirtualHalvesSwapper",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/VirtualProcessorsGroup/VirtualPinPusher",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/VirtualProcessorsGroup/VirtualAnalyzer"
+  ]
+}

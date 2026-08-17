@@ -1,0 +1,61 @@
+{
+  "ContentBundle": [
+    "#include:Scenarios/SharedData/ContentBundles/CBBelts_Core",
+    "#include:Scenarios/SharedData/ContentBundles/CBSpecial_Blueprinting",
+    "#include:Scenarios/SharedData/ContentBundles/CBSpecial_SideUpgrades",
+    "#include:Scenarios/SharedData/ContentBundles/CBSpecial_RandomizedGoals",
+    "#include:Scenarios/SharedData/ContentBundles/CBSandbox",
+    
+    "#include:Scenarios/SharedData/ContentBundles/CBSpecial_FactoryFloor2",
+    "#include:Scenarios/SharedData/ContentBundles/CBRotating_Rotator",
+    "#include:Scenarios/SharedData/ContentBundles/CBStacking_Stacker",
+    "#include:Scenarios/SharedData/ContentBundles/CBCutting_HalfDestroyer",
+    "#include:Scenarios/SharedData/ContentBundles/CBFluids_PainterTop",
+    "#include:Scenarios/SharedData/ContentBundles/CBFluids_Mixer",
+    "#include:Scenarios/SharedData/ContentBundles/CBSpecial_PinPusher",
+    "#include:Scenarios/SharedData/ContentBundles/CBSpecial_Crystals",
+
+    "#include:Scenarios/SharedData/ContentBundles/CBCutting_FullCutter",
+    "#include:Scenarios/SharedData/ContentBundles/CBCutting_Swapper",
+    "#include:Scenarios/SharedData/ContentBundles/CBBelts_Trash",
+    "#include:Scenarios/SharedData/ContentBundles/CBRotating_ReverseRotator",
+    "#include:Scenarios/SharedData/ContentBundles/CBRotating_Rotator180",
+    "#include:Scenarios/SharedData/ContentBundles/CBStacking_BentStacker",
+    "#include:Scenarios/SharedData/ContentBundles/CBBelts_OverflowSplitter",
+    "#include:Scenarios/SharedData/ContentBundles/CBSpecial_FactoryFloor3",
+    "#include:Scenarios/SharedData/ContentBundles/CBFluids_Storage",
+    
+    "#include:Scenarios/SharedData/ContentBundles/CBDecorations_Labels",
+    "#include:Scenarios/SharedData/ContentBundles/CBWires_Core",
+    "#include:Scenarios/SharedData/ContentBundles/CBWires_LogicGates",
+    "#include:Scenarios/SharedData/ContentBundles/CBWires_VirtualProcessing",
+    "#include:Scenarios/SharedData/ContentBundles/CBWires_UniversalTransmission",
+    "#include:Scenarios/SharedData/ContentBundles/CBWires_GoalReceiver",
+
+
+    "#include:Scenarios/SharedData/ContentBundles/CBSpecial_SpaceBuilding",
+    "#include:Scenarios/SharedData/ContentBundles/CBShapes_Extraction",
+    "#include:Scenarios/SharedData/ContentBundles/CBFluids_Extraction",
+    "#include:Scenarios/SharedData/ContentBundles/CBSpecial_SpaceFloor3",
+    "#include:Scenarios/SharedData/ContentBundles/CBPlatformPack_Small",
+    "#include:Scenarios/SharedData/ContentBundles/CBPlatformPack_Linear",
+    "#include:Scenarios/SharedData/ContentBundles/CBPlatformPack_Irregular",
+    "#include:Scenarios/SharedData/ContentBundles/CBPlatformPack_Blocky",
+    "#include:Scenarios/SharedData/ContentBundles/CBPlatformPack_Large",
+
+
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_Core",
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_ShapeTransport",
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_FluidTransport",
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_EmptyTransport",
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_TrainStopHalting",
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_TrainStopQuick",
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_TransferStations",
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_StationSpacer",
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_LineRed",
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_LinePackPrimary",
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_LinePackSecondary",
+    "#include:Scenarios/SharedData/ContentBundles/CBTrains_LineWhite",
+    "#include:Scenarios/SharedData/ContentBundles/DLCBTrains_RailRollerCoaster"
+  ]
+}

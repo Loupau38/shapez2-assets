@@ -1,0 +1,67 @@
+{
+  "Id": "ConverterMilestoneTier6",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "LoopConverterTier6VD",
+  "Title": "@research.ConverterMilestoneTier6.title",
+  "Description": "@research.ConverterMilestoneTier6.description",
+  "IconId": "ConverterShape_tier6",
+  "SignatureShape": "XcXcXcXc",
+  "WikiEntryId": "WKIslands_Floors",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 1200
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 10000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 10
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTier6Amethyst"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Regular_Tier6_A_Group"
+    },
+
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_SpaceFloor3"
+    }
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "XyXyXyXy",
+          "Amount": 20000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "WrWrWrWr:SyWySuWy",
+          "Amount": 10000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "CuRyCuRy:CyCyCyCy",
+          "Amount": 5000
+        }
+      ]
+    }
+  ]
+}

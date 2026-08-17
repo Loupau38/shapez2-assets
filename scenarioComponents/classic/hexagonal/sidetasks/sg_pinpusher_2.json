@@ -1,0 +1,84 @@
+{
+  "Title": "@side-goal.hex-icy-queue",
+  "RequiredUpgradeIds": [
+    "CBSpecial_PinPusher"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_PinPusher_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-P-------:FgFgFg------",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-P---P-P-:FgFgFg--FgFg",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-P-P-P-P-:FgFgFgFrFgFg",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_2_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 16
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-P-P-P-P-:FgFgFgFrFgFg:P-P-P-P-P-P-:HyHyHyHyHyHy",
+          "Amount": 14000
+        }
+      ]
+    }
+  ]
+}

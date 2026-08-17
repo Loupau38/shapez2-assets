@@ -1,0 +1,65 @@
+{
+  "Title": "@side-goal.hex-step-up",
+  "RequiredUpgradeIds": [
+    "CBSpecial_PinPusher"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_PinPusher_3_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GcP---------:--Gw--------",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_3_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GcP-P-------:--GwP-------:--GcGw------",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_3_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 15
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GcP-P-P-----:--GwP-P-----:--GcGwP-----:----GcGw----",
+          "Amount": 14000
+        }
+      ]
+    }
+  ]
+}

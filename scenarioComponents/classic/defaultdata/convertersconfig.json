@@ -1,0 +1,36 @@
+{
+  "RocketGroups": [
+    {
+      "RocketGroupId": "tier0",
+      "IconId": "Rocket_tier0A",
+      "TitleId": "@converter.rocket-group.classic.tier0.title",
+      "RocketIds":[
+        "Rocket_Tier_0"
+      ],
+      "RequiredUpgradeIds": [],
+      "RequiredMechanicIds": []
+    },
+    {
+      "RocketGroupId": "tierFinal",
+      "IconId": "ConverterVortex",
+      "TitleId": "@converter.rocket-group.final.title",
+      "RocketIds":[
+        "Rocket_Tier_Final"
+      ],
+      "RequiredUpgradeIds": [],
+      "RequiredMechanicIds": []
+    }
+  ],
+
+  "Configs": {
+    "Layout_Classic_Regular_Tier0_RedA": "#include:Scenarios/Classic/DefaultData/ConverterLayouts/Layout_Classic_Regular_Tier0_RedA",
+    "Layout_Classic_Regular_Tier0_GreenA": "#include:Scenarios/Classic/DefaultData/ConverterLayouts/Layout_Classic_Regular_Tier0_GreenA",
+    "Layout_Classic_Regular_Tier0_BlueA": "#include:Scenarios/Classic/DefaultData/ConverterLayouts/Layout_Classic_Regular_Tier0_BlueA",
+    "Layout_Classic_Regular_Tier1_CyanA": "#include:Scenarios/Classic/DefaultData/ConverterLayouts/Layout_Classic_Regular_Tier1_CyanA",
+    "Layout_Classic_Regular_Tier1_MagentaA": "#include:Scenarios/Classic/DefaultData/ConverterLayouts/Layout_Classic_Regular_Tier1_MagentaA",
+    "Layout_Classic_Regular_Tier1_YellowA": "#include:Scenarios/Classic/DefaultData/ConverterLayouts/Layout_Classic_Regular_Tier1_YellowA",
+    "Layout_Classic_Regular_Tier2_WhiteA": "#include:Scenarios/Classic/DefaultData/ConverterLayouts/Layout_Classic_Regular_Tier2_WhiteA",
+    "Layout_Classic_Regular_Tier2_BlackA": "#include:Scenarios/Classic/DefaultData/ConverterLayouts/Layout_Classic_Regular_Tier2_BlackA",
+    "Layout_Classic_Regular_Tier3_Vortex": "#include:Scenarios/Classic/DefaultData/ConverterLayouts/Layout_Classic_Regular_Tier3_Vortex"
+  }
+}

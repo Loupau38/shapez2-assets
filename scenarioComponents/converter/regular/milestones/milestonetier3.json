@@ -1,0 +1,61 @@
+{
+  "Id": "ConverterMilestoneTier3",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "LoopConverterTier3VD",
+  "Title": "@research.ConverterMilestoneTier3.title",
+  "Description": "@research.ConverterMilestoneTier3.description",
+  "IconId": "ConverterShape_tier3",
+  "SignatureShape": "XbXbXbXb",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 500
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 4000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 6
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTier3Emerald"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Regular_Tier3_A_Group"
+    }
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "XrXrXrXr",
+          "Amount": 7500
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "RbRbRbRb",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "SrSrSrSr:CuCuCuCu",
+          "Amount": 2500
+        }
+      ]
+    }
+   
+  ]
+}

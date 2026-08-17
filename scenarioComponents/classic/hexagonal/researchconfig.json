@@ -1,0 +1,37 @@
+{
+  "BaseChunkLimitMultiplier": 250,
+  "BaseBlueprintRewardMultiplier": 500,
+  "InitialResearchPoints": 0,
+  "MaxShapeLayers": 4,
+  "ResearchLevelsAreProgressive": true,
+  "ResearchPointsGenerationMode": "SideTasksAndOperatorLevel",
+  "BlueprintCurrencyShapes": [
+    {
+      "Shape": "HuGbGbGbGbHu",
+      "RequiredUpgradeIds": ["CBStacking_Stacker"],
+      "Amount": 2
+    },
+    {
+      "Shape": "HuGbGbGbGbHu:Hb--------Hb:HuHuHuHuHuHu",
+      "RequiredUpgradeIds": ["CBFluids_Extraction"],
+      "Amount": 4
+    },
+    {
+      "Shape": "HwGbGbGbGbHw:Hb--------Hb:HwHwHwHwHwHw",
+      "RequiredUpgradeIds": ["CBFluids_Mixer"],
+      "Amount": 8
+    },
+    {
+      "Shape": "HwGbGbGbGbHw:HbP-P-P-P-Hb:P---------P-:HwHwHwHwHwHw",
+      "RequiredUpgradeIds": ["CBSpecial_PinPusher"],
+      "Amount": 10
+    }
+  ],
+  "ShapesConfigurationId": "DefaultShapesHexagonalConfiguration",
+  "ColorSchemeConfigurationId": "DefaultColorSchemeRGBFlex",
+  "InitiallyUnlockedUpgrades": [
+    "Milestone_Initial"
+  ],
+  "TutorialConfig": "TCNoTutorial",
+  "IntroductionWikiEntryId": "WKClassicHexWelcome"
+}

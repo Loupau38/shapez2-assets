@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hex-angry-skull",
+  "RequiredUpgradeIds": [
+    "CBSpecial_PinPusher"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_PinPusher_5_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HuHuGu------",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_5_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HuHuGu------:--HrP-------:----Gr------",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_5_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HwHwGw------:--HrP-------:----Gr------",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_5_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HwHwGwGwHwHw:--HrP-P-Hr--:----GrGr----",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_PinPusher_5_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 16
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HwHwGwGwHwHw:--HrP-P-Hr--:--P-GrGrP---:--Fy----Fy--",
+          "Amount": 14000
+        }
+      ]
+    }
+  ]
+}

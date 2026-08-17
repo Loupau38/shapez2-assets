@@ -1,0 +1,52 @@
+{
+  "Title": "@side-goal.hex-recycling",
+  "RequiredUpgradeIds": [
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Initial_1_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GbGbGbGbGbGb",
+          "Amount": 300
+        }
+      ]
+    },
+    {
+      "Id": "SG_Initial_1_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HuHuHuHuHuHu",
+          "Amount": 300
+        }
+      ]
+    },
+    {
+      "Id": "SG_Initial_1_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrHrHrHr",
+          "Amount": 300
+        }
+      ]
+    }
+  ]
+}

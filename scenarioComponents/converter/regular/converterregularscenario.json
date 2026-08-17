@@ -1,0 +1,37 @@
+{
+  "FormatVersion": 3,
+  "GameVersion": 1058,
+  "UniqueId": "converter-regular-scenario",
+  "SupportedGameModes": ["ConverterGameMode"],
+  "Title": "@scenario.converter-regular.title",
+  "Description": "@scenario.converter-regular.description",
+  "PreviewImageId": "CBConverterVariant_Tier1_B",
+  "IsTutorial": false,
+  "ExampleShapes": [
+    "RwCwRwCw:XrCrXrCr:P-P-P-P-:WyCyWyCy",
+    "CyXmCyRy",
+    "XcSrXcSr:Sr--Sr--",
+    "RuCuRuCu:CwRwCwRw",
+    "Xw--Xw--:Xk--Xk--:XwXkXwXk"
+  ],
+  "Progression": {
+    "Levels": "#include:Scenarios/Converter/Regular/MilestoneReferences",
+    "SideQuestGroups": "#include:Scenarios/SharedData/EmptySideTaskReferences",
+    "ScenarioContent": "#include:Scenarios/Converter/Regular/ResearchContentBundles",
+    "LinearUpgrades": "#include:Scenarios/Converter/DefaultData/ResearchLinearUpgrades",
+    "WikiConfiguration": "#include:Scenarios/Converter/DefaultData/WikiContentConfiguration_Converter"
+  },
+  "PlayerBadge": {
+    "Title": "@player-badge.converter-regular.title",
+    "ImageId": "OperatorBadgeConverterRegular"
+  },
+  "Mechanics": "#include:Scenarios/SharedData/ResearchMechanics",
+  "StartingLocation": "#include:Scenarios/Converter/Regular/StartingLocation",
+  "ResearchConfig": "#include:Scenarios/Converter/Regular/ResearchConfig",
+  "PlayerLevelConfig": "#include:Scenarios/Converter/Regular/PlayerLevelConfig",
+  "ConvertersConfig": "#include:Scenarios/Converter/Regular/ConvertersConfig",
+  "ResearchStationConfig": "#include:Scenarios/Converter/Regular/ResearchStationConfig",
+  "RailColorsConfig": "#include:Scenarios/SharedData/RailColorsConfig",
+  "ToolbarConfig": "#include_raw:Scenarios/Converter/Regular/Toolbar/ToolbarConfig",
+  "CinematicIntroConfig": "#include:Scenarios/Converter/Regular/CinematicIntro"
+}

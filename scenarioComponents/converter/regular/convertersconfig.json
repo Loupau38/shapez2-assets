@@ -1,0 +1,124 @@
+{
+  "RocketGroups": [
+    {
+      "RocketGroupId": "tier0",
+      "IconId": "Rocket_tier0A",
+      "TitleId": "@converter.rocket-group.tier0.title",
+      "RocketIds":[
+        "Rocket_Tier_0"
+      ],
+      "RequiredUpgradeIds": ["ConverterMilestoneTier1"],
+      "RequiredMechanicIds": []
+    },
+    {
+      "RocketGroupId": "tier1",
+      "IconId": "Rocket_tier1A",
+      "TitleId": "@converter.rocket-group.tier1.title",
+      "RocketIds":[
+        "Rocket_Tier_1"
+      ],
+      "RequiredUpgradeIds": ["ConverterMilestoneTier2"],
+      "RequiredMechanicIds": []
+    },
+    {
+      "RocketGroupId": "tier2",
+      "IconId": "Rocket_tier2A",
+      "TitleId": "@converter.rocket-group.tier2.title",
+      "RocketIds":[
+        "Rocket_Tier_2"
+      ],
+      "RequiredUpgradeIds": ["ConverterMilestoneTier3"],
+      "RequiredMechanicIds": []
+    },
+    {
+      "RocketGroupId": "tier3",
+      "IconId": "Rocket_tier3A",
+      "TitleId": "@converter.rocket-group.tier3.title",
+      "RocketIds":[
+        "Rocket_Tier_3"
+      ],
+      "RequiredUpgradeIds": ["ConverterMilestoneTier4"],
+      "RequiredMechanicIds": []
+    },
+    {
+      "RocketGroupId": "tier4",
+      "IconId": "Rocket_tier4A",
+      "TitleId": "@converter.rocket-group.tier4.title",
+      "RocketIds":[
+        "Rocket_Tier_4"
+      ],
+      "RequiredUpgradeIds": ["ConverterMilestoneTier5"],
+      "RequiredMechanicIds": []
+    },
+    {
+      "RocketGroupId": "tier5",
+      "IconId": "Rocket_tier5A",
+      "TitleId": "@converter.rocket-group.tier5.title",
+      "RocketIds":[
+        "Rocket_Tier_5"
+      ],
+      "RequiredUpgradeIds": ["ConverterMilestoneTier6"],
+      "RequiredMechanicIds": []
+    },
+    {
+      "RocketGroupId": "tier6",
+      "IconId": "Rocket_tier6A",
+      "TitleId": "@converter.rocket-group.tier6.title",
+      "RocketIds":[
+        "Rocket_Tier_6"
+      ],
+      "RequiredUpgradeIds": ["ConverterMilestoneTier7"],
+      "RequiredMechanicIds": []
+    },
+    {
+      "RocketGroupId": "tier7",
+      "IconId": "Rocket_tier7A",
+      "TitleId": "@converter.rocket-group.tier7.title",
+      "RocketIds":[
+        "Rocket_Tier_7"
+      ],
+      "RequiredUpgradeIds": ["ConverterMilestoneTier8"],
+      "RequiredMechanicIds": []
+    },
+    {
+      "RocketGroupId": "tier8",
+      "IconId": "Rocket_tier8A",
+      "TitleId": "@converter.rocket-group.tier8.title",
+      "RocketIds":[
+        "Rocket_Tier_8"
+      ],
+      "RequiredUpgradeIds": ["ConverterMilestoneTier8"],
+      "RequiredMechanicIds": []
+    },
+    {
+      "RocketGroupId": "tierFinal",
+      "IconId": "ConverterVortex",
+      "TitleId": "@converter.rocket-group.final.title",
+      "RocketIds":[
+        "Rocket_Tier_Final"
+      ],
+      "RequiredUpgradeIds": ["ConverterMilestoneTier8"],
+      "RequiredMechanicIds": []
+    }
+  ],
+
+  "Configs": {
+    "Layout_Converter_Regular_Tier0_A": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier0_A",
+    "Layout_Converter_Regular_Tier0_B": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier0_B",
+    "Layout_Converter_Regular_Tier1_A": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier1_A",
+    "Layout_Converter_Regular_Tier1_B": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier1_B",
+    "Layout_Converter_Regular_Tier2_A": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier2_A",
+    "Layout_Converter_Regular_Tier2_B": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier2_B",
+    "Layout_Converter_Regular_Tier3_A": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier3_A",
+    "Layout_Converter_Regular_Tier3_B": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier3_B",
+    "Layout_Converter_Regular_Tier4_A": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier4_A",
+    "Layout_Converter_Regular_Tier4_B": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier4_B",
+    "Layout_Converter_Regular_Tier5_A": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier5_A",
+    "Layout_Converter_Regular_Tier5_B": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier5_B",
+    "Layout_Converter_Regular_Tier6_A": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier6_A",
+    "Layout_Converter_Regular_Tier6_B": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier6_B",
+    "Layout_Converter_Regular_Tier7_A": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier7_A",
+    "Layout_Converter_Regular_Tier8_A": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_Tier8_A",
+    "Layout_Converter_Regular_TierFinal_A": "#include:Scenarios/Converter/Regular/ConverterLayouts/Layout_Converter_Regular_TierFinal_A"
+  }
+}

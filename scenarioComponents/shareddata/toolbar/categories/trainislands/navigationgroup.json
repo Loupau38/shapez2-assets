@@ -1,0 +1,11 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-toolbar.RailsCategory.title",
+  "Icon": "RailPathGroup",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/NavigationGroup/UniversalRailPath",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/NavigationGroup/TrainLauncher",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/NavigationGroup/TrainCatcher"
+  ]
+}

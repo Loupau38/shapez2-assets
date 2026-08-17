@@ -1,0 +1,11 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "building.StackerBuilding.title",
+  "Icon": "StackersGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/StackerGroup/StraightStacker",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/StackerGroup/BentStacker"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "Id": "CBTrains_TransferStations",
+  "IconId": "ShapeExchangeGroup",
+  "PreviewImageId": "CBTrains_TransferStations",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBTrains_TransferStations.title",
+  "Description": "@research.CBTrains_TransferStations.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": ["RUTrains"],
+  "RequiredResearchIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 42
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainShapeTransferGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainFluidTransferGroup"
+    }
+  ]
+}

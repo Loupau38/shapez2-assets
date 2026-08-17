@@ -1,0 +1,20 @@
+{
+  "HubInputSizeUpgradeId": "LRUHubInputSize",
+  "ShapeQuantityUpgradeId": "LRUDummy_One",
+  "ChunkLimitAddUpgradeId": "LRUDummy_Zero",
+  "SpeedsToLinearUpgradeMappings": {
+    "BeltSpeed": "LRUGlobalSpeed",
+    "CutterSpeed": "LRUGlobalSpeed",
+    "StackerSpeed": "LRUGlobalSpeed",
+    "PainterSpeed": "LRUGlobalSpeed",
+    "TrainSpeed": "LRUDummy_OneHundred",
+    "TrainCapacity": "LRUDummy_OneHundred"
+  },
+  "LinearUpgrades": [
+    "#include:Scenarios/SharedData/LinearUpgrades/LRUDummy_Zero",
+    "#include:Scenarios/SharedData/LinearUpgrades/LRUDummy_One",
+    "#include:Scenarios/SharedData/LinearUpgrades/LRUDummy_OneHundred",
+    "#include:Scenarios/SharedData/LinearUpgrades/LRUGlobalSpeed",
+    "#include:Scenarios/SharedData/LinearUpgrades/LRUHubInputSize"
+  ]
+}

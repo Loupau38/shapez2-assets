@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.mushroom-2",
+  "RequiredUpgradeIds": [
+    "CBTrains_Core"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Trains_6_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "--SbSb--",
+          "Amount": 3000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_6_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CuSbSbCu",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_6_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CrSbSbCr",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_6_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 5
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CrSbSbCr:Cu----Cu",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_6_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 14
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 60
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CrSbSbCr:Cr----Cr",
+          "Amount": 10000
+        }
+      ]
+    }
+  ]
+}

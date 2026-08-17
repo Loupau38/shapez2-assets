@@ -1,0 +1,8 @@
+{
+  "UpgradeCategories": ["Upgrades", "Buildings", "Platforms", "TradeStations", "Trains", "Wires", "Decorations", "Other"],
+  "ContentBundles": [
+    "#include:Scenarios/SharedData/BaseContentBundles",
+    "#include:Scenarios/Converter/DefaultData/ConverterResearchContentBundle",
+    "#include:Scenarios/Converter/Regular/AdditionalResearchContentBundle"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "Id": "MS4_ClassicOnboarding",
+  "PreviewImageId": "Placeholder",
+  "IconId": "Empty",
+
+  "Title": "@research.Milestone_OnboardingBadge.title",
+  "Description": "@research.Milestone_OnboardingBadge.description",
+
+  "VideoId": "MilestoneClassicFinalVD",
+
+  "Rewards": [
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_OperatorBadge"
+    }
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "SgSgSgSg",
+          "Amount": 60
+        },
+        {
+          "Shape": "XyXyXyXy:SgSgSgSg",
+          "Amount": 60
+        },
+        {
+          "Shape": "WbWbWbWb:XyXyXyXy:SgSgSgSg",
+          "Amount": 120
+        }
+      ]
+    }
+  ]
+}

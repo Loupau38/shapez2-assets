@@ -1,0 +1,36 @@
+{
+  "Id": "Milestone_FluidPainting",
+  "PreviewImageId": "Placeholder",
+  "IconId": "building.PainterDefaultVariant",
+  
+  "VideoId": "MilestoneClassicPainterVD",
+  "WikiEntryId": "WKFluids_Intro",
+  
+  "Title": "@research.Milestone_FluidPainting.title",
+  "Description": "@research.Milestone_FluidPainting.description",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 500
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 2000
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUPlayerLevel"
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBFluids_Extraction"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBFluids_PainterTop"
+    }
+  ]
+}

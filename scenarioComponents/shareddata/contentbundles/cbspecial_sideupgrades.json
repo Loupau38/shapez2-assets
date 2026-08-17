@@ -1,0 +1,27 @@
+{
+  "Id": "CBSpecial_SideUpgrades",
+  "IconId": "SideUpgrades",
+  "PreviewImageId": "CBSpecial_SideUpgrades",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBSpecial_Blueprinting.title",
+  "Description": "@research.CBSpecial_Blueprinting.description",
+
+  "Category": "Other",
+  "Hidden": true,
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 6
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUSideUpgrades"
+    }
+  ]
+}

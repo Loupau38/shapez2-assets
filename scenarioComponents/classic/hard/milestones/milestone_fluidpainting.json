@@ -1,0 +1,35 @@
+{
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "Cr--Cr--",
+          "Amount": 1200
+        },
+        {
+          "Shape": "Cu--Cu--:Cr--Cr--",
+          "Amount": 2000
+        },
+        {
+          "Shape": "RuRuCuCu:RbRbCrCr",
+          "Amount": 8000
+        }
+      ],
+      "ReusedForPlayerLevel": true
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "Rb--Rb--",
+          "Amount": 1200
+        },
+        {
+          "Shape": "Ru--Ru--:Rb--Rb--",
+          "Amount": 2000
+        }
+      ],
+      "ReusedAtSameMilestone": true,
+      "ReusedAtSameMilestoneOffset": -1
+    }
+  ]
+}

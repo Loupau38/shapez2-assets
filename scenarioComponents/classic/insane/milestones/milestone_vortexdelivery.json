@@ -1,0 +1,38 @@
+{
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "RmCmCmCm:cyCuCucy:RcCcCcCc",
+          "Amount": 10000
+        },
+        {
+          "Shape": "RuCmRuCm:CuccCucc:WucmWucm",
+          "Amount": 12000
+        },
+        {
+          "Shape": "RmCcWcCm:--cm--cc:RcccCmcm:cmcccccm:cw--cw--",
+          "Amount": 45000
+        }
+      ],
+      "ReusedForPlayerLevel": true
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "CcCcWcCc:CucycyCu:CmCmCmCm",
+          "Amount": 10000
+        },
+        {
+          "Shape": "WuCcWuCc:RucmRucm:WuccWucc",
+          "Amount": 12000
+        },
+        {
+          "Shape": "RmCmWcCc:--Cu--Cu:RcCcCmCm:cwWucwWu",
+          "Amount": 45000
+        }
+      ]
+    }
+  ]
+}

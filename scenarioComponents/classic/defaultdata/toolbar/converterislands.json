@@ -1,0 +1,16 @@
+{
+  "$type": "CategoryToolbarElementData",
+  "Title": "island-toolbar.category-converters.title",
+  "Icon": "ConverterCategory",
+  "RememberPreferredChild": true,
+  "MechanicRequiredToUnlock": "RUTradeStations",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/SpaceBelt",
+    "#split",
+    "#include:Scenarios/Classic/DefaultData/Toolbar/ConverterIslands/Tier0Group",
+    "#include:Scenarios/Classic/DefaultData/Toolbar/ConverterIslands/Tier1Group",
+    "#include:Scenarios/Classic/DefaultData/Toolbar/ConverterIslands/Tier2Group",
+    "#include:Scenarios/Classic/DefaultData/Toolbar/ConverterIslands/Tier3Group"
+  ]
+}

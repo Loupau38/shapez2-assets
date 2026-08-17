@@ -1,0 +1,11 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "building.PipeBuilding.title",
+  "Icon": "FluidsTransportGroup",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings/TransportGroup/PipePath",
+    "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings/TransportGroup/PipePortSender",
+    "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings/TransportGroup/PipePortReceiver"
+  ]
+}

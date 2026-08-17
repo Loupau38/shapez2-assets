@@ -1,0 +1,10 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-group.ShapeMinerExtractorsGroup.title",
+  "Icon": "ShapeExtractionGroup",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/ShapeExtractionGroup/ShapeExtractor",
+    "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands/ShapeExtractionGroup/ShapeExtractorExtension"
+  ]
+}

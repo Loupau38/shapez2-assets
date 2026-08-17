@@ -1,0 +1,26 @@
+{
+  "Id": "CBTrains_VortexDelivery",
+  "IconId": "ConverterVortex",
+  "PreviewImageId": "CBTrains_VortexDelivery",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBTrains_VortexDelivery.title",
+  "Description": "@research.CBTrains_VortexDelivery.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": ["RUTrains"],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 200
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTrainHubDelivery"
+    }
+  ]
+}

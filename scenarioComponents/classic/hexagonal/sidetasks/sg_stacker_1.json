@@ -1,0 +1,68 @@
+{
+  "Title": "@side-goal.hex-clan-badge",
+  "RequiredUpgradeIds": [
+    "CBStacking_Stacker"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Stacker_1_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHr------:HuHuHu------",
+          "Amount": 300
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_1_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrHrHrHr:HuHuHuHuHuHu",
+          "Amount": 300
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_1_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrHrHrHr:HuHuHuHuHuHu:HrHrHr------",
+          "Amount": 400
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_1_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrHrHrHr:HuHuHuHuHuHu:HrHrHrHrHrHr",
+          "Amount": 550
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hex-hanging-leaf",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_TrainHubDelivery_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cbcbcbcbcbHu",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cbcbcbcbcbHg:----------Fg:----------Fg",
+          "Amount": 10000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cbcbcbcbcbHg:----------Fg:----------Fg:GgGgGgGgGgGg",
+          "Amount": 10000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 7
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cbcbcbcbcbHy:----------Fy:----------Fy:GyGyGyGyGyGy",
+          "Amount": 10000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 18
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "ccccccccccHw:----------Fw:----------Fw:GwGwGwGwGwGw",
+          "Amount": 18000
+        }
+      ]
+    }
+  ]
+}

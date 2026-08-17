@@ -1,0 +1,84 @@
+{
+  "Title": "@side-goal.hex-discoloration",
+  "RequiredUpgradeIds": [
+    "CBSpecial_SpaceFloor3"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_IslandLayer3_1_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GwHw--------",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_IslandLayer3_1_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GwHw----P-P-:--------HmGm",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_IslandLayer3_1_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GwHwP-P-P-P-:----P-P-HmGm:----HbGb----",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_IslandLayer3_1_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 16
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GwHwP-P-P-P-:P-P-P-P-HmGm:P-P-HbGb----:HuGu--------",
+          "Amount": 16000
+        }
+      ]
+    }
+  ]
+}

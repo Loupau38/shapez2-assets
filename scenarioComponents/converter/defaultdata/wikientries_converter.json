@@ -1,0 +1,50 @@
+[
+  {
+    "EntryId": "WKConverterWelcome",
+    "CategoryId": "TradeStations"
+  },
+  {
+    "EntryId": "WKTradeStations_ManufactureMode",
+    "CategoryId": "TradeStations"
+  },
+  {
+    "EntryId": "WKTradeStations_Overview",
+    "CategoryId": "TradeStations"
+  },
+  {
+    "EntryId": "WKTradeStations_ConverterHub",
+    "CategoryId": "TradeStations"
+  },
+  {
+    "EntryId": "WKTradeStations_DonationStation",
+    "CategoryId": "TradeStations",
+    "RequiredUpgradeIds": ["CBInnovation_DonationStation"]
+  },
+  {
+    "EntryId": "WKTradeStations_ResearchStation",
+    "CategoryId": "TradeStations",
+    "RequiredUpgradeIds": ["CBInnovation_ResearchStation"]
+  },
+  {
+    "EntryId": "WKTradeStations_VortexGrandAssembler",
+    "CategoryId": "TradeStations",
+    "RequiredUpgradeIds": ["ConverterMilestoneTier9"]
+  },
+
+  {
+    "EntryId": "WKResearch_Milestones",
+    "CategoryId": "Research"
+  },
+  {
+    "EntryId": "WKResearch_Shop",
+    "CategoryId": "Research"
+  },
+  {
+    "EntryId": "WKResearch_ResearchPoints",
+    "CategoryId": "Research"
+  },
+  {
+    "EntryId": "WKResearch_OperatorLevel",
+    "CategoryId": "Research"
+  }
+]

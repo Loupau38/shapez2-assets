@@ -1,0 +1,102 @@
+{
+  "Title": "@side-goal.colorful-star",
+  "RequiredUpgradeIds": [
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Islands_4_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 20
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "----SuCr",
+          "Amount": 750
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_4_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Su--SuCr",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_4_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "SuSuSuCr",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_4_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "SuSuSuCr:--Rb----",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_4_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "SuSuSuCr:--Rb--Cr",
+          "Amount": 1800
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.crystal-push-and-fill",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_TrainHubDelivery_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-P-P-:RuRuRuRu",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cmcmcmcm:RuRuRuRu",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cwcwcwcw:cmcmcmcm:RuRuRuRu",
+          "Amount": 5000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 7
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cmcmcmcm:cwcwcwcw:cmcmcmcm:RuRuRuRu",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_2_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 18
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cwcwcwcw:cmcmcmcm:cwcwcwcw:cmcmcmcm",
+          "Amount": 10000
+        }
+      ]
+    }
+  ]
+}

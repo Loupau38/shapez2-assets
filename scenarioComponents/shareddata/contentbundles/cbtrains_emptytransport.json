@@ -1,0 +1,27 @@
+{
+  "Id": "CBTrains_EmptyTransport",
+  "IconId": "layout.Layout_TrainFillerWagonExtension",
+  "PreviewImageId": "CBTrains_EmptyTransport",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBTrains_EmptyTransport.title",
+  "Description": "@research.CBTrains_EmptyTransport.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": ["RUTrains"],
+  "RequiredResearchIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 12
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FillerCargoFactoriesGroup"
+    }
+  ]
+}

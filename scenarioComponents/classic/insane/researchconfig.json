@@ -1,0 +1,42 @@
+{
+  "BaseChunkLimitMultiplier": 300,
+  "BaseBlueprintRewardMultiplier": 500,
+  "InitialResearchPoints": 0,
+  "MaxShapeLayers": 5,
+  "ResearchLevelsAreProgressive": true,
+  "ResearchPointsGenerationMode": "SideTasksAndOperatorLevel",
+  "BlueprintCurrencyShapes": [
+    {
+      "Shape": "CuRuCuCu",
+      "RequiredUpgradeIds": [],
+      "Amount": 1
+    },
+    {
+      "Shape": "Su--Su--:WuRuWuCu",
+      "RequiredUpgradeIds": [],
+      "Amount": 2
+    },
+    {
+      "Shape": "Su--Su--:WuRuWuCu:WbRbWbCb",
+      "RequiredUpgradeIds": ["CBFluids_Extraction"],
+      "Amount": 5
+    },
+    {
+      "Shape": "Sc--Sc--:WwRwWwCw:WcRcWcCc",
+      "RequiredUpgradeIds": ["CBFluids_Mixer"],
+      "Amount": 10
+    },
+    {
+      "Shape": "Sc--Sc--:WwRwWwCw:WcRcWcCc:P-P-P-P-:CwRwCw--",
+      "RequiredUpgradeIds": ["CBSpecial_PinPusher"],
+      "Amount": 20
+    }
+  ],
+  "ShapesConfigurationId": "DefaultShapesQuadConfiguration",
+  "ColorSchemeConfigurationId": "DefaultColorSchemeRGBFlex",
+  "InitiallyUnlockedUpgrades": [
+    "Milestone_Initial"
+  ],
+  "TutorialConfig": "TCNoTutorial",
+  "IntroductionWikiEntryId": "WKClassicInsaneWelcome"
+}

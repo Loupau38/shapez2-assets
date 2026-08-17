@@ -1,0 +1,5 @@
+{
+  "$type": "BuildingBasedPlacementToolbarElementData",
+  "BuildingDefinition": "FluidStorageDefaultVariant",
+  "PlacementInitiatorId": "FluidStoragePlacementInitiator"
+}

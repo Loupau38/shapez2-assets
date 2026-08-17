@@ -1,0 +1,36 @@
+{
+  "FormatVersion": 3,
+  "GameVersion": 1058,
+  "UniqueId": "onboarding-scenario",
+  "SupportedGameModes": ["TutorialGameMode"],
+  "Title": "@scenario.onboarding.title",
+  "Description": "@scenario.onboarding.description",
+  "PreviewImageId": "ScenarioBackground_Classic_Regular",
+  "IsTutorial": true,
+  "NextScenarios": ["default-scenario", "hard-scenario"],
+  "ExampleShapes": [
+    "SyCwSyCw:--Cy--Cy:--P---P-:CwCwCwCw",
+    "CuCuCuCu",
+    "RrCuRrCu",
+    "CuCuCuRr:CuCuCuCu"
+  ],
+  "Progression": {
+    "Levels": "#include:Scenarios/Classic/Onboarding/MilestoneReferences",
+    "SideQuestGroups": "#include:Scenarios/Classic/Onboarding/SideTaskReferences",
+    "ScenarioContent": "#include:Scenarios/Classic/Onboarding/ResearchContentBundles",
+    "LinearUpgrades": "#include:Scenarios/Classic/Onboarding/ResearchLinearUpgrades",
+    "WikiConfiguration": "#include:Scenarios/Classic/DefaultData/WikiContentConfiguration_Classic"
+  },
+  "PlayerBadge": {
+    "Title": "@player-badge.onboarding.title",
+    "ImageId": "OperatorBadgeTutorial"
+  },
+  "Mechanics": "#include:Scenarios/SharedData/ResearchMechanics",
+  "StartingLocation": "#include:Scenarios/Classic/Onboarding/StartingLocation",
+  "ResearchConfig": "#include:Scenarios/Classic/Onboarding/ResearchConfig",
+  "PlayerLevelConfig": "#include:Scenarios/Classic/Onboarding/PlayerLevelConfig",
+  "ConvertersConfig": "#include:Scenarios/SharedData/EmptyConvertersConfig",
+  "RailColorsConfig": "#include:Scenarios/SharedData/RailColorsConfig",
+  "ToolbarConfig": "#include_raw:Scenarios/Classic/DefaultData/Toolbar/ToolbarConfig",
+  "CinematicIntroConfig": "#include:Scenarios/Classic/Onboarding/CinematicIntro"
+}

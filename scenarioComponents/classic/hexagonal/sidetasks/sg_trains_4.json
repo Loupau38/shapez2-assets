@@ -1,0 +1,65 @@
+{
+  "Title": "@side-goal.hex-asteroid-hunter",
+  "RequiredUpgradeIds": [
+    "CBTrains_Core"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Trains_4_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 10
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Hy----------",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_4_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 10
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Gc----------",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_4_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 10
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Fm----------",
+          "Amount": 4000
+        }
+      ]
+    }
+  ]
+}

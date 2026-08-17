@@ -1,0 +1,53 @@
+[
+  {
+    "MinimumLevel": 25,
+    "Rewards": [
+      {
+        "$type": "ChunkLimitReward",
+        "Amount": 500
+      },
+      {
+        "$type": "BlueprintCurrencyReward",
+        "Amount": 20000
+      },
+      {
+        "$type": "ResearchPointsReward",
+        "Amount": 50
+      }
+    ]
+  },
+  {
+    "MinimumLevel": 10,
+    "Rewards": [
+      {
+        "$type": "ChunkLimitReward",
+        "Amount": 50
+      },
+      {
+        "$type": "BlueprintCurrencyReward",
+        "Amount": 10000
+      },
+      {
+        "$type": "ResearchPointsReward",
+        "Amount": 5
+      }
+    ]
+  },
+  {
+    "MinimumLevel": 1,
+    "Rewards": [
+      {
+        "$type": "ChunkLimitReward",
+        "Amount": 25
+      },
+      {
+        "$type": "BlueprintCurrencyReward",
+        "Amount": 5000
+      },
+      {
+        "$type": "ResearchPointsReward",
+        "Amount": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "$type": "IslandBasedPlacementToolbarElementData",
+  "IslandGroup": "RailLiftDown2X1X2Group",
+  "PlacementInitiatorId": "TrainLiftDownPlacementInitiator"
+}

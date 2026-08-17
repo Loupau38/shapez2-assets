@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.knights-journey",
+  "RequiredUpgradeIds": [
+    "CBFluids_Mixer"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Mixing_6_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "----RgCg:CuRuWuWu",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_6_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RbCbCuRu:----RgCg:CuRuWuWu",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_6_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RbCyCbRy:----RrCr:CuRuWuWu",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_6_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RbCwCbRw:Sy--RrCr:CyRyWyWy",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Mixing_6_5",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 16
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RcCyCcRy:Sw--RmCm:CwRwWwWw",
+          "Amount": 14000
+        }
+      ]
+    }
+  ]
+}

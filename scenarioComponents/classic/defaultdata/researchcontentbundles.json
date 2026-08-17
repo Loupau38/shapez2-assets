@@ -1,0 +1,7 @@
+{
+  "UpgradeCategories": ["Upgrades", "Buildings", "Platforms", "Trains", "Wires", "Decorations", "Other"],
+  "ContentBundles": [
+    "#include:Scenarios/SharedData/BaseContentBundles",
+    "#include:Scenarios/Classic/DefaultData/DefaultContentBundles_Classic"
+  ]
+}

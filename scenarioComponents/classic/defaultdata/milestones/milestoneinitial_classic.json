@@ -1,0 +1,62 @@
+{
+  "Id": "Milestone_Initial",
+  "PreviewImageId": "Placeholder",
+  "IconId": "building.BeltDefaultVariant",
+  
+  "VideoId": "MilestoneClassicInitialVD",
+  
+  "Title": "@research.Milestone_InitialClassic.title",
+  "Description": "@research.Milestone_InitialClassic.description",
+  "WikiEntryId": "WKVortexLTD_Handbook",
+
+  
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 250
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBBelts_Core"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_FactoryFloor2"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_Blueprinting"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_SideUpgrades"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBShapes_Extraction"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBCutting_HalfDestroyer"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBRotating_Rotator"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBStacking_Stacker"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_SpaceBuilding"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBPlatformPack_Small"
+    }
+  ],
+  
+  "Lines": []
+}

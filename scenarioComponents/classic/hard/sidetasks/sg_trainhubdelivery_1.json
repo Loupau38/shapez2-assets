@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.crystal-lotus",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_TrainHubDelivery_1_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RyP-RyP-:--Ry--Ry",
+          "Amount": 9000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RwP-RwP-:--Rw--Rw",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RwP-RwP-:P-RwP-Rw:RwP-RwP-:--Rw--Rw",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 7
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RwccRwcc:ccRwccRw:RwccRwcc:ccRwccRw",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 18
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RwcmRwcm:cmRwcmRw:RwcmRwcm:cmRwcmRw",
+          "Amount": 20000
+        }
+      ]
+    }
+  ]
+}

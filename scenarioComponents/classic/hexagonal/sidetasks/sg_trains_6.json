@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hex-galactic-lotus",
+  "RequiredUpgradeIds": [
+    "CBFluids_Mixer"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Trains_6_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HbHbHbHbHbHb:HcHcHcHcHcHc",
+          "Amount": 3000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_6_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HbHbHbHbHbHb:HwHwHwHwHwHw",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_6_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HbHbHbHbHbHb:HwHwHwHwHwHw:GbGbGbGbGbGb:FuFuFuFuFuFu",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_6_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 5
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HbHbHbHbHbHb:HwHwHwHwHwHw:GbGbGbGbGbGb:FcFcFcFcFcFc",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_6_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 14
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 60
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HbHbHbHbHbHb:HwHwHwHwHwHw:GbGbGbGbGbGb:FwFwFwFwFwFw",
+          "Amount": 10000
+        }
+      ]
+    }
+  ]
+}

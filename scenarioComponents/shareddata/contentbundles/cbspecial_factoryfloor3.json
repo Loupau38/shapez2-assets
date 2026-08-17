@@ -1,0 +1,29 @@
+{
+  "Id": "CBSpecial_FactoryFloor3",
+  "IconId": "GenericLayerUnlock",
+  "PreviewImageId": "CBSpecial_FactoryFloor3",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBSpecial_FactoryFloor3.title",
+  "Description": "@research.CBSpecial_FactoryFloor3.description",
+  
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 50
+    }
+  ],
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RULayer3"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "Lift2LayerVariant"
+    }
+  ]
+}

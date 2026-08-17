@@ -1,0 +1,30 @@
+{
+
+  "UpgradeCategories": ["Upgrades", "Buildings", "Platforms", "Decorations", "Other"],
+  "ContentBundles": [
+    {
+      "ContentBundle": [
+        "#include:Scenarios/SharedData/ContentBundles/CBBelts_Core",
+        "#include:Scenarios/SharedData/ContentBundles/CBSpecial_FactoryFloor2",
+        "#include:Scenarios/SharedData/ContentBundles/CBSpecial_Blueprinting",
+        "#include:Scenarios/SharedData/ContentBundles/CBSpecial_BlueprintingFake",
+        "#include:Scenarios/SharedData/ContentBundles/CBSpecial_SideUpgrades",
+        "#include:Scenarios/SharedData/ContentBundles/CBSpecial_SpaceBuilding",
+        "#include:Scenarios/SharedData/ContentBundles/CBSpecial_OperatorBadge",
+        "#include:Scenarios/SharedData/ContentBundles/CBCutting_FullCutter",
+        "#include:Scenarios/SharedData/ContentBundles/CBCutting_HalfDestroyer",
+        "#include:Scenarios/SharedData/ContentBundles/CBRotating_Rotator",
+        "#include:Scenarios/SharedData/ContentBundles/CBRotating_ReverseRotator",
+        "#include:Scenarios/SharedData/ContentBundles/CBCutting_Swapper",
+        "#include:Scenarios/SharedData/ContentBundles/CBBelts_Trash",
+        "#include:Scenarios/SharedData/ContentBundles/CBShapes_Extraction",
+        "#include:Scenarios/SharedData/ContentBundles/CBRotating_Rotator180",
+        "#include:Scenarios/SharedData/ContentBundles/CBStacking_Stacker",
+        "#include:Scenarios/SharedData/ContentBundles/CBDecorations_Labels",
+        "#include:Scenarios/SharedData/ContentBundles/CBSpecial_FactoryFloor3",
+        "#include:Scenarios/SharedData/ContentBundles/CBPlatformPack_Small",
+        "#include:Scenarios/SharedData/ContentBundles/CBSandbox"
+      ]
+    }
+  ]
+}

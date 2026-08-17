@@ -1,0 +1,31 @@
+{
+  "Id": "Milestone_Final",
+  "PreviewImageId": "Milestone_Final",
+  "IconId": "Empty",
+  "VideoId": "MilestoneClassicFinalVD",
+  "WikiEntryId": "WKWires_MaM",
+  
+  "Title": "@research.MSFinal_Classic.title",
+  "Description": "@research.MSFinal_Classic.description",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 2000
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 50000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 50
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_RandomizedGoals"
+    },
+
+  ]
+}

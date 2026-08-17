@@ -1,0 +1,12 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "building.WireBeltInteractionBuilding.title",
+  "Icon": "FlowControlGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/FlowControlGroup/BeltReader",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/FlowControlGroup/BeltFilter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/FlowControlGroup/PipeGate"
+  ]
+}

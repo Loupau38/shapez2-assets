@@ -1,0 +1,77 @@
+{
+  "Id": "LRUChunkLimitAdd",
+  "Title": "@research.LRUChunkLimitAdd.title",
+  "Attribute": "@research.LRUChunkLimitAdd.attribute",
+  "Description": "@research.LRUChunkLimitAdd.description",
+  "Category": "Upgrades",
+  "DisplayType": "ChunkLimit",
+  "Levels": [
+    {
+      "Value": 0
+    },
+    {
+      "Value": 2000,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 1
+      }
+    },
+    {
+      "Value": 3000,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 4
+      }
+    },
+    {
+      "Value": 5000,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 8
+      }
+    },
+    {
+      "Value": 8000,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 20
+      }
+    },
+    {
+      "Value": 16000,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 50
+      }
+    },
+    {
+      "Value": 32000,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 100
+      }
+    },
+    {
+      "Value": 100000,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 500
+      }
+    },
+    {
+      "Value": 200000,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 1200
+      }
+    },
+    {
+      "Value": 500000,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 2500
+      }
+    }
+  ],
+  "RequiredMechanicIds": ["RUIslandPlacement"]
+}

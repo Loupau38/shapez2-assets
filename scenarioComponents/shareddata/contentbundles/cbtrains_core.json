@@ -1,0 +1,47 @@
+{
+  "Id": "CBTrains_Core",
+  "IconId": "Trains",
+  "PreviewImageId": "CBTrains_Core",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBTrains_Core.title",
+  "Description": "@research.CBTrains_Core.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [  ],
+
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTrains"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainLaunchersGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainCatchersGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "RailLiftUp1X1X2Group"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "RailLiftDown1X1X2Group"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "RailLiftUp2X1X2Group"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "RailLiftDown2X1X2Group"
+    }
+
+
+  ]
+}

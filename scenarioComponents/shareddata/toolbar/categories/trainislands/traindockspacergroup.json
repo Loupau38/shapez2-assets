@@ -1,0 +1,9 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-toolbar.TrainDockSpacerGroup.title",
+  "Icon": "TrainSpacerGroup",
+  "RememberPreferredChild": false,
+  "Children":
+  [
+  ]
+}

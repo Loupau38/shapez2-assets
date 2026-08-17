@@ -1,0 +1,35 @@
+{
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "------GrGrGr",
+          "Amount": 4000
+        },
+        {
+          "Shape": "--Gr--Gr--Gr",
+          "Amount": 5000
+        },
+        {
+          "Shape": "FbGrFbGrFbGr:Gr--Gr--Gr--",
+          "Amount": 30000
+        }
+      ],
+      "ReusedForPlayerLevel": true
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "FbFbFb------",
+          "Amount": 4000
+        },
+        {
+          "Shape": "Fb--Fb--Fb--",
+          "Amount": 5000
+        }
+      ],
+      "ReusedAtSameMilestone": true,
+      "ReusedAtSameMilestoneOffset": -1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "building.CutterBuilding.title",
+  "Icon": "CuttersGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/CutterGroup/HalfDestroyer",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/CutterGroup/FullCutter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/CutterGroup/HalvesSwapper"
+  ]
+}

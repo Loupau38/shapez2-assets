@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.insane-flashlight",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Crystals_3_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CbRbRbRb:Cu--Cu--:----cc--:----Wu--",
+          "Amount": 9000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_3_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CbRbRbRb:P-P-CuP-:CuWcccWc:P---Wu--:Wc------",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_3_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "cyRbRbRb:P-P-CuP-:CwWcccWc:Cy--Wg--:Wc------",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_3_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 7
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CbRbRbRb:cyP-CuP-:CwWcccWc:Cy--Wy--:Wc------",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_3_5",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 18
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CbRbRbRb:--P-CuP-:CyWcccWc:cw--Wr--:Wg------",
+          "Amount": 20000
+        }
+      ]
+    }
+  ]
+}

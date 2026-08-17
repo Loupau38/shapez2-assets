@@ -1,0 +1,42 @@
+{
+  "BaseChunkLimitMultiplier": 250,
+  "BaseBlueprintRewardMultiplier": 1000,
+  "InitialResearchPoints": 0,
+  "MaxShapeLayers": 4,
+  "ResearchLevelsAreProgressive": false,
+  "ResearchPointsGenerationMode": "ResearchStations",
+  "BlueprintCurrencyShapes": [
+    {
+      "Shape": "WuWuXuXu",
+      "RequiredUpgradeIds": ["ConverterMilestoneTier1"],
+      "Amount": 5
+    },
+    {
+      "Shape": "RrRrRrRr:CuCuCuCu",
+      "RequiredUpgradeIds": ["ConverterMilestoneTier2"],
+      "Amount": 15
+    },
+    {
+      "Shape": "WwWwWwWw:CrCyCrCy:Sy--Sy--",
+      "RequiredUpgradeIds": ["ConverterMilestoneTier5"],
+      "Amount": 45
+    },
+    {
+      "Shape": "WrWwWrWw:P-P-P-P-:CwCwCwCw",
+      "RequiredUpgradeIds": ["ConverterMilestoneTier7"],
+      "Amount": 135
+    },
+    {
+      "Shape": "crcrcrcr:WucgSucg:CwCwCwCw",
+      "RequiredUpgradeIds": ["ConverterMilestoneTier8"],
+      "Amount": 300
+    }
+  ],
+  "ShapesConfigurationId": "DefaultShapesQuadConfiguration",
+  "ColorSchemeConfigurationId": "DefaultColorSchemeRGBFlex",
+  "IntroductionWikiEntryId": "WKConverterWelcome",
+  "InitiallyUnlockedUpgrades": [
+    "ConverterMilestoneTier_Initial"
+  ],
+  "TutorialConfig": "TCConverter"
+}

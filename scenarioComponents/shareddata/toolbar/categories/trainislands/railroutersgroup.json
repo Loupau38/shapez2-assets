@@ -1,0 +1,16 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-toolbar.RailRoutingCategory.title",
+  "Icon": "RailRoutingGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/RailRoutersGroup/RedRailRouter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/RailRoutersGroup/BlueRailRouter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/RailRoutersGroup/GreenRailRouter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/RailRoutersGroup/WhiteRailRouter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/RailRoutersGroup/CyanRailRouter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/RailRoutersGroup/MagentaRailRouter",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/RailRoutersGroup/YellowRailRouter"
+  ]
+}

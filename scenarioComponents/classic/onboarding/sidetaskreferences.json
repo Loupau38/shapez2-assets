@@ -1,0 +1,8 @@
+{
+  "SideQuestGroups": [
+    "#include:Scenarios/Classic/Onboarding/SideTasks/SG_Stacker_3",
+    "#include:Scenarios/Classic/Onboarding/SideTasks/SG_Stacker_2",
+    "#include:Scenarios/Classic/Onboarding/SideTasks/SG_Blueprint_1",
+    "#include:Scenarios/Classic/Onboarding/SideTasks/SG_Blueprint_2"
+  ]
+}

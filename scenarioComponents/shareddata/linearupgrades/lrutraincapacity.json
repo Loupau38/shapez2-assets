@@ -1,0 +1,49 @@
+{
+  "Id": "LRUTrainCapacity",
+  "Title": "@research.LRUTrainCapacity.title",
+  "Attribute": "@research.LRUTrainCapacity.attribute",
+  "Description": "@research.LRUTrainCapacity.description",
+  "Category": "Upgrades",
+  "DisplayType": "FixedNumber100",
+  "Levels": [
+    {
+      "Value": 100
+    },
+    {
+      "Value": 200,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 8
+      }
+    },
+    {
+      "Value": 300,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 12
+      }
+    },
+    {
+      "Value": 400,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 18
+      }
+    },
+    {
+      "Value": 500,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 30
+      }
+    },
+    {
+      "Value": 600,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 50
+      }
+    }
+  ],
+  "RequiredUpgradeIds": ["CBTrains_Core"]
+}

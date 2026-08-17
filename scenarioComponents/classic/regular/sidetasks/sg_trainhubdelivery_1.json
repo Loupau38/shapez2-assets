@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.crystal-peeling",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_TrainHubDelivery_1_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "WuWuWu--:WuWuWu--",
+          "Amount": 9000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "WuWuWucb:WuWuWucb",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "WuWuWucb:WuWuWucb:WuWuWucc:WuWuWucc",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 7
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "----Wucb:----Wucb:----Wucc:----Wucc",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_TrainHubDelivery_1_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 18
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "------cb:------cb:------cc:------cc",
+          "Amount": 20000
+        }
+      ]
+    }
+  ]
+}

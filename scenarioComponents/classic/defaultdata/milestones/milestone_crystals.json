@@ -1,0 +1,27 @@
+{
+  "Id": "Milestone_Crystals",
+  "PreviewImageId": "Placeholder",
+  "IconId": "building.CrystalGeneratorDefaultVariant",
+  
+  "VideoId": "MilestoneClassicCrystalsVD",
+  "WikiEntryId": "WKFluids_CrystalGenerator",
+  
+  "Title": "@research.Milestone_Crystals.title",
+  "Description": "@research.Milestone_Crystals.description",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 500
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 25000
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_Crystals"
+    }
+  ]
+}

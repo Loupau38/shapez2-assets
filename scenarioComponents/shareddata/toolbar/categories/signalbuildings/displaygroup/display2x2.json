@@ -1,0 +1,5 @@
+{
+  "$type": "BuildingBasedPlacementToolbarElementData",
+  "BuildingDefinition": "Display2x2Variant",
+  "PlacementInitiatorId": "Display2x2PlacementInitiator"
+}

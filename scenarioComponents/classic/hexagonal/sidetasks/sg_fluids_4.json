@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hex-falling-cut",
+  "RequiredUpgradeIds": [
+    "CBFluids_Extraction"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Fluids_4_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HbHbHb------",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_4_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HbHbHb------:----FgFgFg--",
+          "Amount": 2000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_4_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 5
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HbHbHb------:----FgFgFg--:Gr------GrGr",
+          "Amount": 2000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_4_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 60
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HbHbHb------:Gr--Fg------",
+          "Amount": 3000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_4_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 60
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "------FgFg--:--------GrGr",
+          "Amount": 2500
+        }
+      ]
+    }
+  ]
+}

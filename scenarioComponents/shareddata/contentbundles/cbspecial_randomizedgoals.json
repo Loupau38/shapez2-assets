@@ -1,0 +1,26 @@
+{
+  "Id": "CBSpecial_RandomizedGoals",
+  "IconId": "VirtualProcessorsGroup",
+  "PreviewImageId": "CBSpecial_RandomizedGoals",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBSpecial_RandomizedGoals.title",
+  "Description": "@research.CBSpecial_RandomizedGoals.description",
+
+  "Category": "Other",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 30
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUInfiniteGoals"
+    }
+  ]
+}

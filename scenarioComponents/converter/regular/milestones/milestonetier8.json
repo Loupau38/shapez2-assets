@@ -1,0 +1,76 @@
+{
+  "Id": "ConverterMilestoneTier8",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "LoopConverterTier8VD",
+  "Title": "@research.ConverterMilestoneTier8.title",
+  "Description": "@research.ConverterMilestoneTier8.description",
+  "IconId": "ConverterShape_tier8",
+  "SignatureShape": "Xw--Xw--",
+  "WikiEntryId": "WKFluids_CrystalGenerator",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 2000
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 20000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 10
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTier8Painite"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Regular_Tier8_A_Group"
+    },
+
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_Crystals"
+    }
+    
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "XmXmXmXm",
+          "Amount": 80000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "WmWmWmWm:P-P-P-P-:CuRwCuRw",
+          "Amount": 40000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "RmRmRmRm:RuRwRuRw:P-P-P-P-:RmRmRmRm",
+          "Amount": 20000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "CwCwCwCw:P-P-P-P-:SmSbSmSb",
+          "Amount": 10000
+        }
+      ]
+    }
+  ]
+}

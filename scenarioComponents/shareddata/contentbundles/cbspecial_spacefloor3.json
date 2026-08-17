@@ -1,0 +1,35 @@
+{
+  "Id": "CBSpecial_SpaceFloor3",
+  "IconId": "GenericLayerUnlock",
+  "PreviewImageId": "CBSpecial_SpaceFloor3",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBSpecial_SpaceFloor3.title",
+  "Description": "@research.CBSpecial_SpaceFloor3.description",
+
+  "Category": "Platforms",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 50
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUIslandLayer3"
+    },
+
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "RailLiftUp1X1X3Group"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "RailLiftDown1X1X3Group"
+    }
+  ]
+}

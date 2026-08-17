@@ -1,0 +1,83 @@
+{
+  "Title": "@side-goal.hex-paired-stack",
+  "RequiredUpgradeIds": [
+    "CBStacking_Stacker"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Stacker_3_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrGbGbGb",
+          "Amount": 200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_3_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GuGuGuHuHuHu",
+          "Amount": 200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_3_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrGbGbGb:GuGuGuHuHuHu",
+          "Amount": 300
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_3_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 5
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HrHrHrHrHrHr:GuGuGuGuGuGu",
+          "Amount": 400
+        }
+      ]
+    },
+    {
+      "Id": "SG_Stacker_3_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 5
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "GbGbGbGbGbGb:HuHuHuHuHuHu",
+          "Amount": 400
+        }
+      ]
+    }
+  ]
+}

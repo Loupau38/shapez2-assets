@@ -1,0 +1,25 @@
+{
+  "Id": "CBInnovation_DonationStation",
+  "IconId": "layout.Layout_ResearchStation",
+  "PreviewImageId": "CBInnovation_DonationStation",
+  
+  "Title": "@research.CBInnovation_DonationStation.title",
+  "Description": "@research.CBInnovation_DonationStation.description",
+
+  "Category": "TradeStations",
+  "RequiredMechanicIds": ["RUIslandPlacement"],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 1
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "DonationStationIslandsGroup"
+    }
+  ]
+}

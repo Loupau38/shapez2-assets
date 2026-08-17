@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hex-flower-toxic",
+  "RequiredUpgradeIds": [
+    "CBFluids_Extraction"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Fluids_1_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HgHgHg------",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_1_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Hg----------",
+          "Amount": 2000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_1_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Hg--Hg--Hg--",
+          "Amount": 2000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_1_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 4
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Hg--Hg--Hg--:GrGrGrGrGrGr",
+          "Amount": 2000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Fluids_1_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 12
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 60
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Hg--Hg--Hg--:GrGrGrGrGrGr:--Hg--Hg--Hg",
+          "Amount": 2500
+        }
+      ]
+    }
+  ]
+}

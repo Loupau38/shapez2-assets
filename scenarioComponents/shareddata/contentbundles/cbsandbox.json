@@ -1,0 +1,36 @@
+{
+  "Id": "CBSandbox",
+  "IconId": "building.SandboxItemProducerDefaultVariant",
+  "PreviewImageId": "CBSandbox",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBSandbox.title",
+  "Description": "@research.CBSandbox.description",
+  
+  "Category": "Buildings", 
+  
+  "Hidden": true,
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 50000
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUSandbox"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "SandboxFluidProducerDefaultVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "SandboxItemProducerDefaultVariant"
+    }
+  ]
+}

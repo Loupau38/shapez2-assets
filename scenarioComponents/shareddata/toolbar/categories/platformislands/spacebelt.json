@@ -1,0 +1,5 @@
+{
+  "$type": "IslandBasedPlacementToolbarElementData",
+  "IslandGroup": "SpaceBeltsGroup",
+  "PlacementInitiatorId": "SpaceBeltPlacementInitiator"
+}

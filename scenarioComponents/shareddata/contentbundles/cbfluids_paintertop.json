@@ -1,0 +1,26 @@
+{
+  "Id": "CBFluids_PainterTop",
+  "IconId": "building.PainterDefaultVariant",
+  "PreviewImageId": "CBFluids_PainterTop",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBFluids_PainterTop.title",
+  "Description": "@research.CBFluids_PainterTop.description",
+
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": ["CBFluids_Extraction"],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 6
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "PainterDefaultVariant"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "Id": "CBWires_GoalReceiver",
+  "IconId": "building.ControlledSignalTransmitterVariant",
+  "PreviewImageId": "CBWires_GoalReceiver",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBWires_GoalReceiver.title",
+  "Description": "@research.CBWires_GoalReceiver.description",
+
+  "Category": "Wires",
+  "RequiredUpgradeIds": ["CBWires_Core"],
+  "RequiredMechanicIds": ["RULayer3"],
+  "ShopDisplayMode": "Bundle",
+  
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 8
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "WireGlobalTransmitterReceiverVariant"
+    }
+  ]
+}

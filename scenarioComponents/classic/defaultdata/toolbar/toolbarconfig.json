@@ -1,0 +1,15 @@
+{
+  "RootToolbarElement": {
+    "$type": "RootToolbarElementData",
+    "Children": [
+      "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings",
+      "#include:Scenarios/SharedData/Toolbar/Categories/FluidBuildings",
+      "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings",
+      "#include:Scenarios/SharedData/Toolbar/Categories/SandboxBuildings",
+      "#split",
+      "#include:Scenarios/SharedData/Toolbar/Categories/PlatformIslands",
+      "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands",
+      "#split"
+    ]
+  }
+}

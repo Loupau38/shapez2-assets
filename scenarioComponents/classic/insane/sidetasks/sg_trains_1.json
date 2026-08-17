@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.insane-galactic-gliders",
+  "RequiredUpgradeIds": [
+    "CBTrains_Core"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Trains_1_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 40
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Wr--Wr--:RuRuRuCu",
+          "Amount": 3000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_1_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Wr--Wr--:RuRuRuCu:WrCrWrCr:--Cu--Cu",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_1_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "WrRgWrSg:RuRuRuCu:WrCrWrCr:--Cu--Cu:CgCgCgCg",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_1_5",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 60
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 10
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "WrCrWrRr:RuCuRuRu:WrWrWrRr:CgWgCgRg",
+          "Amount": 10000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Trains_1_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 60
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 10
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "CgRgCgSg:CuRuCuCu:CrRrCrCr:RuRuRuCu:RgCgRgCg",
+          "Amount": 10000
+        }
+      ]
+    }
+  ]
+}

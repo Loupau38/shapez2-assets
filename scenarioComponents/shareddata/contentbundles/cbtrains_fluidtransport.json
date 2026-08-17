@@ -1,0 +1,35 @@
+{
+  "Id": "CBTrains_FluidTransport",
+  "IconId": "layout.Layout_TrainFluidWagonExtension",
+  "PreviewImageId": "CBTrains_FluidTransport",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBTrains_FluidTransport.title",
+  "Description": "@research.CBTrains_FluidTransport.description",
+
+  "Category": "Trains",
+  "RequiredMechanicIds": ["RUTrains"],
+  "RequiredResearchIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 26
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "FluidCargoFactoriesGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainFluidLoadersGroup"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "TrainFluidUnloadersGroup"
+    }
+  ]
+}

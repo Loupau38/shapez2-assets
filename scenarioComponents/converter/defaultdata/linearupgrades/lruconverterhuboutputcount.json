@@ -1,0 +1,56 @@
+{
+  "Id": "LRUConverterHubOutputCount",
+  "Title": "@research.LRUConverterHubOutputCount.title",
+  "Attribute": "@research.LRUConverterHubOutputCount.attribute",
+  "Description": "@research.LRUConverterHubOutputCount.description",
+  "Category": "Upgrades",
+  "DisplayType": "FixedNumber",
+  "Levels": [
+    {
+      "Value": 0
+    },
+    {
+      "Value": 1,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 5
+      }
+    },
+    {
+      "Value": 3,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 20
+      }
+    },
+    {
+      "Value": 5,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 80
+      }
+    },
+    {
+      "Value": 7,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 240
+      }
+    },
+    {
+      "Value": 9,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 1000
+      }
+    },
+    {
+      "Value": 10,
+      "Cost": {
+        "$type": "ResearchPointsCost",
+        "Amount": 5000
+      }
+    }
+  ],
+  "RequiredUpgradeIds": []
+}

@@ -1,0 +1,30 @@
+{
+  "Id": "CBFluids_Mixer",
+  "IconId": "building.MixerDefaultVariant",
+  "PreviewImageId": "CBFluids_Mixer",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBFluids_Mixer.title",
+  "Description": "@research.CBFluids_Mixer.description",
+
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 12
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "MixerDefaultVariant"
+    },
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUColorMixing"
+    }
+  ]
+}

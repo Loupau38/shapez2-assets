@@ -1,0 +1,59 @@
+{
+  "Id": "MS3_ClassicOnboarding",
+  "PreviewImageId": "Placeholder",
+  "IconId": "Empty",
+
+  "Title": "@research.Milestone_OnboardingSpaceBuilding.title",
+  "Description": "@research.Milestone_OnboardingSpaceBuilding.description",
+
+  "VideoId": "MilestoneOnboardingSpacePlatformsVD",
+  "WikiEntryId": "WKIslands_SpacePlatforms",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 250
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_SpaceBuilding"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBPlatformPack_Small"
+    }
+  ],
+  
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "Xy--Xy--",
+          "Amount": 60
+        },
+        {
+          "Shape": "RrRrRrRr:Xy--Xy--",
+          "Amount": 120
+        },
+        {
+          "Shape": "RrRrRrRr:XyWbXyWb",
+          "Amount": 150
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "--Wb----",
+          "Amount": 60
+        },
+        {
+          "Shape": "--Wb--Wb",
+          "Amount": 120
+        }
+      ],
+      "ReusedAtSameMilestone": true,
+      "ReusedAtSameMilestoneOffset": -1
+    }
+  ]
+}

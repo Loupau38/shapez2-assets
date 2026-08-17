@@ -1,0 +1,27 @@
+{
+  "Id": "CBFluids_Storage",
+  "IconId": "building.FluidStorageDefaultVariant",
+  "PreviewImageId": "CBFluids_Storage",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBFluids_Storage.title",
+  "Description": "@research.CBFluids_Storage.description",
+  
+  "Category": "Buildings",
+  "RequiredMechanicIds": ["RUFluids"],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 10
+    }
+  ],
+  
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "FluidStorageDefaultVariant"
+    }
+  ]
+  
+}

@@ -1,0 +1,27 @@
+{
+  "Id": "Milestone_PinPusher",
+  "PreviewImageId": "Placeholder",
+  "IconId": "building.PinPusherDefaultVariant",
+
+  "VideoId": "MilestoneClassicPinPusherVD",
+  "WikiEntryId": "WKProcessing_PinPusher",
+  
+  "Title": "@research.Milestone_PinPusher.title",
+  "Description": "@research.Milestone_PinPusher.description",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 500
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 5000
+    },
+
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBSpecial_PinPusher"
+    }
+  ]
+}

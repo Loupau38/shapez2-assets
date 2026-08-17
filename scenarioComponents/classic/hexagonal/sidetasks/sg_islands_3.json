@@ -1,0 +1,84 @@
+{
+  "Title": "@side-goal.hex-flower-bulb",
+  "RequiredUpgradeIds": [
+    "CBSpecial_SpaceBuilding"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Islands_3_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 1
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 20
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "----FuFg----",
+          "Amount": 750
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_3_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "FuFgFuFgFuFg",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_3_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 30
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "FuFgFuFgFuFg:FgFuFgFuFgFu",
+          "Amount": 1200
+        }
+      ]
+    },
+    {
+      "Id": "SG_Islands_3_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 8
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 50
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "FuFgFuFgFuFg:FgFuFgFuFgFu:HrHrHrHrHrHr",
+          "Amount": 1800
+        }
+      ]
+    }
+  ]
+}

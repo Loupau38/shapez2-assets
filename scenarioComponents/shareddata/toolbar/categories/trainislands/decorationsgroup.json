@@ -1,0 +1,13 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "island-toolbar.RailsDecorations.title",
+  "Icon": "TrainDecorationsGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/DecorationsGroup/RailTwist",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/DecorationsGroup/RailLoop",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/DecorationsGroup/TrainLiftUp",
+    "#include:Scenarios/SharedData/Toolbar/Categories/TrainIslands/DecorationsGroup/TrainLiftDown"
+  ]
+}

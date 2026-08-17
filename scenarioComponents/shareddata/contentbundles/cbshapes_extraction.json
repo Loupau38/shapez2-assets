@@ -1,0 +1,21 @@
+{
+  "Id": "CBShapes_Extraction",
+  "IconId": "ShapeCategory",
+  "PreviewImageId": "CBShapes_Extraction",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBShapes_Extraction.title",
+  "Description": "@research.CBShapes_Extraction.description",
+
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [  ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "ExtractorDefaultVariant"
+    }
+  ]
+}

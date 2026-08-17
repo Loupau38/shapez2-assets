@@ -1,0 +1,3536 @@
+[
+    {
+        "Id": "WKBelts_Checkpoints",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBelts_Intro",
+            "WKIslands_SpaceBelts",
+            "WKFluids_SpacePipes",
+            "WKTrains_Rails",
+            "WKFluids_Pipes"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBelts_Checkpoints.text-intro-1"
+            },
+            {
+                "$type": "TutorialPopup",
+                "TutorialPopupId": "TPExtractorBelts_BeltAnchorsRepatedTutorial"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKBelts_Checkpoints.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKBelts_IdealRatios",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBelts_Intro",
+            "WKProcessing_Intro",
+            "WKBelts_Splitting",
+            "WKBelts_Merging"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "CutterHalfVariant",
+                "Text": "wiki.WKBelts_IdealRatios.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKBelts_IdealRatiosImage"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKBelts_IdealRatios.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKBelts_Intro",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBelts_Placement",
+            "WKShapes_Shapes",
+            "WKBelts_IdealRatios"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "BeltDefaultVariant",
+                "Text": "wiki.WKBelts_Intro.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKBelts_Intro.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKBelts_Lifts",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKCameraNavigation_SwitchingFloors",
+            "WKProcessing_Floors",
+            "WKIslands_Floors",
+            "WKBelts_Intro"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "Lift1LayerVariant",
+                "Text": "wiki.WKBelts_Lifts.text-intro-1"
+            },
+            {
+                "$type": "TutorialPopup",
+                "TutorialPopupId": "TPStacking_BeltLiftTutorialRepeated"
+            }
+        ]
+    },
+    {
+        "Id": "WKBelts_Merging",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBelts_Intro",
+            "WKBelts_IdealRatios"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBelts_Merging.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialMergersVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKBelts_OverflowSplitter",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBelts_Intro",
+            "WKBelts_Splitting",
+            "WKBelts_IdealRatios"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "SplitterOverflowVariant",
+                "Text": "wiki.WKBelts_OverflowSplitter.text-intro-1"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBBelts_OverflowSplitter"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKBelts_OverflowSplitter.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKBelts_Placement",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBelts_Checkpoints",
+            "WKPlacement_Placement"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBelts_Placement.text-intro-1"
+            },
+            {
+                "$type": "TutorialPopup",
+                "TutorialPopupId": "TPExtractorBelts_BeltAnchorsRepatedTutorial"
+            }
+        ]
+    },
+    {
+        "Id": "WKBelts_Splitting",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBelts_Intro",
+            "WKBelts_IdealRatios"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBelts_Splitting.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialSplittersVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKBlueprints_Cost",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKMisc_Difficulty"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBlueprints_Cost.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKBlueprints_Flipping",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_Mirroring"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBlueprints_Flipping.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialFlippingVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKBlueprints_Folders",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBlueprints_Library"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBlueprints_Folders.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKBlueprints_FoldersImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKBlueprints_Icons",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBlueprints_Library",
+            "WKBlueprints_Intro",
+            "WKBlueprints_Toolbar"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBlueprints_Icons.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBlueprints_Icons.text-custom-shapes"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKBlueprints_IconsImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKBlueprints_Intro",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_AreaSelection",
+            "WKProcessing_BuildingMode",
+            "WKIslands_SpaceMode"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBlueprints_Intro.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "MilestoneOnboardingBlueprintsVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKBlueprints_Intro.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKBlueprints_Library",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBlueprints_Intro",
+            "WKBlueprints_Icons",
+            "WKBlueprints_Toolbar",
+            "WKBlueprints_Sharing"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBlueprints_Library.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKBlueprints_Library.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKBlueprints_PasteLast",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBlueprints_Intro"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBlueprints_PasteLast.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKBlueprints_Sharing",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBlueprints_Library"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBlueprints_Sharing.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKBlueprints_Sharing.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKBlueprints_Toolbar",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBlueprints_Library"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKBlueprints_Toolbar.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKBlueprints_ToolbarImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKCameraNavigation_CameraSnapping",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKCameraNavigation_Rotation"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKCameraNavigation_CameraSnapping.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKCameraNavigation_CameraSnappingImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKCameraNavigation_JumpToHub",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKCameraNavigation_Movement",
+            "WKCameraNavigation_MapMarkers"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKCameraNavigation_JumpToHub.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKCameraNavigation_JumpToHubImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKCameraNavigation_MapMarkers",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKIslands_SpaceMode",
+            "WKCameraNavigation_JumpToHub"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKCameraNavigation_MapMarkers.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKCameraNavigation_MapMarkersImage"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKCameraNavigation_MapMarkers.text-custom-shapes"
+            }
+        ]
+    },
+    {
+        "Id": "WKCameraNavigation_Movement",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKCameraNavigation_Zoom",
+            "WKCameraNavigation_Rotation",
+            "WKPlacement_Placement"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKCameraNavigation_Movement.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKCameraNavigation_Rotation",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKCameraNavigation_CameraSnapping"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKCameraNavigation_Rotation.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialCameraRotationVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKCameraNavigation_SwitchingFloors",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKProcessing_Floors",
+            "WKIslands_Floors",
+            "WKBelts_Lifts",
+            "WKIslands_SpaceBeltLifts",
+            "WKTrains_Rails",
+            "WKIslands_SpaceMode"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKCameraNavigation_SwitchingFloors.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialSwitchLayersVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKCameraNavigation_Visualizations",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKProcessing_BuildingMode",
+            "WKIslands_SpaceMode"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKCameraNavigation_Visualizations.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKCameraNavigation_VisualizationsImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKCameraNavigation_Zoom",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKProcessing_BuildingMode",
+            "WKIslands_SpaceMode"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKCameraNavigation_Zoom.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialZoomVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKClassicHardWelcome",
+        "ShowInKnowledgePanel": false,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicHardWelcome.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicHardWelcome.text-intro-2"
+            }
+        ]
+    },
+    {
+        "Id": "WKClassicHexWelcome",
+        "ShowInKnowledgePanel": false,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicHexWelcome.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicHexWelcome.text-intro-2"
+            }
+        ]
+    },
+    {
+        "Id": "WKClassicInsaneWelcome",
+        "ShowInKnowledgePanel": false,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicInsaneWelcome.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicInsaneWelcome.text-intro-2"
+            }
+        ]
+    },
+    {
+        "Id": "WKClassicRegularWelcome",
+        "ShowInKnowledgePanel": false,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicRegularWelcome.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicRegularWelcome.text-intro-2"
+            }
+        ]
+    },
+    {
+        "Id": "WKClassicTradeStations_CMY",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTradeStations_Overview"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicTradeStations_CMY.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKClassicTradeStations_CMYImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKClassicTradeStations_RGB",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTradeStations_Overview"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicTradeStations_RGB.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKClassicTradeStations_RGBImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKClassicTradeStations_VGA",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTradeStations_Overview"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "Layout_Classic_Regular_Tier3_Vortex",
+                "Text": "wiki.WKClassicTradeStations_VGA.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKClassicTradeStations_VGAImage"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKClassicTradeStations_VGA.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKClassicTradeStations_WK",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTradeStations_Overview"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicTradeStations_WK.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKClassicTradeStations_WKImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKClassicVortex_ShapeRotation",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKClassicVortex_Vortex",
+            "WKProcessing_Rotator"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicVortex_ShapeRotation.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialVortexShapeRotationVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKClassicVortex_ShapeRotation.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKClassicVortex_Vortex",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_VortexDelivery",
+            "WKClassicVortex_ShapeRotation"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKClassicVortex_Vortex.text-intro-1"
+            },
+            {
+                "$type": "LinearUpgrade",
+                "LinearUpgradeId": "LRUHubInputSize"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKClassicVortex_Vortex.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKConverterWelcome",
+        "ShowInKnowledgePanel": false,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKConverterWelcome.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKConverterWelcome.text-intro-2"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_ColorBlindness",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKFluids_Intro"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKFluids_ColorBlindness.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKFluids_AllColors"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKFluids_ColorBlindness.text-intro-2"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKFluids_AllColorsColorblind"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_ColorMode",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKFluids_ColorBlindness",
+            "WKFluids_Mixing"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKFluids_ColorMode.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKFluids_ColorMixingRGB"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKFluids_ColorMode.text-intro-2"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKFluids_ColorMixingCMYK"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_CrystalGenerator",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Crystals",
+            "WKFluids_Painting",
+            "WKProcessing_Stacker",
+            "WKShapes_Pins"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "CrystalGeneratorDefaultVariant",
+                "Text": "wiki.WKFluids_CrystalGenerator.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKFluids_CrystalGenerator.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_FluidLaunchers",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKFluids_Pipes",
+            "WKFluids_SpacePipes"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "FluidPortSenderVariant",
+                "Text": "wiki.WKFluids_FluidLaunchers.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKFluids_FluidLaunchers.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_FluidMiners",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKFluids_Intro",
+            "WKIslands_ShapeMiners",
+            "WKFluids_Pump"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "Layout_FluidMiner",
+                "Text": "wiki.WKFluids_FluidMiners.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKFluids_FluidMinersImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_FluidTank",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKFluids_Intro",
+            "WKFluids_Pipes"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "FluidStorageDefaultVariant",
+                "Text": "wiki.WKFluids_FluidTank.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKFluids_FluidTank.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_Intro",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKFluids_Painting",
+            "WKShapes_Shapes"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKFluids_Intro.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKFluids_Intro.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_Mixing",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKFluids_Painting",
+            "WKFluids_Intro",
+            "WKFluids_ColorMode",
+            "WKFluids_ColorBlindness"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "MixerDefaultVariant",
+                "Text": "wiki.WKFluids_Mixing.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKFluids_ColorMixingRGB"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_Painting",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKFluids_Intro",
+            "WKShapes_Shapes",
+            "WKFluids_Mixing"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "PainterDefaultVariant",
+                "Text": "wiki.WKFluids_Painting.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_Pipes",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKFluids_Intro",
+            "WKFluids_FluidLaunchers"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "PipeDefaultVariant",
+                "Text": "wiki.WKFluids_Pipes.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_Pump",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKFluids_FluidMiners"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "PumpDefaultVariant",
+                "Text": "wiki.WKFluids_Pump.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKFluids_SpacePipes",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKIslands_SpaceBelts",
+            "WKFluids_Pipes",
+            "WKFluids_Intro"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "SpacePipe_Forward",
+                "Text": "wiki.WKFluids_SpacePipes.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKFluids_SpacePipes.text-intro-2"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "LoopSpacePipesVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKIslands_Floors",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKProcessing_Floors",
+            "WKCameraNavigation_SwitchingFloors",
+            "WKPlacement_FloorVisibility"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKIslands_Floors.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialSpaceFloorsVD"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKIslands_Floors.text-settings"
+            }
+        ]
+    },
+    {
+        "Id": "WKIslands_Foundations",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKResearch_Shop",
+            "WKProcessing_Intro",
+            "WKIslands_SpaceMode"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "Foundation_1x1",
+                "Text": "wiki.WKIslands_Foundations.text-intro-1"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBPlatformPack_Linear"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBPlatformPack_Irregular"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBPlatformPack_Blocky"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBPlatformPack_Large"
+            }
+        ]
+    },
+    {
+        "Id": "WKIslands_ModularBuilds",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBlueprints_Intro",
+            "WKIslands_Foundations"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKIslands_ModularBuilds.text-intro-1"
+            },
+            {
+                "$type": "Blueprint",
+                "ImageId": "WKIslands_PlatformModule",
+                "BlueprintCode": "SHAPEZ2-4-H4sIAFp+pGkA/6yYa2vbMBSG/8thH/0h8iW+fAxdIZCyLA2hY5QhaqUTeFJQ5K0l5L/PxvZw3NqNzhmBQC6PpHN79eIT7CBjLAg9WKwhO8En+3oQkMHyWHCVgwfLJ63qH2645ZB9B1l9ztYFt3ttfh3BU2VRNG9w/MkPItuUzQsezx58VtZIcazAE2wgCzzYVovf6lLl3EqtfrAXVm2y6G+9KGWRS/X8Xzd/gCzx4FsV7NzrnWQhCnsj9rws7K02f7jJl8oKo3ix40ZyZeHs9eGIAocUOB7Ca23sRjwJ+VuYETSlRJxSIk4pEaf4iNtkzfroRltutfmixNeSj+0ZY8EIC4ZYsE1PQMmtT4HZCLwSeztdl4b0G/L+UEhb/Ztttb8acHfSGG1EPijPBT+983CF5uypy6EbJCGkKiawlKmlDC1lZnE9GXelubarhrVN+rW9E+ZZGH+r2eqqlvDfk5l7ofKPRCagyLnvPkNxn/Qdt51T4GgavqJC0TvKMTX/A5Fk1J0TfHPNuwUQPZ2gmiNxV9aY0IsUQ0TxQxQ7hJu9kCo00dsFxuXm8sTuMlN3Pd6+dXREokMSjXFwtSEiRD0jRT0jRT0jRM2wbrBWZSSJdqAMbXq7HAWkDPskmuHnvysTu/4G6+rDXES9PWqKv/baFRJKpmIKTJpf0viSphfZmL7rzTLoqItKf3yltIfF3ykBSdd9wgT5/5Zw2zpAcuEYN1WU0NGuvokywgx96GpVB8lJUOa+rQgSZpPw9ZIaUxqS5JBIBonkj5BDGKG1JnSxryOFctGcRw8WUnHzuhPmKOtHufWj5vPo938FEGAApqtQ044WAAA=$"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKIslands_ModularBuilds.text-intro-2"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKIslands_ModularBuilds.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKIslands_PlatformLimit",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKResearchClassic_SideTasks",
+            "WKMisc_Difficulty",
+            "WKResearch_OperatorLevel",
+            "WKResearch_Shop"
+        ],
+        "Contents": [
+            {
+                "$type": "ModeSpecific",
+                "Fallback": {
+                    "$type": "Text",
+                    "Text": "wiki.WKIslands_PlatformLimit.text-classic"
+                },
+                "Overrides": [
+                    {
+                        "Modes": [
+                            "ConverterGameMode"
+                        ],
+                        "Content": {
+                            "$type": "Text",
+                            "Text": "wiki.WKIslands_PlatformLimit.text-converter"
+                        }
+                    }
+                ]
+            },
+            {
+                "$type": "LinearUpgrade",
+                "LinearUpgradeId": "LRUChunkLimitAdd"
+            }
+        ]
+    },
+    {
+        "Id": "WKIslands_ShapeMiners",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Shapes",
+            "WKProcessing_Extractor",
+            "WKIslands_SpaceBelts"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "Layout_ShapeMiner",
+                "Text": "wiki.WKIslands_ShapeMiners.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialMinerExtensionsVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKIslands_SpaceBeltLifts",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBelts_Lifts",
+            "WKIslands_SpaceBelts"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKIslands_SpaceBeltLifts.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialSpaceBeltsVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKIslands_SpaceBelts",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBelts_Intro",
+            "WKIslands_SpacePlatforms",
+            "WKIslands_SpaceBeltLifts"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "SpaceBelt_Forward",
+                "Text": "wiki.WKIslands_SpaceBelts.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialSpaceBeltsVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKIslands_SpaceBelts.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKIslands_SpaceMode",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKCameraNavigation_Zoom",
+            "WKProcessing_BuildingMode",
+            "WKIslands_SpacePlatforms"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKIslands_SpaceMode.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialZoomVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKIslands_SpacePlatforms",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKIslands_SpaceMode",
+            "WKIslands_PlatformLimit",
+            "WKIslands_Foundations"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKIslands_SpacePlatforms.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKIslands_SpacePlatformsImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKMisc_Challenges",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKMisc_GameModes",
+            "WKMisc_Difficulty"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKMisc_Challenges.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKMisc_Challenges.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKMisc_ConsoleCommands",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKMisc_ConsoleCommands.text-intro-1"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKMisc_ConsoleCommands.header-no-cheats"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKMisc_ConsoleCommands.text-no-cheats"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKMisc_ConsoleCommands.header-cheats"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKMisc_ConsoleCommands.text-cheats"
+            }
+        ]
+    },
+    {
+        "Id": "WKMisc_Difficulty",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKMisc_GameModes",
+            "WKMisc_Challenges",
+            "WKIslands_PlatformLimit",
+            "WKBlueprints_Cost"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKMisc_Difficulty.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKMisc_Feedback",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "TextWithLinks",
+                "Text": "wiki.WKMisc_Feedback.text-intro-1",
+                "Links": [
+                    {
+                        "LinkId": "discord",
+                        "LinkUrl": "https://discord.gg/bvq5uGxW8G"
+                    },
+                    {
+                        "LinkId": "steamforums",
+                        "LinkUrl": "https://steamcommunity.com/app/2162800/discussions/"
+                    },
+                    {
+                        "LinkId": "suggestionsportal",
+                        "LinkUrl": "https://shapez-2.nolt.io/"
+                    },
+                    {
+                        "LinkId": "youtube",
+                        "LinkUrl": "https://www.youtube.com/c/tobsprGames?sub_confirmation=1"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "WKMisc_GameModes",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKMisc_Difficulty",
+            "WKMisc_Challenges"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKMisc_GameModes.text-intro-1"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKMisc_GameModes.header-certification"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKMisc_GameModes.text-certification"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKMisc_GameModes.header-classic"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKMisc_GameModes.text-classic"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKMisc_GameModes.header-manufacture"
+            },
+            {
+                "$type": "ModeSpecific",
+                "Fallback": {
+                    "$type": "Text",
+                    "Text": "wiki.WKMisc_GameModes.text-manufacture-classic"
+                },
+                "Overrides": [
+                    {
+                        "Modes": [
+                            "ConverterGameMode"
+                        ],
+                        "Content": {
+                            "$type": "Text",
+                            "Text": "wiki.WKMisc_GameModes.text-manufacture-converter"
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "WKMisc_MapGeneration",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKMisc_Difficulty",
+            "WKIslands_ShapeMiners",
+            "WKFluids_FluidMiners"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKMisc_MapGeneration.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_AreaDeletion",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_Deletion",
+            "WKPlacement_AreaSelection",
+            "WKPlacement_UndoRedo"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_AreaDeletion.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialAreaDeleteVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_AreaSelection",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_FilterSelection",
+            "WKIslands_SpaceMode",
+            "WKPlacement_AreaDeletion"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_AreaSelection.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialAreaSelectVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_ClearContents",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_AreaSelection",
+            "WKProcessing_Intro",
+            "WKIslands_SpacePlatforms"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_ClearContents.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialClearContentsVD"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_ClearContents.text-intro-2"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_Deletion",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_AreaDeletion",
+            "WKPlacement_UndoRedo"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_Deletion.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialDragDeleteVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKPlacement_Deletion.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_FilterSelection",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_AreaSelection"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_FilterSelection.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialFilterSelectionVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_FloorVisibility",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKProcessing_Floors",
+            "WKIslands_Floors"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_FloorVisibility.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialLayerVisibilityVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_Mirroring",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKBlueprints_Flipping",
+            "WKProcessing_BuildingMode",
+            "WKIslands_SpaceMode",
+            "WKBlueprints_Intro"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_Mirroring.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialFlippingVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKPlacement_Mirroring.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_Pipette",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_Toolbar"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_Pipette.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialPipetteVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKPlacement_Pipette.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_Placement",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_UndoRedo",
+            "WKPlacement_Mirroring",
+            "WKPlacement_SwitchingVariants",
+            "WKPlacement_Pipette"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_Placement.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_Rotation",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKProcessing_Intro",
+            "WKIslands_SpacePlatforms",
+            "WKBlueprints_Intro"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_Rotation.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_SelectConnected",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_AreaSelection"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_SelectConnected.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialSelectConnectedVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKPlacement_SelectConnected.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_SwitchingVariants",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_Toolbar",
+            "WKProcessing_Intro"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_SwitchingVariants.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialSwitchVariantsVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_Toolbar",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_SwitchingVariants",
+            "WKProcessing_BuildingMode",
+            "WKIslands_SpaceMode"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_Toolbar.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialToolbarSlotsVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKPlacement_UndoRedo",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKPlacement_Deletion",
+            "WKPlacement_AreaDeletion"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKPlacement_UndoRedo.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKProcessing_BuildingMode",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKIslands_SpaceMode",
+            "WKCameraNavigation_Zoom"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKProcessing_BuildingMode.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKProcessing_Cutter",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Shapes",
+            "WKShapes_CreatingQuarters",
+            "WKBelts_IdealRatios"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "CutterDefaultVariant",
+                "Text": "wiki.WKProcessing_Cutter.text-intro-1"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBCutting_FullCutter"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKProcessing_Cutter.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKProcessing_Extractor",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Shapes",
+            "WKIslands_ShapeMiners"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "ExtractorDefaultVariant",
+                "Text": "wiki.WKProcessing_Extractor.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKProcessing_Floors",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKCameraNavigation_SwitchingFloors",
+            "WKBelts_Lifts",
+            "WKProcessing_Intro",
+            "WKPlacement_FloorVisibility"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKProcessing_Floors.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialSwitchLayersVD"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKProcessing_Floors.text-intro-2"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBSpecial_FactoryFloor3"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKProcessing_Floors.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKProcessing_HalfDestroyer",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKProcessing_Cutter",
+            "WKProcessing_Rotator",
+            "WKShapes_CreatingQuarters",
+            "WKShapes_Shapes",
+            "WKBelts_IdealRatios"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "CutterHalfVariant",
+                "Text": "wiki.WKProcessing_HalfDestroyer.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKProcessing_HalfDestroyer.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKProcessing_Intro",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKProcessing_BuildingMode",
+            "WKProcessing_Floors"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKProcessing_Intro.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKProcessing_PinPusher",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Pins",
+            "WKShapes_Shapes"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "PinPusherDefaultVariant",
+                "Text": "wiki.WKProcessing_PinPusher.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKProcessing_PinPusher.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKProcessing_Rotator",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_CreatingQuarters",
+            "WKProcessing_HalfDestroyer",
+            "WKBelts_IdealRatios"
+        ],
+        "Contents": [
+            {
+                "$type": "PartCountSpecific",
+                "Fallback": {
+                    "$type": "Building",
+                    "BuildingId": "RotatorOneQuadVariant",
+                    "Text": "wiki.WKProcessing_Rotator.text-intro-1"
+                },
+                "Overrides": [
+                    {
+                        "PartCount": 6,
+                        "Content": {
+                            "$type": "Building",
+                            "BuildingId": "RotatorOneQuadVariant",
+                            "Text": "wiki.WKProcessing_Rotator.text-intro-1-hex"
+                        }
+                    }
+                ]
+            },
+            {
+                "$type": "PartCountSpecific",
+                "Fallback": {
+                    "$type": "NarrativeText",
+                    "Text": "wiki.WKProcessing_Rotator.text-full-rotate"
+                },
+                "Overrides": [
+                    {
+                        "PartCount": 6,
+                        "Content": {
+                            "$type": "NarrativeText",
+                            "Text": "wiki.WKProcessing_Rotator.text-full-rotate-hex"
+                        }
+                    }
+                ]
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKProcessing_Rotator.text-more-variants"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBRotating_ReverseRotator"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBRotating_Rotator180"
+            }
+        ]
+    },
+    {
+        "Id": "WKProcessing_Stacker",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Shapes",
+            "WKShapes_ShapeLayerLimit"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "StackerStraightVariant",
+                "Text": "wiki.WKProcessing_Stacker.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKProcessing_Stacker.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKProcessing_Swapper",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKProcessing_Cutter"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "HalvesSwapperDefaultVariant",
+                "Text": "wiki.WKProcessing_Swapper.text-intro-1"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBCutting_Swapper"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKProcessing_Swapper.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKResearchClassic_PinTasks",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKResearchClassic_SideTasks"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKResearchClassic_PinTasks.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKResearchClassic_SideTasks",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKResearch_Shop",
+            "WKResearch_ResearchPoints",
+            "WKIslands_PlatformLimit"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKResearchClassic_SideTasks.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKResearchClassic_SideTasks.text-robot"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKResearchClassic_SideTasksImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKResearch_Milestones",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKClassicVortex_Vortex",
+            "WKTradeStations_Overview"
+        ],
+        "Contents": [
+            {
+                "$type": "ModeSpecific",
+                "Fallback": {
+                    "$type": "Text",
+                    "Text": "wiki.WKResearch_Milestones.text-classic"
+                },
+                "Overrides": [
+                    {
+                        "Modes": [
+                            "ConverterGameMode"
+                        ],
+                        "Content": {
+                            "$type": "Text",
+                            "Text": "wiki.WKResearch_Milestones.text-converter"
+                        }
+                    }
+                ]
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKResearch_MilestonesImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKResearch_OperatorLevel",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKResearch_ResearchPoints",
+            "WKIslands_PlatformLimit",
+            "WKWires_MaM",
+            "WKTradeStations_ResearchStation"
+        ],
+        "Contents": [
+            {
+                "$type": "ModeSpecific",
+                "Fallback": {
+                    "$type": "Text",
+                    "Text": "wiki.WKResearch_OperatorLevel.text-classic"
+                },
+                "Overrides": [
+                    {
+                        "Modes": [
+                            "ConverterGameMode"
+                        ],
+                        "Content": {
+                            "$type": "Text",
+                            "Text": "wiki.WKResearch_OperatorLevel.text-converter"
+                        }
+                    }
+                ]
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKResearch_OperatorLevelImage"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKResearch_OperatorLevel.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKResearch_ResearchPoints",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKResearchClassic_SideTasks",
+            "WKResearch_OperatorLevel",
+            "WKResearch_Shop"
+        ],
+        "Contents": [
+            {
+                "$type": "ModeSpecific",
+                "Fallback": {
+                    "$type": "Text",
+                    "Text": "wiki.WKResearch_ResearchPoints.text-classic"
+                },
+                "Overrides": [
+                    {
+                        "Modes": [
+                            "ConverterGameMode"
+                        ],
+                        "Content": {
+                            "$type": "Text",
+                            "Text": "wiki.WKResearch_ResearchPoints.text-converter"
+                        }
+                    }
+                ]
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKResearch_ResearchPointsImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKResearch_Shop",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKResearch_ResearchPoints"
+        ],
+        "Contents": [
+            {
+                "$type": "ModeSpecific",
+                "Fallback": {
+                    "$type": "Text",
+                    "Text": "wiki.WKResearch_Shop.text-classic"
+                },
+                "Overrides": [
+                    {
+                        "Modes": [
+                            "ConverterGameMode"
+                        ],
+                        "Content": {
+                            "$type": "Text",
+                            "Text": "wiki.WKResearch_Shop.text-converter"
+                        }
+                    }
+                ]
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKResearch_ShopImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKShapes_Code",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_ShapeViewer"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_Code.text-intro-1"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKShapes_Code.heading-examples"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_Code.text-examples"
+            },
+            {
+                "$type": "ShapeCodes"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKShapes_Code.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKShapes_CreatingDiagonals",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Shapes",
+            "WKProcessing_Stacker",
+            "WKProcessing_Cutter",
+            "WKProcessing_Swapper",
+            "WKShapes_CreatingQuarters"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_CreatingDiagonals.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_CreatingDiagonals.text-simple"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKShapes_CreatingDiagonals.heading-cutter"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_CreatingDiagonals.text-cutter"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBCutting_FullCutter"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKShapes_CreatingDiagonals.heading-swapper"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_CreatingDiagonals.text-swapper"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBCutting_Swapper"
+            }
+        ]
+    },
+    {
+        "Id": "WKShapes_CreatingQuarters",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKProcessing_Cutter",
+            "WKProcessing_Rotator",
+            "WKProcessing_HalfDestroyer"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_CreatingQuarters.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "LoopCutRotateCutVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKShapes_Crystals",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKFluids_CrystalGenerator",
+            "WKProcessing_Swapper",
+            "WKProcessing_Stacker"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_Crystals.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "LoopCrystalsBreakVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKShapes_Crystals.text-robot"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_Crystals.text-intro-2"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBCutting_Swapper"
+            }
+        ]
+    },
+    {
+        "Id": "WKShapes_Overhangs",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Shapes",
+            "WKProcessing_Stacker",
+            "WKShapes_Pins"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_Overhangs.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "LoopOverhangsVD"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_Overhangs.text-connection-rules"
+            }
+        ]
+    },
+    {
+        "Id": "WKShapes_Pins",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKProcessing_PinPusher",
+            "WKProcessing_Stacker"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_Pins.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "LoopPinsAndStackingVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKShapes_Pins.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKShapes_Predictions",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Shapes",
+            "WKProcessing_Intro"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_Predictions.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialShapePreviewsVD"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKShapes_Predictions.heading-indicators"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_Predictions.text-intro-2"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKClassicVortex_DeliveryIndicatorsImage"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKShapes_Predictions.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKShapes_ShapeLayerLimit",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Shapes",
+            "WKProcessing_Stacker",
+            "WKProcessing_PinPusher",
+            "WKMisc_Difficulty"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_ShapeLayerLimit.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKShapes_ShapeLayerLimit.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKShapes_ShapeViewer",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Code"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_ShapeViewer.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialShapeViewerVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKShapes_Shapes",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Code",
+            "WKShapes_ShapeLayerLimit"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKShapes_Shapes.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKShapes_LayeredShapes"
+            },
+            {
+                "$type": "ShapeCodes"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKShapes_Shapes.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKTradeStations_ConverterHub",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTradeStations_Overview",
+            "WKTradeStations_ManufactureMode"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "Layout_ConverterHub",
+                "Text": "wiki.WKTradeStations_ConverterHub.text-island-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTradeStations_ConverterHub.text-details-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKTradeStations_ConverterHub.text-robot"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKTradeStations_ConverterHubImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKTradeStations_DonationStation",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTradeStations_ResearchStation",
+            "WKTradeStations_Overview"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "Layout_DonationStation",
+                "Text": "wiki.WKTradeStations_DonationStation.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKTradeStations_DonationStationImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKTradeStations_ManufactureMode",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTradeStations_Overview",
+            "WKTradeStations_VortexGrandAssembler"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTradeStations_ManufactureMode.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTradeStations_ManufactureMode.text-intro-2"
+            }
+        ]
+    },
+    {
+        "Id": "WKTradeStations_Overview",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTradeStations_ManufactureMode",
+            "WKTradeStations_DonationStation",
+            "WKTradeStations_ResearchStation",
+            "WKClassicTradeStations_RGB",
+            "WKClassicTradeStations_CMY",
+            "WKClassicTradeStations_WK",
+            "WKClassicTradeStations_VGA"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTradeStations_Overview.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTradeStations_Overview.text-intro-2"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKTradeStations_Overview.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKTradeStations_ResearchStation",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTradeStations_DonationStation",
+            "WKTradeStations_Overview"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "Layout_ResearchStation",
+                "Text": "wiki.WKTradeStations_ResearchStation.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKTradeStations_ResearchStationImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKTradeStations_VortexGrandAssembler",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTradeStations_ManufactureMode",
+            "WKTradeStations_Overview"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTradeStations_VortexGrandAssembler.text-intro-1"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKTradeStations_VortexGrandAssembler.text-robot"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKTradeStations_VortexGrandAssemblerImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_FluidTransport",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_Wagons",
+            "WKTrains_TrainStations"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_FluidTransport.text-intro-1"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBTrains_FluidTransport"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "island-layout.Layout_TrainFluidWagonExtension.title"
+            },
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainFluidWagonExtension",
+                "Text": "wiki.WKTrains_FluidTransport.text-wagons"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKTrains_FluidTransport.heading-loaders"
+            },
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainLoader_Fluids",
+                "Text": "wiki.WKTrains_FluidTransport.text-loaders"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKTrains_FluidTransport.heading-unloaders"
+            },
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainUnloader_Fluids",
+                "Text": "wiki.WKTrains_FluidTransport.text-unloaders"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKTrains_FluidTransport.heading-transfer"
+            },
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainTransfer_Fluid",
+                "Text": "wiki.WKTrains_FluidTransport.text-transfer"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBTrains_TransferStations"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_Intro",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_Locomotives",
+            "WKTrains_ShapeTransport",
+            "WKTrains_Rails"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_Intro.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_Intro.text-intro-2"
+            },
+            {
+                "$type": "Blueprint",
+                "ImageId": "WKTrains_IntroImage",
+                "BlueprintCode": "SHAPEZ2-4-H4sIAHyJpGkA/5yUb2vCMBDGv8uxlxnY6v4F9kKZguALbZ1zDClHzbawLClpyibS7760TpnT4nYttLTJ7+5JnrusYQY8CNodBr0x8DWcuVUmgMMwV6iXwGCYGl0N3KFD4E8g/TcfK3TPxr7nwHSh1OYB+StmgkfF5oZFyaCvnZUi9+Aa5sDPQwaP/hW0GETA2wymPleEUiUDYz/QVhlj/6s76VbXLZRsD7z5yY1wZQqXTC1KPSlk+hY7dNLL/QVdN0H3WhlcCpvElfI8GSiZZWKnYSPhQMMVUfslkbsgch0i1yZyIZEL/uvp8dmjo1bu5wpoEokrI24k0TdimRCrktgEjf07tmZZpN6/6NC0VhNUe/2AL0b3P53Q+bZOvpu+mh5nmIqeUG6nr5oQ1Z42j8/rUjkZZr6tqFPBwr8FC08EW/hTWmq0q5mw9WLro7ssvwQQYAAXhmKfxgUAAA==$"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_Intro.text-intro-3"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKTrains_Intro.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_Locomotives",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_ShapeTransport",
+            "WKTrains_TrainRoutes"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainProducer_Red",
+                "Text": "wiki.WKTrains_Locomotives.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKTrains_LocomotivesImage"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_Locomotives.text-intro-2"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBTrains_LinePackSecondary"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBTrains_LinePackPrimary"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKTrains_Locomotives.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_Rails",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_Locomotives",
+            "WKTrains_TrainStops"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "Layout_RailNode",
+                "Text": "wiki.WKTrains_Rails.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialTrainRoutingVD"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_Rails.text-intro-2"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKTrains_Rails.heading-speed"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_Rails.text-speed"
+            },
+            {
+                "$type": "LinearUpgrade",
+                "LinearUpgradeId": "LRUTrainSpeed"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_ShapeTransport",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_Wagons",
+            "WKTrains_TrainStations"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_ShapeTransport.text-intro-1"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "island-layout.Layout_TrainShapeWagonExtension.title"
+            },
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainShapeWagonExtension",
+                "Text": "wiki.WKTrains_ShapeTransport.text-wagons"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKTrains_ShapeTransport.heading-loaders"
+            },
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainLoader_Shapes",
+                "Text": "wiki.WKTrains_ShapeTransport.text-loaders"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKTrains_ShapeTransport.heading-unloaders"
+            },
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainUnloader_Shapes",
+                "Text": "wiki.WKTrains_ShapeTransport.text-unloaders"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKTrains_ShapeTransport.heading-transfer"
+            },
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainTransfer_Shape",
+                "Text": "wiki.WKTrains_ShapeTransport.text-transfer"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBTrains_TransferStations"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_SpacerWagons",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_ShapeTransport"
+        ],
+        "Contents": [
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainFillerWagonExtension",
+                "Text": "wiki.WKTrains_SpacerWagons.text-intro-1"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBTrains_EmptyTransport"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_SpacerWagons.text-example"
+            },
+            {
+                "$type": "Blueprint",
+                "ImageId": "WKTrains_SpacerWagonImage",
+                "BlueprintCode": "SHAPEZ2-4-H4sIAArJpWkA/5yVUWuDMBSF/8tlj+4h2rpO2EPLKhQ6aFW6jVEkaGrDsigxoSvF/75omWs7LKYRFM357jlyQ3KAFXgIOQMLJgvwDnAn9wUBD2YlwzwFC2ZJzuuJZywxeB9A9bu3YFhucvFVgsUVY8cblFtcEC9QxwvWlQVTLgUlpQYP8Abe/ciCd/1wLIi0yRzvcyXjSGDKwxp+xVnOp9+S8JJq28o6o2wz6qHTy6eMEXEdMzRzb/oxt9PrasRhp9lC5KlKiIgnTJFLvX1FH5C0lTtn5QNMWRzQbCsjJbheEaH+OF6O6/F0ydgnzJxspL9LX4jIiPjlsnE7Wtb+z/q52GGRdrkhI8KsODJNYxzfMQUGnf2b5zjV3WvWWBn7jBbFXyM1FjRuNRUWOCETwmTrdVYcGWjtXtrhbaGHBsWRgbZfaPe20K5BcWSg7Re6e8daKpp8hhLLk91jZLr6HvsDa32MUI7FfkVEs2M1Z0tV/QggwACUD0JFZwYAAA==$"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_SupporterEdition",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_Rails"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_SupporterEdition.text-intro-1"
+            },
+            {
+                "$type": "TextWithLinks",
+                "Text": "wiki.WKTrains_SupporterEdition.text-store-link",
+                "Links": [
+                    {
+                        "LinkId": "steam",
+                        "LinkUrl": "https://store.steampowered.com/app/3075620/shapez_2_Supporter_Edition_Upgrade/"
+                    }
+                ]
+            },
+            {
+                "$type": "Heading",
+                "Heading": "island-layout.Layout_TrainRollerCoasterLoop.title"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_SupporterEdition.text-loop"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "LoopRailLoopsVD"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "island-layout.Layout_TrainTwister.title"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_SupporterEdition.text-twister"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "LoopRailTwistersVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKTrains_SupporterEdition.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_TrainRoutes",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_Locomotives",
+            "WKTrains_Rails"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_TrainRoutes.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_TrainRoutes.text-intro-2"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialTrainRoutingPlacementVD"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_TrainRoutes.text-intro-3"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKTrains_TrainRoutes.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_TrainStations",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_TrainStops",
+            "WKTrains_Rails",
+            "WKTrains_Locomotives"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_TrainStations.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKTrains_TrainStationsImage"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "research.CBTrains_StationSpacer.title"
+            },
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainSpacerStraightFluid",
+                "Text": "wiki.WKTrains_TrainStations.text-station-spacer"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBTrains_StationSpacer"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_TrainStops",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_Locomotives",
+            "WKTrains_Rails"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_TrainStops.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKTrains_TrainStopsImage"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_TrainStops.text-intro-2"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "research.CBTrains_TrainStopQuick.title"
+            },
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainQuickStation",
+                "Text": "wiki.WKTrains_TrainStops.text-quick-stop"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "research.CBTrains_TrainStopHalting.title"
+            },
+            {
+                "$type": "Island",
+                "IslandId": "Layout_TrainWaitStation",
+                "Text": "wiki.WKTrains_TrainStops.text-wait-stop"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBTrains_TrainStopHalting"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_VortexDelivery",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKClassicVortex_Vortex",
+            "WKResearch_Milestones"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_VortexDelivery.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "MilestoneClassicVortexDeliveryVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKTrains_VortexDelivery.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKTrains_Wagons",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKTrains_Locomotives",
+            "WKTrains_ShapeTransport",
+            "WKTrains_FluidTransport",
+            "WKTrains_SpacerWagons"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_Wagons.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WkTrains_WagonsImage"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "research.LRUTrainCapacity.title"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTrains_Wagons.text-capacity"
+            },
+            {
+                "$type": "LinearUpgrade",
+                "LinearUpgradeId": "LRUTrainCapacity"
+            }
+        ]
+    },
+    {
+        "Id": "WKTutorialWelcome",
+        "ShowInKnowledgePanel": false,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTutorialWelcome.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKTutorialWelcome.text-intro-2"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_Anomaly221",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_Anomaly221.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_Anomaly221.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_BoardMinutes",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_BoardMinutes.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_BoardMinutes.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_CompletionNotice",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_CompletionNotice.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_CompletionNotice.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_CrystalBrief",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_CrystalBrief.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_CrystalBrief.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_Handbook",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_Handbook.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_Handbook.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_NinthColor",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_NinthColor.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_NinthColor.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_Pigment",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_Pigment.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_Pigment.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_RailIncident",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_RailIncident.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_RailIncident.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_Singularity",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_Singularity.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_Singularity.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_Stilts",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_Stilts.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_Stilts.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_VasquezLog",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_VasquezLog.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_VasquezLog.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKVortexLTD_VerticalClearance",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKVortexLTD_VerticalClearance.text-body"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKVortexLTD_VerticalClearance.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_BeltFilter",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_WiresSignals",
+            "WKWires_Button",
+            "WKWires_ConstantSignal"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "BeltFilterDefaultVariant",
+                "Text": "wiki.WKWires_BeltFilter.text-intro-1"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKWires_BeltFilter.heading-gate"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_BeltFilter.text-gate"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialBeltFilterGateVD"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKWires_BeltFilter.heading-filter"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_BeltFilter.text-filter"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialBeltFilterSushiVD"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKWires_BeltFilter.text-robot"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKWires_BeltFilter.heading-mam"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_BeltFilter.text-mam"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_BeltReader",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_WiresSignals",
+            "WKWires_BeltFilter"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "BeltReaderDefaultVariant",
+                "Text": "wiki.WKWires_BeltReader.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_Button",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_BeltFilter",
+            "WKWires_WiresSignals",
+            "WKWires_PipeGate"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "ButtonDefaultVariant",
+                "Text": "wiki.WKWires_Button.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_ConstantSignal",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_WiresSignals"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "ConstantSignalDefaultVariant",
+                "Text": "wiki.WKWires_ConstantSignal.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKWires_WiresSignalsImage"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_ConstantSignal.text-intro-2"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_Display",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_WiresSignals",
+            "WKShapes_Shapes",
+            "WKFluids_Intro"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "DisplayDefaultVariant",
+                "Text": "wiki.WKWires_Display.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_GlobalTransmission",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_WireTransmission",
+            "WKWires_WiresSignals"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_GlobalTransmission.text-intro-1"
+            },
+            {
+                "$type": "Blueprint",
+                "ImageId": "WKWires_GlobalTransmissionImage",
+                "BlueprintCode": "SHAPEZ2-4-H4sIAMbepWkA/8STUU/CMBRG/8uNjzWxA4M24WEDSXhDJKgxxtywgo2lJW2nIuG/27lhijIjw8Qt6bJ257u73dkKxsAobTQJJANgKzhyywUHBn0rUaVAoD/RKl/ookNgdyD8PRtIdFNt5haIyqQsBrCPuOBsmBUn3K8JXChnBLceXMENsGNKYOTTezpTKTqh1QN9pb5KEtZOMiFToWZ/XZ1GBG795YTAEFijeJWO9g9pKXl6JWYK5cigsnPhHDd95Qc/NUYjUDlYk4+Ys8+UkrfOrxZ0l08xk+4rSaDjH43fnnpxHLc3QedbQdfC8BLvafOCJq2onwO1uLL9Ztj+3nTjIDo6iD4N6SRzTqufN/yy7Tf73uslFJrlmBsrcp9y4deb7P80shUKSXcLOeQTLp6/21i2mB+z9g6nfGJU36w6NN1BH/B7tMKPXm5OV9iFxGVFzjYYheCvu2iFmteEm3vCVYZWzb8LIMAAefEmArYFAAA=$"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.ControlledSignalTransmitterVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "ControlledSignalTransmitterVariant",
+                "Text": "wiki.WKWires_GlobalTransmission.text-transmitter"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKWires_GlobalTransmission.text-robot"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.ControlledSignalReceiverVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "ControlledSignalReceiverVariant",
+                "Text": "wiki.WKWires_GlobalTransmission.text-receiver"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_LogicGates",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_WiresSignals",
+            "WKWires_Truthiness"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_LogicGates.text-intro-1"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.LogicGateAndVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "LogicGateAndVariant",
+                "Text": "wiki.WKWires_LogicGates.text-and"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.LogicGateOrVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "LogicGateOrVariant",
+                "Text": "wiki.WKWires_LogicGates.text-or"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.LogicGateNotVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "LogicGateNotVariant",
+                "Text": "wiki.WKWires_LogicGates.text-not"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.LogicGateXOrVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "LogicGateXOrVariant",
+                "Text": "wiki.WKWires_LogicGates.text-xor"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.LogicGateCompareVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "LogicGateCompareVariant",
+                "Text": "wiki.WKWires_LogicGates.text-comparison"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.LogicGateIfVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "LogicGateIfVariant",
+                "Text": "wiki.WKWires_LogicGates.text-if"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKWires_LogicGates.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_MaM",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_WiresSignals",
+            "WKWires_GlobalTransmission",
+            "WKWires_BeltFilter",
+            "WKWires_PipeGate",
+            "WKWires_LogicGates"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_MaM.text-intro-1"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKWires_MaM.heading-tip-receive"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_MaM.text-tip-receive"
+            },
+            {
+                "$type": "SideUpgrade",
+                "SideUpgradeId": "CBWires_GoalReceiver"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKWires_MaM.heading-tip-analyze"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_MaM.text-tip-analyze"
+            },
+            {
+                "$type": "Blueprint",
+                "ImageId": "WKWires_MaMShapeAnalyzerUsage",
+                "BlueprintCode": "SHAPEZ2-4-H4sIALLKiWkA/6SWXW+CMBSG/8vJLkuyIn6kiRd+bIvLLhZjmGbxotPqmnTFlLKFEf67Rdycygy2kBCgPOd96SmHk0EIBOPGLYL+M5AMbnS6YUCgn3Cx5HINCEaLSBZDQ6opkFfg5pr8jMeAZCJEeYD4nW4YGSTlDvMcwZ3UirPYgBlMgXg+ghmQNoIxEHM+MVohVzqhoiepSL+ZGrIVTYQeSc2UuRVSxanUkKPsjHzhiu0fv4/UF1XLKqqQxcgBLj13djAu4SGPN4KmF7wWYONctR5YKgZ2s3QI0LS1HNhaxq6WfVvL2Nay57t69rCt6WPteiT+d22MI011pGrx2Iq3Bg/CldNdS9mSnO48O/FVaa5dPnxbaubGNhzYpgPbsmJdCnRFtfzDPiZyoXkkLwoH1wvbUb9222fUE1tdXoDY5Q2xg1evc5rTBxG9UTFRVMYfXBt0zBaMfzJ1GgfBwCC9Ylt3uydhWw7LzAtcYLuPY1+0m1eUa/8IqZ+0qn9THXpuOjkuqUpDpmJedG5Fe5fnWwEGALr19XjqCQAA$"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKWires_MaM.heading-tip-selectshape"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_MaM.text-tip-selectshape"
+            },
+            {
+                "$type": "Blueprint",
+                "ImageId": "WKWires_MaMFilters",
+                "BlueprintCode": "SHAPEZ2-4-H4sIADXMiWkA/6yXb2vCMBDGv8uxlxksae2LvHRu4FAYw7mN4Yug0QVCWtKUIdLvvnbVOf/WXERQpP3dc9xdniMrGAOnNLoj0H0GvoIbt8wkcOgWSs+UWQCB/jQ19aOecAL4J6jqP988z4GYQuvmC/IvkUl+XzQfmJQEHoyzSuYVuIJ34LcRgY/mZ1TLSO16ci4K7R5T+y3srG+ctEbosbBKGAclaTiG5DBCfgA9yOxR6erVNb2HDZW1qZWz/ziGW9cxIfACfJ3zm7LyopwZGsZrbuqEpFtSpq/ZQM5dC90hMKjm/TcGRWYQXSEGC4wRnADdxNijnwozdSo1LT1sxCNkF+Iw8dhf3Ns5vByA/g3XtiM9lWdaLI+f5T0wOdHKlnpgnTTGc5iy7MyKL8yw8JYaSruQlo1SOjjvhsgUW2UOHL9pHHIDYhZghSU4tQS3DAN24a6oF92kTMPt8QoWH4eEaMrQCTHZ85uunWdBHs1QFu012pjhjHEnKEYdBXqCOlP7I333lIsDWBbAhph8dKlbT6pLijLCLsfS5qq+lNQ3l7L8EUCAAQCWVebgxQwAAA==$"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKWires_MaM.heading-tip-paint"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_MaM.text-tip-paint"
+            },
+            {
+                "$type": "Blueprint",
+                "ImageId": "WKWires_MaMPipeGates",
+                "BlueprintCode": "SHAPEZ2-4-H4sIAOzPiWkA/6RWUW+CMBD+L5c9lmQt+MLb1G1xcYkxG5tZfGi0bk1IIaVkYYb/PhBRQMQWYqIx3Hff1/u4u+7BAxdj+x7BeAHuHu5UEjJwYRxzf8vFNyCYbQKRP5pSRcH9Ap79d8vnESAR+37xBdEPDZk7iYsPrFMEj0JJzqIMuIdPcB0EK3Ct7GeZESN4y7mYr6ZsR2NfPQXyl8rtTCgmBfU9KjkVClJUBdtDwKQXmLTI/uCSaYHtk+wcNuVR6NPkiOzmsy+YXmKxUTwQ3bjaIT0uVUz9hyw6+WOynfiVSxlIti0T4ZZEmjLOOGJYKKvGeonG7+Gc7a7VzBoVgAUP2Q0eRztydFBETDIbxRf5HcP82vEnOWcXF5Tnsd3v37FZcN9O692f/RjLRtEooG1okG1oUCXzM1VMr9ss0lRljHV6YbHWuZaHGVYGXmvBpnu3i4XNvCCG1mED6+qBHUcslo9tKILoiqiNvjx8IoMo6p72taprrRfcF5hD5g2fTcc7GZ7CNl0NBJ29u9wrXUhcjqWTZmK6lI/suPrm3JTe1qqrhgF9lVjDpDiVYvab8kM2xMgQu86utlxQmXhMRjy/yub33TT9F0CAAQAKQtEc+woAAA==$"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKWires_MaM.heading-tip-stacking"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_MaM.text-tip-stacking"
+            },
+            {
+                "$type": "Blueprint",
+                "ImageId": "WKWires_MaMStacking",
+                "BlueprintCode": "SHAPEZ2-4-H4sIADTPiWkA/6yWXW+CMBSG/8vJLmtiQb0g8UL8WEyY2Ya6LYsXjVZsRgopJYsx/veVoA6ZIJSFQELa530Pp6eHHmAJFsZmG4H9DNYBHuQ+pGCBHTN/w7gHCKbrgCdDIyIJWJ/A1Lt1Ho8A8dj30wdEOxJSaxinF6yOCMZcCkYjBR7gA6xWF8GrskQwVy7DgEeScOkyjxN/RLck9uWUSyrU65IIpsZUBMMkIG9sDwe2u3Hb0knul34fjugA70rUQP+gPZDOYoavtJWakarZ1JcnjUkgvonY5KWS+SoIE+lQrU429DcmaDXMrI9l8tVpRGt643yCJsxXMwsWKEPdSm4NtpdlXUnWX1S4UhDm7YrIG6Zu6DOpJuN5YDil2FVyqxXChe02YHsFrEO3+e98YkIEgm7O5dSrX7uprU5+cDZOh20lXoRVvk8ZOTm6ZobMxgqdxgrdxgq9UoVqq+3kVq9yCKceoFcwSefQhw2k2WZ/nU1tZ01PHexS7ZldEnhs/UgknQV3ml0L1+VOTd0oaOo36ilvmaJmZbTMTvWCexV87Zyv5Hqh4797qdYPrRF86YXmrTSU803quclG0nasRa3UqZRxIvZLKiKWnEKTo+rx+COAAAMAZ7jlmLYKAAA=$"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKWires_MaM.heading-tip-combined"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_MaM.text-tip-combined"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKWires_MaM.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_PipeGate",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_BeltFilter",
+            "WKFluids_Intro",
+            "WKFluids_Painting",
+            "WKWires_WiresSignals"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "PipeGateDefaultVariant",
+                "Text": "wiki.WKWires_PipeGate.text-intro-1"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "wiki.WKWires_PipeGate.heading-mam"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_PipeGate.text-mam"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_ShapeAnalyzer",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Shapes",
+            "WKWires_WiresSignals"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "VirtualAnalyzerDefaultVariant",
+                "Text": "wiki.WKWires_ShapeAnalyzer.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_Truthiness",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_WiresSignals",
+            "WKWires_LogicGates"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_Truthiness.text-intro-1"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_VirtualProcessing",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKShapes_Shapes",
+            "WKWires_WiresSignals",
+            "WKProcessing_Rotator",
+            "WKProcessing_HalfDestroyer",
+            "WKProcessing_Stacker",
+            "WKFluids_Painting",
+            "WKFluids_CrystalGenerator",
+            "WKProcessing_Swapper",
+            "WKProcessing_PinPusher"
+        ],
+        "Contents": [
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_VirtualProcessing.text-intro-1"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.VirtualRotatorDefaultVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "VirtualRotatorDefaultVariant",
+                "Text": "wiki.WKWires_VirtualProcessing.text-rotator"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.VirtualHalfCutterDefaultVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "VirtualHalfCutterDefaultVariant",
+                "Text": "wiki.WKWires_VirtualProcessing.text-half-destroyer"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.VirtualStackerDefaultVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "VirtualStackerDefaultVariant",
+                "Text": "wiki.WKWires_VirtualProcessing.text-stacker"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.VirtualUnstackerDefaultVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "VirtualUnstackerDefaultVariant",
+                "Text": "wiki.WKWires_VirtualProcessing.text-unstacker"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.VirtualPainterDefaultVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "VirtualPainterDefaultVariant",
+                "Text": "wiki.WKWires_VirtualProcessing.text-painter"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.VirtualCrystalGeneratorDefaultVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "VirtualCrystalGeneratorDefaultVariant",
+                "Text": "wiki.WKWires_VirtualProcessing.text-crystal-generator"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.VirtualHalvesSwapperDefaultVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "VirtualHalvesSwapperDefaultVariant",
+                "Text": "wiki.WKWires_VirtualProcessing.text-swapper"
+            },
+            {
+                "$type": "Heading",
+                "Heading": "building-variant.VirtualPinPusherDefaultVariant.title"
+            },
+            {
+                "$type": "Building",
+                "BuildingId": "VirtualPinPusherDefaultVariant",
+                "Text": "wiki.WKWires_VirtualProcessing.text-pin-pusher"
+            },
+            {
+                "$type": "NarrativeText",
+                "Text": "wiki.WKWires_VirtualProcessing.text-robot"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_WireCrossings",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_WiresSignals"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "WireBridgeVariant",
+                "Text": "wiki.WKWires_WireCrossings.text-intro-1"
+            },
+            {
+                "$type": "Video",
+                "VideoId": "TutorialWireCrossBridgeVD"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_WireTransmission",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_WiresSignals",
+            "WKWires_GlobalTransmission"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "WireTransmitterSenderVariant",
+                "Text": "wiki.WKWires_WireTransmission.text-intro-1"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKWires_WireTransmissionImage"
+            }
+        ]
+    },
+    {
+        "Id": "WKWires_WiresSignals",
+        "ShowInKnowledgePanel": true,
+        "RelatedEntries": [
+            "WKWires_Truthiness",
+            "WKShapes_Code"
+        ],
+        "Contents": [
+            {
+                "$type": "Building",
+                "BuildingId": "WireDefaultVariant",
+                "Text": "wiki.WKWires_WiresSignals.text-intro-1"
+            },
+            {
+                "$type": "Text",
+                "Text": "wiki.WKWires_WiresSignals.text-intro-2"
+            },
+            {
+                "$type": "Image",
+                "ImageId": "WKWires_WiresSignalsImage"
+            }
+        ]
+    }
+]

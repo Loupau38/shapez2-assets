@@ -1,0 +1,62 @@
+{
+  "Id": "ConverterMilestoneTier2",
+  "PreviewImageId": "Placeholder",
+  "VideoId": "LoopConverterTier2VD",
+  "WikiEntryId": "WKFluids_Intro",
+  "Title": "@research.ConverterMilestoneTier2.title",
+  "Description": "@research.ConverterMilestoneTier2.description",
+  "IconId": "ConverterShape_tier2",
+  "SignatureShape": "XrXrXrXr",
+
+  "Rewards": [
+    {
+      "$type": "ChunkLimitReward",
+      "Amount": 400
+    },
+    {
+      "$type": "BlueprintCurrencyReward",
+      "Amount": 3000
+    },
+    {
+      "$type": "ResearchPointsReward",
+      "Amount": 6
+    },
+
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUTier2Sapphire"
+    },
+    {
+      "$type": "IslandGroupReward",
+      "GroupId": "Layout_Converter_Regular_Tier2_A_Group"
+    },
+    
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBFluids_Extraction"
+    },
+    {
+      "$type": "ContentBundleReward",
+      "ContentBundleId": "CBFluids_PainterTop"
+    }
+  ],
+
+  "Lines": [
+    {
+      "Shapes": [
+        {
+          "Shape": "XuXuXuXu",
+          "Amount": 4000
+        }
+      ]
+    },
+    {
+      "Shapes": [
+        {
+          "Shape": "RuRuRuRu:CuCuCuCu",
+          "Amount": 2500
+        }
+      ]
+    }
+  ]
+}

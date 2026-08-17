@@ -1,0 +1,47 @@
+{
+  "Id": "CBWires_LogicGates",
+  "IconId": "LogicGatesGroup",
+  "PreviewImageId": "CBWires_LogicGates",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.CBWires_LogicGates.title",
+  "Description": "@research.CBWires_LogicGates.description",
+
+  "Category": "Wires",
+  "RequiredUpgradeIds": ["CBWires_Core"],
+  "RequiredMechanicIds": [],
+  "ShopDisplayMode": "Bundle",
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 10
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "LogicGateAndVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "LogicGateOrVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "LogicGateIfVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "LogicGateXOrVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "LogicGateNotVariant"
+    },
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "LogicGateCompareVariant"
+    }
+  ]
+}

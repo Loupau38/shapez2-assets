@@ -1,0 +1,21 @@
+{
+  "Id": "CBSpecial_OperatorBadge",
+  "IconId": "PlayerLevel",
+  "PreviewImageId": "CBSpecial_OperatorBadge",
+  "VideoId": "PlaceholderVideoVD",
+
+  "Title": "@research.RUOperatorBadge.title",
+  "Description": "@research.RUOperatorBadge.description",
+
+  "Category": "Other",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [],
+
+  "Rewards": [
+    {
+      "$type": "MechanicReward",
+      "MechanicId": "RUOperatorBadge"
+    }
+  ]
+}

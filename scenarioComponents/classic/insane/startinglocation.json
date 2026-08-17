@@ -1,0 +1,10 @@
+{
+  "InitialViewport": "#include:Scenarios/SharedData/StartingLocation/CenteredInitialViewport",
+  "InitialIslands": "#include:Scenarios/Classic/DefaultData/StartingLocation/InitialIslands",
+  "FixedPatches": "#include:Scenarios/Classic/DefaultData/StartingLocation/FixedPatches",
+  "StartingChunks": "#include:Scenarios/Classic/Insane/StartingLocation/StartingChunks",
+  "CentralElementCoordinate": {
+    "x": -1,
+    "y": 0
+  }
+}

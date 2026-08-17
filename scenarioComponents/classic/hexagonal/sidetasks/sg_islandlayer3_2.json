@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.hex-step-migration",
+  "RequiredUpgradeIds": [
+    "CBSpecial_SpaceFloor3"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_IslandLayer3_2_1",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HuHcHuHcHuHc",
+          "Amount": 6000
+        }
+      ]
+    },
+    {
+      "Id": "SG_IslandLayer3_2_2",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "HwHcHwHcHwHc",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_IslandLayer3_2_3",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-HcHwP-HwHc:Hw----Hc----",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_IslandLayer3_2_4",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 6
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 70
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-HcHwP-P-P-:Hw----HcP-P-:--------HwHc",
+          "Amount": 8000
+        }
+      ]
+    },
+    {
+      "Id": "SG_IslandLayer3_2_5",
+      "Rewards": [
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 16
+        },
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 100
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "P-P-P-P-P-P-:HwP-P-HcP-P-:--P-P---HwHc:--HcHw------",
+          "Amount": 16000
+        }
+      ]
+    }
+  ]
+}

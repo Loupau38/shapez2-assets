@@ -1,0 +1,15 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "building.LogicGateBuilding.title",
+  "Icon": "LogicGatesGroup",
+  "RememberPreferredChild": true,
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/LogicGatesGroup/AndGate",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/LogicGatesGroup/OrGate",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/LogicGatesGroup/NotGate",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/LogicGatesGroup/XorGate",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/LogicGatesGroup/CompareGate",
+    "#include:Scenarios/SharedData/Toolbar/Categories/SignalBuildings/LogicGatesGroup/IfGate"
+  ]
+}

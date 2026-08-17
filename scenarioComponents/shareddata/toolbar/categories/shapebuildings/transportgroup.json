@@ -1,0 +1,12 @@
+{
+  "$type": "GroupToolbarElementData",
+  "Title": "building.BeltBuilding.title",
+  "Icon": "ShapeTransportGroup",
+  "Children":
+  [
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/TransportGroup/ConveyorPath",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/TransportGroup/BeltPortSender",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/TransportGroup/BeltPortReceiver",
+    "#include:Scenarios/SharedData/Toolbar/Categories/ShapeBuildings/TransportGroup/OverflowSplitter"
+  ]
+}

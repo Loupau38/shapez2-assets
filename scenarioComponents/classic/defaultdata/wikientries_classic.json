@@ -1,0 +1,58 @@
+[
+  {
+    "EntryId": "WKClassicRegularWelcome",
+    "CategoryId": "Misc"
+  },
+  {
+    "EntryId": "WKClassicHardWelcome",
+    "CategoryId": "Misc"
+  },
+  {
+    "EntryId": "WKClassicInsaneWelcome",
+    "CategoryId": "Misc"
+  },
+  {
+    "EntryId": "WKClassicHexWelcome",
+    "CategoryId": "Misc"
+  },
+
+  {
+    "EntryId": "WKTrains_VortexDelivery",
+    "CategoryId": "Trains"
+  },
+
+  {
+    "EntryId": "WKClassicVortex_Vortex",
+    "CategoryId": "Research"
+  },
+  {
+    "EntryId": "WKClassicVortex_ShapeRotation",
+    "CategoryId": "Research"
+  },
+  {
+    "EntryId": "WKResearch_Milestones",
+    "CategoryId": "Research"
+  },
+  {
+    "EntryId": "WKResearchClassic_SideTasks",
+    "CategoryId": "Research",
+    "RequiredMechanicIds": ["RUSideUpgrades"]
+  },
+  {
+    "EntryId": "WKResearch_Shop",
+    "CategoryId": "Research"
+  },
+  {
+    "EntryId": "WKResearch_ResearchPoints",
+    "CategoryId": "Research"
+  },
+  {
+    "EntryId": "WKResearchClassic_PinTasks",
+    "CategoryId": "Research"
+  },
+  {
+    "EntryId": "WKResearch_OperatorLevel",
+    "CategoryId": "Research",
+    "RequiredMechanicIds": ["RUSideUpgrades"]
+  }
+]

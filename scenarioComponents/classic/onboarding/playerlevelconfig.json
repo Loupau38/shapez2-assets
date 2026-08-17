@@ -1,0 +1,5 @@
+{
+  "IconicLevelShapes": "#include:Scenarios/SharedData/BasePlayerLevelShapes",
+  "Rewards": "#include:Scenarios/SharedData/BasePlayerLevelRewards",
+  "GoalLines": []
+}

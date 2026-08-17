@@ -1,0 +1,103 @@
+{
+  "Title": "@side-goal.insane-eldritch-sun",
+  "RequiredUpgradeIds": [
+    "CBSpecial_Crystals"
+  ],
+  "SideQuests": [
+    {
+      "Id": "SG_Crystals_4_1",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 2
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RbRuRuRb:P-cbcbP-:P-----P-:P-----P-:Cr----Cr",
+          "Amount": 9000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_2",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RrRbRbRr:P-crcrP-:Cy----Cy:P-----P-:Cw----Cw",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_3",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 80
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 3
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RyRrRrRy:--cycy--:CwcycyCw:Cy----Cy:cw----cw",
+          "Amount": 12000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_4",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 14
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "RySrRySr:--Wb--Wb:CwWwCwWw:CyP-CyP-:cwCmcwCm",
+          "Amount": 16000
+        }
+      ]
+    },
+    {
+      "Id": "SG_Crystals_4_5",
+      "Rewards": [
+        {
+          "$type": "ChunkLimitReward",
+          "Amount": 120
+        },
+        {
+          "$type": "ResearchPointsReward",
+          "Amount": 14
+        }
+      ],
+      "Costs": [
+        {
+          "Shape": "Rr--Rr--:cy--cy--:cyRwcyRw:--Cm--Cm:--cb--cb",
+          "Amount": 16000
+        }
+      ]
+    }
+  ]
+}

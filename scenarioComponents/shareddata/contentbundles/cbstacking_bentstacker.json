@@ -1,0 +1,26 @@
+{
+  "Id": "CBStacking_BentStacker",
+  "IconId": "building.StackerDefaultVariant",
+  "PreviewImageId": "CBStacking_BentStacker",
+  "VideoId": "PlaceholderVideoVD",
+  
+  "Title": "@research.CBStacking_BentStacker.title",
+  "Description": "@research.CBStacking_BentStacker.description",
+
+  "Category": "Buildings",
+  "RequiredMechanicIds": [],
+  "RequiredResearchIds": [],
+  "Costs": [
+    {
+      "$type": "ResearchPointsCost",
+      "Amount": 6
+    }
+  ],
+
+  "Rewards": [
+    {
+      "$type": "BuildingReward",
+      "BuildingDefinitionGroupId": "StackerDefaultVariant"
+    }
+  ]
+}
