@@ -1,0 +1,1 @@
+Refer to https://github.com/Loupau38/shapez-2-tools/tree/main/assets%20generator for the documentation.
